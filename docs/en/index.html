@@ -3,20 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A fox animated with AI, with and without Body Spheres</title>
-  <meta name="description" content="How Body Spheres helps create an animated character with AI in Blender: the process, the times, a comparison and the downloads.">
-  <meta property="og:title" content="A fox animated with AI, with and without Body Spheres">
-  <meta property="og:description" content="How Body Spheres helps create an animated character with AI in Blender: the process, the times, a comparison and the downloads.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/en/">
-  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <title>Animated 3D character with AI in Blender | Body Spheres</title>
+  <meta name="description" content="How an animated fox was made in Blender with AI and the Body Spheres add-on: process, times, mesh comparison and free downloads.">
+  <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="https://pizarradas.github.io/character-spheres-fox/en/">
-  <link rel="alternate" hreflang="es" href="../">
-  <link rel="alternate" hreflang="en" href="./">
-  <link rel="alternate" hreflang="fr" href="../fr/">
-  <link rel="alternate" hreflang="zh" href="../zh/">
-  <link rel="alternate" hreflang="x-default" href="../">
+  <link rel="alternate" hreflang="es" href="https://pizarradas.github.io/character-spheres-fox/">
+  <link rel="alternate" hreflang="en" href="https://pizarradas.github.io/character-spheres-fox/en/">
+  <link rel="alternate" hreflang="fr" href="https://pizarradas.github.io/character-spheres-fox/fr/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://pizarradas.github.io/character-spheres-fox/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://pizarradas.github.io/character-spheres-fox/en/">
+  <meta name="author" content="José Luis Pizarro">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Body Spheres">
+  <meta property="og:title" content="Animated 3D character with AI in Blender | Body Spheres">
+  <meta property="og:description" content="How an animated fox was made in Blender with AI and the Body Spheres add-on: process, times, mesh comparison and free downloads.">
+  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A fox animated with AI, with and without Body Spheres">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://pizarradas.github.io/character-spheres-fox/en/#articulo","headline":"A fox animated with AI, with and without Body Spheres","description":"How an animated fox was made in Blender with AI and the Body Spheres add-on: process, times, mesh comparison and free downloads.","inLanguage":"en","datePublished":"2026-12-30","image":"https://pizarradas.github.io/character-spheres-fox/medios/compartir-en.png","mainEntityOfPage":"https://pizarradas.github.io/character-spheres-fox/en/","author":{"@type":"Person","@id":"https://joseluispizarro.com/#person","name":"José Luis Pizarro","url":"https://joseluispizarro.com/"},"about":{"@id":"https://github.com/Pizarradas/character-spheres-maker#complemento"},"video":{"@id":"https://pizarradas.github.io/character-spheres-fox/en/#video"}},{"@type":"SoftwareApplication","@id":"https://github.com/Pizarradas/character-spheres-maker#complemento","name":"Body Spheres","applicationCategory":"DesignApplication","softwareRequirements":"Blender","softwareVersion":"0.15.0","url":"https://github.com/Pizarradas/character-spheres-maker","downloadUrl":"https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip","author":{"@id":"https://joseluispizarro.com/#person"}},{"@type":"VideoObject","@id":"https://pizarradas.github.io/character-spheres-fox/en/#video","name":"The fox walks on a blue set","description":"A fox animated with AI, with and without Body Spheres","thumbnailUrl":"https://pizarradas.github.io/character-spheres-fox/medios/portada.webp","contentUrl":"https://pizarradas.github.io/character-spheres-fox/medios/portada.mp4","uploadDate":"2026-12-30T16:00:00+01:00"}]}</script>
+  <link rel="preload" href="../medios/portada.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="icon" href="../imagenes/icono.svg" type="image/svg+xml">
   <link rel="preload" href="../fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../informe.css">
@@ -27,7 +40,7 @@
     <a class="org-site-header__brand" href="./">Zorro</a>
     <nav class="org-site-header__nav" aria-label="Sections"><a href="#resultado">Result</a><a href="#comparativa">Comparison</a><a href="#tiempos">Times</a><a href="#decision">Is it for you?</a><a href="#prompts">Prompts</a><a href="#descargas">Downloads</a></nav>
     <div class="org-site-header__actions">
-      <nav class="zorro-idiomas" aria-label="Language"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="../zh/" lang="zh" hreflang="zh" aria-label="中文">中文</a></nav>
+      <nav class="zorro-idiomas" aria-label="Language"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="中文">中文</a></nav>
       <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="Open the menu"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
     </div>
   </header>
@@ -40,7 +53,7 @@
         <video class="zorro-portada__video" src="../medios/portada.mp4" poster="../medios/portada.webp" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="The fox walks on a blue set" data-solo></video>
         <div class="zorro-portada__caja">
           <h1 class="zorro-portada__titulo">A fox animated with AI, with and without Body Spheres</h1>
-          <p class="zorro-portada__guia">Body Spheres turns spheres into a clean mesh and lets you keep editing them. The whole fox, with its skeleton and animation, was ready in 37 minutes.</p>
+          <p class="zorro-portada__guia">Body Spheres is a Blender add-on that turns spheres into a clean mesh and lets you keep editing them. The whole fox, with its skeleton and animation, was ready in 37 minutes.</p>
           <div class="zorro-portada__botones">
             <a class="atom-btn atom-btn--primary atom-btn--filled" href="#descargas">Download the add-on</a>
             <a class="atom-btn atom-btn--primary" href="#comparativa">See the comparison</a>
@@ -229,7 +242,7 @@
         <ul class="zorro-descargas" role="list">
           <li><h3>Body Spheres 0.15.0</h3><p>The add-on, as released on GitHub. Drag the ZIP into Blender to install it.</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">Download the add-on</a></li>
           <li><h3>The fox</h3><p>Blender 5.2 file with the skeleton, the animations and the editable spheres.</p><span class="zorro-cifra">34.6 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro.blend" download>Download the fox</a></li>
-          <li><h3>Videos and images</h3><p>The walk, the face, the turntable and the six tests.</p><span class="zorro-cifra">3.2 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>Download the media</a></li>
+          <li><h3>Videos and images</h3><p>The walk, the face, the turntable and the six tests.</p><span class="zorro-cifra">3.7 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>Download the media</a></li>
           <li><h3>The code</h3><p>The scripts that create the fox, the tests and the user guide, in Spanish.</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-codigo.zip" download>Download the code</a></li>
         </ul>
         <p class="zorro-banda__nota"><a class="atom-link atom-link--primary" href="https://github.com/Pizarradas/character-spheres-maker">See the Body Spheres repository</a></p>
@@ -243,7 +256,7 @@
       <p class="zorro-banda__guia">The comparison measures the step from spheres to mesh, which is where Body Spheres comes in. The full fox was only made once, with the add-on, so there is no figure for how much time it saves overall.</p>
       <p class="zorro-banda__guia">Every method started from the same spheres, tuned with Body Spheres. It is a single character, measured once, and the finish was judged by eye.</p>
       <p class="zorro-banda__guia">The AI in this test was Claude Opus 5.6; with another one, the times will change. Body Spheres works with any assistant, and without one too.</p>
-      <p class="zorro-banda__nota">30 December 2026. Made with SYX.</p>
+      <p class="zorro-banda__nota"><a class="zorro-autor" href="https://joseluispizarro.com/" rel="author">José Luis Pizarro</a>. 30 December 2026. Made with SYX.</p>
       <p class="zorro-nombre" aria-hidden="true">Zorro</p>
     </div>
   </footer>

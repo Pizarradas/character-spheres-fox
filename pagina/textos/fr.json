@@ -1,7 +1,7 @@
 {
   "idioma": "Français",
-  "titulo": "Un renard animé avec l’IA, avec et sans Body Spheres",
-  "descripcion": "Comment Body Spheres aide à créer un personnage animé avec l’IA dans Blender : le processus, les temps, un comparatif et les téléchargements.",
+  "titulo": "Personnage 3D animé avec l’IA dans Blender | Body Spheres",
+  "descripcion": "Comment créer un renard animé dans Blender avec l’IA et l’extension Body Spheres : étapes, temps, comparatif de maillages et fichiers gratuits.",
   "saltar": "Aller au contenu",
   "menu": "Rubriques",
   "abrir": "Ouvrir le menu",
@@ -16,7 +16,7 @@
   },
   "portada": {
     "h1": "Un renard animé avec l’IA, avec et sans Body Spheres",
-    "lead": "Body Spheres transforme les sphères en un maillage propre et vous laisse continuer à les modifier. Le renard complet, avec squelette et animation, était prêt en 37 minutes.",
+    "lead": "Body Spheres est une extension Blender qui transforme des sphères en un maillage propre et vous laisse continuer à les modifier. Le renard complet, avec squelette et animation, était prêt en 37 minutes.",
     "boton": "Télécharger l’extension",
     "segundo": "Voir le comparatif",
     "pausa": "Mettre la vidéo en pause",

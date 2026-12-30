@@ -1,7 +1,7 @@
 {
   "idioma": "Español",
-  "titulo": "Un zorro animado con IA, con y sin Body Spheres",
-  "descripcion": "Cómo ayuda Body Spheres a crear un personaje animado con IA en Blender: el proceso, los tiempos, una comparativa y las descargas.",
+  "titulo": "Personaje 3D animado con IA en Blender | Body Spheres",
+  "descripcion": "Así se hizo un zorro animado en Blender con IA y el complemento Body Spheres: proceso, tiempos, comparativa de mallas y descargas gratis.",
   "saltar": "Saltar al contenido",
   "menu": "Secciones",
   "abrir": "Abrir el menú",
@@ -16,7 +16,7 @@
   },
   "portada": {
     "h1": "Un zorro animado con IA, con y sin Body Spheres",
-    "lead": "Body Spheres convierte las esferas en una malla limpia y te deja seguir editándolas. El zorro completo, con esqueleto y animación, estuvo listo en 37 minutos.",
+    "lead": "Body Spheres es un complemento de Blender que convierte esferas en una malla limpia y te deja seguir editándolas. El zorro completo, con esqueleto y animación, estuvo listo en 37 minutos.",
     "boton": "Descargar el complemento",
     "segundo": "Ver la comparativa",
     "pausa": "Pausar el vídeo",

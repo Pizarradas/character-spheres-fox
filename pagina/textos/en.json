@@ -1,7 +1,7 @@
 {
   "idioma": "English",
-  "titulo": "A fox animated with AI, with and without Body Spheres",
-  "descripcion": "How Body Spheres helps create an animated character with AI in Blender: the process, the times, a comparison and the downloads.",
+  "titulo": "Animated 3D character with AI in Blender | Body Spheres",
+  "descripcion": "How an animated fox was made in Blender with AI and the Body Spheres add-on: process, times, mesh comparison and free downloads.",
   "saltar": "Skip to content",
   "menu": "Sections",
   "abrir": "Open the menu",
@@ -16,7 +16,7 @@
   },
   "portada": {
     "h1": "A fox animated with AI, with and without Body Spheres",
-    "lead": "Body Spheres turns spheres into a clean mesh and lets you keep editing them. The whole fox, with its skeleton and animation, was ready in 37 minutes.",
+    "lead": "Body Spheres is a Blender add-on that turns spheres into a clean mesh and lets you keep editing them. The whole fox, with its skeleton and animation, was ready in 37 minutes.",
     "boton": "Download the add-on",
     "segundo": "See the comparison",
     "pausa": "Pause the video",

@@ -1,22 +1,35 @@
 <!doctype html>
-<html lang="zh">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>用 AI 制作会动的狐狸：有无 Body Spheres 的对比</title>
-  <meta name="description" content="Body Spheres 如何帮助你在 Blender 中用 AI 制作动画角色：制作过程、用时、对比测试和下载。">
-  <meta property="og:title" content="用 AI 制作会动的狐狸：有无 Body Spheres 的对比">
-  <meta property="og:description" content="Body Spheres 如何帮助你在 Blender 中用 AI 制作动画角色：制作过程、用时、对比测试和下载。">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/zh/">
-  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <title>用 AI 在 Blender 中制作 3D 动画角色 | Body Spheres</title>
+  <meta name="description" content="用 AI 和 Blender 插件 Body Spheres 制作会动的狐狸：完整过程、用时、网格对比测试和免费下载。">
+  <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="https://pizarradas.github.io/character-spheres-fox/zh/">
-  <link rel="alternate" hreflang="es" href="../">
-  <link rel="alternate" hreflang="en" href="../en/">
-  <link rel="alternate" hreflang="fr" href="../fr/">
-  <link rel="alternate" hreflang="zh" href="./">
-  <link rel="alternate" hreflang="x-default" href="../">
+  <link rel="alternate" hreflang="es" href="https://pizarradas.github.io/character-spheres-fox/">
+  <link rel="alternate" hreflang="en" href="https://pizarradas.github.io/character-spheres-fox/en/">
+  <link rel="alternate" hreflang="fr" href="https://pizarradas.github.io/character-spheres-fox/fr/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://pizarradas.github.io/character-spheres-fox/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://pizarradas.github.io/character-spheres-fox/en/">
+  <meta name="author" content="José Luis Pizarro">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Body Spheres">
+  <meta property="og:title" content="用 AI 在 Blender 中制作 3D 动画角色 | Body Spheres">
+  <meta property="og:description" content="用 AI 和 Blender 插件 Body Spheres 制作会动的狐狸：完整过程、用时、网格对比测试和免费下载。">
+  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/zh/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="用 AI 制作会动的狐狸：有无 Body Spheres 的对比">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://pizarradas.github.io/character-spheres-fox/zh/#articulo","headline":"用 AI 制作会动的狐狸：有无 Body Spheres 的对比","description":"用 AI 和 Blender 插件 Body Spheres 制作会动的狐狸：完整过程、用时、网格对比测试和免费下载。","inLanguage":"zh-Hans","datePublished":"2026-12-30","image":"https://pizarradas.github.io/character-spheres-fox/medios/compartir-zh.png","mainEntityOfPage":"https://pizarradas.github.io/character-spheres-fox/zh/","author":{"@type":"Person","@id":"https://joseluispizarro.com/#person","name":"José Luis Pizarro","url":"https://joseluispizarro.com/"},"about":{"@id":"https://github.com/Pizarradas/character-spheres-maker#complemento"},"video":{"@id":"https://pizarradas.github.io/character-spheres-fox/zh/#video"}},{"@type":"SoftwareApplication","@id":"https://github.com/Pizarradas/character-spheres-maker#complemento","name":"Body Spheres","applicationCategory":"DesignApplication","softwareRequirements":"Blender","softwareVersion":"0.15.0","url":"https://github.com/Pizarradas/character-spheres-maker","downloadUrl":"https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip","author":{"@id":"https://joseluispizarro.com/#person"}},{"@type":"VideoObject","@id":"https://pizarradas.github.io/character-spheres-fox/zh/#video","name":"狐狸在蓝色摄影棚里行走","description":"用 AI 制作会动的狐狸：有无 Body Spheres 的对比","thumbnailUrl":"https://pizarradas.github.io/character-spheres-fox/medios/portada.webp","contentUrl":"https://pizarradas.github.io/character-spheres-fox/medios/portada.mp4","uploadDate":"2026-12-30T16:00:00+01:00"}]}</script>
+  <link rel="preload" href="../medios/portada.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="icon" href="../imagenes/icono.svg" type="image/svg+xml">
   <link rel="preload" href="../fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../informe.css">
@@ -27,7 +40,7 @@
     <a class="org-site-header__brand" href="./">Zorro</a>
     <nav class="org-site-header__nav" aria-label="页面导航"><a href="#resultado">成果</a><a href="#comparativa">对比</a><a href="#tiempos">用时</a><a href="#decision">适合你吗？</a><a href="#prompts">提示词</a><a href="#descargas">下载</a></nav>
     <div class="org-site-header__actions">
-      <nav class="zorro-idiomas" aria-label="语言"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="../en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="./" lang="zh" hreflang="zh" aria-label="中文" aria-current="page">中文</a></nav>
+      <nav class="zorro-idiomas" aria-label="语言"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="../en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-label="中文" aria-current="page">中文</a></nav>
       <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="打开菜单"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
     </div>
   </header>
@@ -40,7 +53,7 @@
         <video class="zorro-portada__video" src="../medios/portada.mp4" poster="../medios/portada.webp" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="狐狸在蓝色摄影棚里行走" data-solo></video>
         <div class="zorro-portada__caja">
           <h1 class="zorro-portada__titulo">用 AI 制作会动的狐狸：有无 Body Spheres 的对比</h1>
-          <p class="zorro-portada__guia">Body Spheres 把球体变成干净的网格，之后还能继续编辑这些球体。整只狐狸连同骨骼和动画，37 分钟就完成了。</p>
+          <p class="zorro-portada__guia">Body Spheres 是一款 Blender 插件，能把球体变成干净的网格，之后还能继续编辑这些球体。整只狐狸连同骨骼和动画，37 分钟就完成了。</p>
           <div class="zorro-portada__botones">
             <a class="atom-btn atom-btn--primary atom-btn--filled" href="#descargas">下载插件</a>
             <a class="atom-btn atom-btn--primary" href="#comparativa">查看对比</a>
@@ -229,7 +242,7 @@
         <ul class="zorro-descargas" role="list">
           <li><h3>Body Spheres 0.15.0</h3><p>GitHub 上发布的插件版本。把 ZIP 文件拖进 Blender 即可安装。</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">下载插件</a></li>
           <li><h3>狐狸</h3><p>Blender 5.2 文件，包含骨骼、动画和可编辑的球体。</p><span class="zorro-cifra">34.6 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro.blend" download>下载狐狸</a></li>
-          <li><h3>视频和图片</h3><p>行走、面部、旋转展示和六项测试。</p><span class="zorro-cifra">3.2 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>下载媒体文件</a></li>
+          <li><h3>视频和图片</h3><p>行走、面部、旋转展示和六项测试。</p><span class="zorro-cifra">3.7 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>下载媒体文件</a></li>
           <li><h3>代码</h3><p>生成狐狸的脚本、测试和使用指南（西班牙语）。</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-codigo.zip" download>下载代码</a></li>
         </ul>
         <p class="zorro-banda__nota"><a class="atom-link atom-link--primary" href="https://github.com/Pizarradas/character-spheres-maker">查看 Body Spheres 仓库</a></p>
@@ -243,7 +256,7 @@
       <p class="zorro-banda__guia">对比测试的是从球体到网格这一步，也就是 Body Spheres 发挥作用的地方。完整的狐狸只用插件做过一次，所以没有总共能节省多少时间的数据。</p>
       <p class="zorro-banda__guia">所有方法都使用同一组球体，这些球体是用 Body Spheres 调好的。测试只有一个角色，只测了一次，效果靠肉眼判断。</p>
       <p class="zorro-banda__guia">这次测试使用的 AI 是 Claude Opus 5.6，换成别的 AI，用时会有变化。Body Spheres 可以配合任何 AI 助手使用，不用 AI 也可以。</p>
-      <p class="zorro-banda__nota">2026 年 12 月 30 日。使用 SYX 制作。</p>
+      <p class="zorro-banda__nota"><a class="zorro-autor" href="https://joseluispizarro.com/" rel="author">José Luis Pizarro</a>. 2026 年 12 月 30 日。使用 SYX 制作。</p>
       <p class="zorro-nombre" aria-hidden="true">Zorro</p>
     </div>
   </footer>

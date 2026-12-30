@@ -1,7 +1,7 @@
 {
   "idioma": "中文",
-  "titulo": "用 AI 制作会动的狐狸：有无 Body Spheres 的对比",
-  "descripcion": "Body Spheres 如何帮助你在 Blender 中用 AI 制作动画角色：制作过程、用时、对比测试和下载。",
+  "titulo": "用 AI 在 Blender 中制作 3D 动画角色 | Body Spheres",
+  "descripcion": "用 AI 和 Blender 插件 Body Spheres 制作会动的狐狸：完整过程、用时、网格对比测试和免费下载。",
   "saltar": "跳到正文",
   "menu": "页面导航",
   "abrir": "打开菜单",
@@ -16,7 +16,7 @@
   },
   "portada": {
     "h1": "用 AI 制作会动的狐狸：有无 Body Spheres 的对比",
-    "lead": "Body Spheres 把球体变成干净的网格，之后还能继续编辑这些球体。整只狐狸连同骨骼和动画，37 分钟就完成了。",
+    "lead": "Body Spheres 是一款 Blender 插件，能把球体变成干净的网格，之后还能继续编辑这些球体。整只狐狸连同骨骼和动画，37 分钟就完成了。",
     "boton": "下载插件",
     "segundo": "查看对比",
     "pausa": "暂停视频",

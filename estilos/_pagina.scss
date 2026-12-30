@@ -134,7 +134,14 @@
         border-inline: 0.25rem solid currentcolor;
       }
       &[aria-pressed="true"]::before { inline-size: 0; border-inline: 0; border-block: 0.4375rem solid transparent; border-inline-start: 0.75rem solid currentcolor; }
-      &:focus-visible { @include focus-ring(); }
+      &:focus-visible { outline: 3px solid var(--zorro-plato-tinta, #fff); outline-offset: 2px; }
+    }
+
+    /* syx-reuse: checked atom-link (its brand blue is too close to the blue set), needs the band's own ink */
+    .zorro-autor {
+      color: inherit;
+      text-decoration: underline;
+      &:focus-visible { outline: 3px solid currentcolor; outline-offset: 2px; }
     }
 
     /* syx-reuse: checked layout-stack and layout-grid, needs the page's own bands and edge lines */

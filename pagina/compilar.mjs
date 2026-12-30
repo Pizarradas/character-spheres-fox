@@ -3,7 +3,7 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { plantilla } from './plantilla.mjs';
+import { codigo, plantilla, url } from './plantilla.mjs';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
 const docs = path.join(aqui, '../docs');
@@ -29,4 +29,10 @@ for (const { id } of idiomas) {
   mkdirSync(carpeta, { recursive: true });
   writeFileSync(path.join(carpeta, 'index.html'), plantilla({ t: textos[id], idioma: id, idiomas, medidas, pesos }));
 }
+// Mapa del sitio, con las versiones de cada idioma.
+const versiones = idiomas.map((i) => `    <xhtml:link rel="alternate" hreflang="${codigo(i.id)}" href="${url(i.id)}"/>`).concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${url('en')}"/>`).join('\n');
+writeFileSync(
+  path.join(docs, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${idiomas.map((i) => `  <url>\n    <loc>${url(i.id)}</loc>\n${versiones}\n  </url>`).join('\n')}\n</urlset>\n`,
+);
 console.log('Página en', idiomas.map((i) => i.id).join(', '));
