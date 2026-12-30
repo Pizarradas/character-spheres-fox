@@ -6,6 +6,8 @@ Un personaje animado en Blender, construido entero con esferas mediante el compl
 
 El proyecto sirve también de prueba: compara el resultado **con el complemento y sin él**. Las conclusiones están en el informe, `docs/index.html`.
 
+Body Spheres no depende de ninguna IA. El informe nombra Claude Opus 5.6 porque es la que se usó en esta prueba.
+
 ## Qué hay aquí
 
 | Ruta | Contenido |
