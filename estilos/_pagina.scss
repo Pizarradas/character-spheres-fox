@@ -35,11 +35,22 @@
     // Cabecera y tablas de SYX, con sus propios tokens.
     --component-section-padding-inline: max(var(--zorro-margen), calc((100% - var(--zorro-ancho)) / 2));
     --component-site-header-border-width: 0px;
+    --component-table-min-width: 36rem;
     --component-table-bg-th: transparent;
     --component-table-color-th: var(--semantic-color-text-secondary);
   }
 
+  // El chino usa la letra del sistema: Epilogue y JetBrains Mono no tienen sus caracteres.
+  :root:lang(zh) {
+    --semantic-font-family-primary: "Epilogue", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+    --semantic-font-family-mono: "JetBrains Mono", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", monospace;
+    --zorro-h1: clamp(1.875rem, 1.35rem + 2.2vw, 3.25rem);
+  }
+
   @layer syx.app {
+    /* syx-reuse: checked theme font tokens (spacing is not one), needs Chinese set without Latin tracking */
+    :lang(zh) :is(.zorro-portada__titulo, .zorro-titulo, .zorro-frase) { max-inline-size: 15em; line-height: 1.25; letter-spacing: 0; }
+
     html { scroll-padding-block-start: var(--zorro-cabecera); }
 
     /* syx-reuse: checked atom-link (always visible), needs a link that shows only on keyboard focus */
@@ -55,6 +66,7 @@
         place-items: center;
         min-inline-size: 2.75rem;
         min-block-size: 2.75rem;
+        @media (max-width: 26rem) { min-inline-size: 2.125rem; }
         font-family: var(--zorro-mono);
         font-size: var(--zorro-texto-menor);
         color: var(--zorro-tinta-2);
@@ -80,10 +92,10 @@
         border-radius: var(--zorro-radio);
         background: var(--zorro-plato);
       }
-      &__video { @include absolute($top: 0, $left: 0); inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 73% 50%; }
+      &__video { @include absolute($top: 0, $left: 0); inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 35% 50%; }
       &__caja {
         position: relative;
-        max-inline-size: 41rem;
+        max-inline-size: min(41rem, 56%);
         margin: var(--zorro-hueco);
         padding: var(--zorro-hueco);
         border-radius: var(--zorro-radio-sm);
@@ -94,11 +106,11 @@
       &__guia { max-inline-size: 48ch; margin: 1.25rem 0 0; font-size: var(--zorro-texto-guia); line-height: 1.5; color: var(--zorro-tinta-2); }
       &__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block-start: 1.75rem; }
 
-      @media (max-width: 47.99rem) {
+      @media (max-width: 63.99rem) {
         &__marco { display: grid; grid-template-rows: minmax(15rem, 1fr) auto; }
-        &__video { position: static; min-block-size: 0; }
-        &__caja { margin: 0.75rem; padding: 1.25rem; }
-        &__botones > * { flex: 1 1 100%; }
+        &__video { position: static; min-block-size: 0; object-position: 73% 50%; }
+        &__caja { max-inline-size: none; margin: 0.75rem; padding: 1.25rem; }
+        &__botones > * { flex: 1 1 14rem; }
       }
     }
 
@@ -188,7 +200,6 @@
       &__plato { position: relative; aspect-ratio: 3 / 4; inline-size: min(100%, 51svh, 30rem); margin-inline: auto; touch-action: pan-y; cursor: ew-resize; user-select: none; }
       &__capa {
         @include absolute($top: 0, $right: 0, $bottom: 0, $left: 0);
-        background-image: var(--hoja);
         background-size: 600% 400%;
         background-position: calc(mod(var(--vista), 6) * 20%) calc(round(down, var(--vista) / 6, 1) * 100% / 3);
 

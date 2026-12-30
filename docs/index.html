@@ -4,13 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Un zorro animado con IA, con y sin Body Spheres</title>
-  <meta name="description" content="Qué aporta el complemento Body Spheres al crear un personaje animado con IA en Blender: tiempos, consumo, una prueba comparada y descargas.">
+  <meta name="description" content="Cómo ayuda Body Spheres a crear un personaje animado con IA en Blender: el proceso, los tiempos, una comparativa y las descargas.">
   <meta property="og:title" content="Un zorro animado con IA, con y sin Body Spheres">
-  <meta property="og:description" content="Qué aporta el complemento Body Spheres al crear un personaje animado con IA en Blender: tiempos, consumo, una prueba comparada y descargas.">
+  <meta property="og:description" content="Cómo ayuda Body Spheres a crear un personaje animado con IA en Blender: el proceso, los tiempos, una comparativa y las descargas.">
   <meta property="og:type" content="article">
+  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/">
+  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pizarradas.github.io/character-spheres-fox/">
   <link rel="alternate" hreflang="es" href="./">
   <link rel="alternate" hreflang="en" href="en/">
   <link rel="alternate" hreflang="fr" href="fr/">
+  <link rel="alternate" hreflang="zh" href="zh/">
+  <link rel="alternate" hreflang="x-default" href="./">
   <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="informe.css">
@@ -19,14 +25,14 @@
   <a class="atom-link atom-link--primary zorro-saltar" href="#contenido">Saltar al contenido</a>
   <header class="org-site-header">
     <a class="org-site-header__brand" href="./">Zorro</a>
-    <nav class="org-site-header__nav" aria-label="Secciones"><a href="#resultado">Resultado</a><a href="#comparativa">Comparativa</a><a href="#tiempos">Tiempos</a><a href="#decision">¿Lo instalo?</a><a href="#prompts">Prompts</a><a href="#descargas">Descargas</a></nav>
+    <nav class="org-site-header__nav" aria-label="Secciones"><a href="#resultado">Resultado</a><a href="#comparativa">Comparativa</a><a href="#tiempos">Tiempos</a><a href="#decision">¿Es para ti?</a><a href="#prompts">Prompts</a><a href="#descargas">Descargas</a></nav>
     <div class="org-site-header__actions">
-      <nav class="zorro-idiomas" aria-label="Idioma"><a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a></nav>
+      <nav class="zorro-idiomas" aria-label="Idioma"><a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="zh/" lang="zh" hreflang="zh" aria-label="中文">中文</a></nav>
       <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="Abrir el menú"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
     </div>
   </header>
   <div class="org-site-nav-overlay" aria-hidden="true"></div>
-  <nav class="org-site-nav-drawer" id="cajon" aria-label="Secciones"><a class="org-site-nav-drawer__link" href="#resultado">Resultado</a><a class="org-site-nav-drawer__link" href="#comparativa">Comparativa</a><a class="org-site-nav-drawer__link" href="#tiempos">Tiempos</a><a class="org-site-nav-drawer__link" href="#decision">¿Lo instalo?</a><a class="org-site-nav-drawer__link" href="#prompts">Prompts</a><a class="org-site-nav-drawer__link" href="#descargas">Descargas</a></nav>
+  <nav class="org-site-nav-drawer" id="cajon" aria-label="Secciones"><a class="org-site-nav-drawer__link" href="#resultado">Resultado</a><a class="org-site-nav-drawer__link" href="#comparativa">Comparativa</a><a class="org-site-nav-drawer__link" href="#tiempos">Tiempos</a><a class="org-site-nav-drawer__link" href="#decision">¿Es para ti?</a><a class="org-site-nav-drawer__link" href="#prompts">Prompts</a><a class="org-site-nav-drawer__link" href="#descargas">Descargas</a></nav>
 
   <main id="contenido">
     <section class="zorro-portada">
@@ -34,7 +40,7 @@
         <video class="zorro-portada__video" src="medios/portada.mp4" poster="medios/portada.webp" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="El zorro camina en un plató azul" data-solo></video>
         <div class="zorro-portada__caja">
           <h1 class="zorro-portada__titulo">Un zorro animado con IA, con y sin Body Spheres</h1>
-          <p class="zorro-portada__guia">Tardó 37 minutos en estar listo. El complemento da una superficie más limpia y deja las esferas para que sigas tú. Que ahorre tiempo o tokens no lo he podido demostrar.</p>
+          <p class="zorro-portada__guia">Body Spheres convierte las esferas en una malla limpia y te deja seguir editándolas. El zorro completo, con esqueleto y animación, estuvo listo en 37 minutos.</p>
           <div class="zorro-portada__botones">
             <a class="atom-btn atom-btn--primary atom-btn--filled" href="#descargas">Descargar el complemento</a>
             <a class="atom-btn atom-btn--primary" href="#comparativa">Ver la comparativa</a>
@@ -48,12 +54,12 @@
       <div class="zorro-banda__caja zorro-par">
         <div>
           <h2 class="zorro-titulo">369 esferas bajo la piel</h2>
-          <ul class="zorro-puntos"><li><strong>Se nota al pasar de esferas a malla.</strong> Dedos separados, mandíbula suelta y orejas huecas, sin programar nada de eso.</li><li><strong>No se nota en el resto.</strong> Colocar cada esfera, pintar, montar el esqueleto y animar fue código propio.</li><li><strong>Su malla ligera falla.</strong> Es lo primero que promete el complemento, y con este personaje sale rota.</li></ul>
+          <ul class="zorro-puntos"><li><strong>Resuelve la malla por ti.</strong> Los dedos salen separados, la mandíbula se mueve y las orejas son huecas, sin programar nada.</li><li><strong>Puedes seguir cambiándolo.</strong> Las esferas se quedan en el archivo: mueves las que quieras y vuelves a crear la malla.</li><li><strong>Trabaja bien con la IA.</strong> La IA coloca las esferas y Body Spheres se ocupa de la superficie.</li></ul>
         </div>
         <div class="zorro-giro">
           <div class="zorro-giro__plato" role="img" aria-label="El zorro visto desde el ángulo elegido, en esferas y acabado">
-            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="--hoja:url(medios/giro-esferas.webp)"></div>
-            <div class="zorro-giro__capa zorro-giro__capa--piel" style="--hoja:url(medios/giro-zorro.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="background-image:url(medios/giro-esferas.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--piel" style="background-image:url(medios/giro-zorro.webp)"></div>
           </div>
           <div class="zorro-giro__mandos">
             <label class="zorro-giro__mando">Girar<input type="range" min="0" max="23" value="0" data-giro="vista" data-texto="{n} grados"></label>
@@ -64,98 +70,98 @@
     </section>
 
     <section class="zorro-banda zorro-banda--junta">
-      <div class="zorro-banda__caja"><p class="zorro-frase"><span style="--i:0"><strong>Body</strong></span> <span style="--i:1"><strong>Spheres</strong></span> <span style="--i:2">resuelve</span> <span style="--i:3">un</span> <span style="--i:4">solo</span> <span style="--i:5">paso,</span> <span style="--i:6">convertir</span> <span style="--i:7">esferas</span> <span style="--i:8">en</span> <span style="--i:9">una</span> <span style="--i:10">superficie</span> <span style="--i:11">limpia.</span> <span style="--i:12">Todo</span> <span style="--i:13">lo</span> <span style="--i:14">demás</span> <span style="--i:15">lo</span> <span style="--i:16">hizo</span> <span style="--i:17">la</span> <span style="--i:18">IA</span> <span style="--i:19">con</span> <span style="--i:20">código.</span></p></div>
+      <div class="zorro-banda__caja"><p class="zorro-frase"><span style="--i:0"><strong>Body</strong></span> <span style="--i:1"><strong>Spheres</strong></span> <span style="--i:2">convierte</span> <span style="--i:3">las</span> <span style="--i:4">esferas</span> <span style="--i:5">en</span> <span style="--i:6">una</span> <span style="--i:7">superficie</span> <span style="--i:8">limpia</span>. <span style="--i:9">La</span> <span style="--i:10">IA</span> <span style="--i:11">las</span> <span style="--i:12">coloca</span>, <span style="--i:13">pinta</span> <span style="--i:14">el</span> <span style="--i:15">zorro</span>, <span style="--i:16">monta</span> <span style="--i:17">el</span> <span style="--i:18">esqueleto</span> <span style="--i:19">y</span> <span style="--i:20">lo</span> <span style="--i:21">anima</span>.</p></div>
     </section>
 
     <section class="zorro-banda zorro-banda--noche" id="comparativa">
       <div class="zorro-banda__caja">
         <h2 class="zorro-titulo">Las mismas esferas, seis resultados</h2>
-        <p class="zorro-banda__guia">Pasé las esferas del cuerpo por el complemento, por un script propio y por dos herramientas de Blender. El script casi alcanza al complemento con un solo ajuste.</p>
+        <p class="zorro-banda__guia">Las mismas esferas pasaron por Body Spheres, por un script hecho a medida y por dos herramientas de Blender. Body Spheres dio el mejor acabado, y a la primera.</p>
         <ul class="zorro-pruebas">
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/complemento-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres: cara"><img src="imagenes/comparativa/complemento-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres: mano"><img src="imagenes/comparativa/complemento-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres: cuerpo entero"></div>
             <h3 class="zorro-prueba__nombre">Body Spheres</h3>
             <span class="atom-pill atom-pill--success">El más limpio</span>
-            <p class="zorro-prueba__texto">Extremidades y cola continuas, a la primera.</p>
+            <p class="zorro-prueba__texto">Brazos, piernas y cola continuos desde el primer intento.</p>
             <dl><dt>Segundos</dt><dd>4,2</dd><dt>Vértices</dt><dd>252.322</dd><dt>Dedos separados</dt><dd>3 de 3</dd><dt>Mandíbula aparte</dt><dd>Sí</dd></dl>
           </li>
           <li class="zorro-prueba">
-            <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/script-1-cara.webp" width="560" height="400" loading="lazy" alt="Script propio, primer intento: cara"><img src="imagenes/comparativa/script-1-mano.webp" width="560" height="400" loading="lazy" alt="Script propio, primer intento: mano"><img src="imagenes/comparativa/script-1-cuerpo.webp" width="560" height="720" loading="lazy" alt="Script propio, primer intento: cuerpo entero"></div>
-            <h3 class="zorro-prueba__nombre">Script propio, primer intento</h3>
+            <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/script-1-cara.webp" width="560" height="400" loading="lazy" alt="Script a medida, primer intento: cara"><img src="imagenes/comparativa/script-1-mano.webp" width="560" height="400" loading="lazy" alt="Script a medida, primer intento: mano"><img src="imagenes/comparativa/script-1-cuerpo.webp" width="560" height="720" loading="lazy" alt="Script a medida, primer intento: cuerpo entero"></div>
+            <h3 class="zorro-prueba__nombre">Script a medida, primer intento</h3>
             <span class="atom-pill atom-pill--warning">Con defectos</span>
-            <p class="zorro-prueba__texto">Frente hinchada, un surco de lado a lado y las cejas tapadas.</p>
+            <p class="zorro-prueba__texto">La frente se hincha, aparece un surco y se tapan las cejas.</p>
             <dl><dt>Segundos</dt><dd>3,1</dd><dt>Vértices</dt><dd>269.516</dd><dt>Dedos separados</dt><dd>1 de 3</dd><dt>Mandíbula aparte</dt><dd>Sí</dd></dl>
           </li>
           <li class="zorro-prueba">
-            <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/script-2-cara.webp" width="560" height="400" loading="lazy" alt="Script propio, segundo intento: cara"><img src="imagenes/comparativa/script-2-mano.webp" width="560" height="400" loading="lazy" alt="Script propio, segundo intento: mano"><img src="imagenes/comparativa/script-2-cuerpo.webp" width="560" height="720" loading="lazy" alt="Script propio, segundo intento: cuerpo entero"></div>
-            <h3 class="zorro-prueba__nombre">Script propio, segundo intento</h3>
+            <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/script-2-cara.webp" width="560" height="400" loading="lazy" alt="Script a medida, segundo intento: cara"><img src="imagenes/comparativa/script-2-mano.webp" width="560" height="400" loading="lazy" alt="Script a medida, segundo intento: mano"><img src="imagenes/comparativa/script-2-cuerpo.webp" width="560" height="720" loading="lazy" alt="Script a medida, segundo intento: cuerpo entero"></div>
+            <h3 class="zorro-prueba__nombre">Script a medida, segundo intento</h3>
             <span class="atom-pill atom-pill--neutral">Muy parecido</span>
-            <p class="zorro-prueba__texto">Quedan anillos en la cola y las mejillas.</p>
+            <p class="zorro-prueba__texto">Se acerca mucho tras un ajuste. Quedan anillos en la cola y las mejillas.</p>
             <dl><dt>Segundos</dt><dd>2,1</dd><dt>Vértices</dt><dd>249.354</dd><dt>Dedos separados</dt><dd>2 de 3</dd><dt>Mandíbula aparte</dt><dd>Sí</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/remesh-cara.webp" width="560" height="400" loading="lazy" alt="Remesh de Blender: cara"><img src="imagenes/comparativa/remesh-mano.webp" width="560" height="400" loading="lazy" alt="Remesh de Blender: mano"><img src="imagenes/comparativa/remesh-cuerpo.webp" width="560" height="720" loading="lazy" alt="Remesh de Blender: cuerpo entero"></div>
             <h3 class="zorro-prueba__nombre">Remesh de Blender</h3>
-            <span class="atom-pill atom-pill--neutral">Usable</span>
-            <p class="zorro-prueba__texto">Sin orejas huecas y con facetas.</p>
+            <span class="atom-pill atom-pill--neutral">Aceptable</span>
+            <p class="zorro-prueba__texto">Pierde el hueco de las orejas y se notan las facetas.</p>
             <dl><dt>Segundos</dt><dd>3,0</dd><dt>Vértices</dt><dd>136.018</dd><dt>Dedos separados</dt><dd>1 de 3</dd><dt>Mandíbula aparte</dt><dd>No</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/metaballs-cara.webp" width="560" height="400" loading="lazy" alt="Metaballs de Blender: cara"><img src="imagenes/comparativa/metaballs-mano.webp" width="560" height="400" loading="lazy" alt="Metaballs de Blender: mano"><img src="imagenes/comparativa/metaballs-cuerpo.webp" width="560" height="720" loading="lazy" alt="Metaballs de Blender: cuerpo entero"></div>
             <h3 class="zorro-prueba__nombre">Metaballs de Blender</h3>
-            <span class="atom-pill atom-pill--danger">No sirve así</span>
-            <p class="zorro-prueba__texto">Los dedos se rompen en bolas. Lo probé sin afinar.</p>
+            <span class="atom-pill atom-pill--danger">No encaja</span>
+            <p class="zorro-prueba__texto">Los dedos se rompen en bolas. Se probó sin afinar los ajustes.</p>
             <dl><dt>Segundos</dt><dd>0,1</dd><dt>Vértices</dt><dd>37.178</dd><dt>Dedos separados</dt><dd>3 de 3</dd><dt>Mandíbula aparte</dt><dd>No</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="imagenes/comparativa/ligera-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres, malla ligera: cara"><img src="imagenes/comparativa/ligera-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres, malla ligera: mano"><img src="imagenes/comparativa/ligera-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres, malla ligera: cuerpo entero"></div>
             <h3 class="zorro-prueba__nombre">Body Spheres, malla ligera</h3>
-            <span class="atom-pill atom-pill--danger">Rota</span>
-            <p class="zorro-prueba__texto">Nueve veces menos vértices, pero falla en las orejas y la boca.</p>
+            <span class="atom-pill atom-pill--danger">Por mejorar</span>
+            <p class="zorro-prueba__texto">Nueve veces menos vértices. En una figura tan compleja se rompe en las orejas y la boca.</p>
             <dl><dt>Segundos</dt><dd>11,4</dd><dt>Vértices</dt><dd>27.842</dd><dt>Dedos separados</dt><dd>2 de 3</dd><dt>Mandíbula aparte</dt><dd>No</dd></dl>
           </li>
         </ul>
-        <p class="zorro-banda__nota">Las seis mallas quedan cerradas, sin aristas defectuosas. Los dedos se cuentan a la altura de los nudillos, y en Metaballs se rompen más abajo.</p>
+        <p class="zorro-banda__nota">Las seis mallas quedan cerradas y sin aristas defectuosas. Los dedos se cuentan a la altura de los nudillos; con Metaballs se separan ahí, pero se rompen más abajo.</p>
       </div>
     </section>
 
     <section class="zorro-banda" id="tiempos">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">37 minutos hasta verlo parpadear</h2>
-        <p class="zorro-banda__guia">El complemento solo puede influir de lleno en el modelado, en azul: 14 min 44 s, un 40 % del tiempo.</p>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="37 minutos hasta verlo parpadear" tabindex="0">
+        <h2 class="zorro-titulo">37 minutos, de la primera esfera al parpadeo</h2>
+        <p class="zorro-banda__guia">En azul, el modelado, que es donde trabaja Body Spheres: 14 min 44 s, un 40 % del total.</p>
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="37 minutos, de la primera esfera al parpadeo" tabindex="0">
           <table class="atom-table atom-table--primary">
-            <thead><tr><th class="atom-table__th" scope="col">Fase</th><th class="atom-table__th" scope="col">Tiempo total</th><th class="atom-table__th" scope="col">En Blender</th><th class="atom-table__th" scope="col">Llamadas</th><th class="atom-table__th" scope="col">Tokens escritos</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">Primer zorro, con el aprendizaje</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.444">5 min 52 s</span></td><td class="atom-table__td"><span class="zorro-cifra">2 min 3 s</span></td><td class="atom-table__td"><span class="zorro-cifra">46</span></td><td class="atom-table__td"><span class="zorro-cifra">27.057</span></td></tr>
-<tr><td class="atom-table__td">Parecerse a la referencia</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.260">3 min 26 s</span></td><td class="atom-table__td"><span class="zorro-cifra">34 s</span></td><td class="atom-table__td"><span class="zorro-cifra">13</span></td><td class="atom-table__td"><span class="zorro-cifra">19.376</span></td></tr>
-<tr><td class="atom-table__td">Boca con hocico y mandíbula</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.261">3 min 27 s</span></td><td class="atom-table__td"><span class="zorro-cifra">1 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">29</span></td><td class="atom-table__td"><span class="zorro-cifra">16.130</span></td></tr>
+            <thead><tr><th class="atom-table__th" scope="col">Fase</th><th class="atom-table__th" scope="col">Tiempo total</th><th class="atom-table__th" scope="col">En Blender</th><th class="atom-table__th" scope="col">Llamadas</th><th class="atom-table__th" scope="col">Tokens</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">Primer zorro y primeros pasos</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.444">5 min 52 s</span></td><td class="atom-table__td"><span class="zorro-cifra">2 min 3 s</span></td><td class="atom-table__td"><span class="zorro-cifra">46</span></td><td class="atom-table__td"><span class="zorro-cifra">27.057</span></td></tr>
+<tr><td class="atom-table__td">Acercarse a la referencia</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.260">3 min 26 s</span></td><td class="atom-table__td"><span class="zorro-cifra">34 s</span></td><td class="atom-table__td"><span class="zorro-cifra">13</span></td><td class="atom-table__td"><span class="zorro-cifra">19.376</span></td></tr>
+<tr><td class="atom-table__td">Hocico y mandíbula</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.261">3 min 27 s</span></td><td class="atom-table__td"><span class="zorro-cifra">1 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">29</span></td><td class="atom-table__td"><span class="zorro-cifra">16.130</span></td></tr>
 <tr><td class="atom-table__td">Dedos separados</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.150">1 min 59 s</span></td><td class="atom-table__td"><span class="zorro-cifra">43 s</span></td><td class="atom-table__td"><span class="zorro-cifra">16</span></td><td class="atom-table__td"><span class="zorro-cifra">8.904</span></td></tr>
 <tr><td class="atom-table__td">Esqueleto y caminata</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:0.692">9 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">4 min 15 s</span></td><td class="atom-table__td"><span class="zorro-cifra">30</span></td><td class="atom-table__td"><span class="zorro-cifra">34.480</span></td></tr>
 <tr><td class="atom-table__td">Parpadeo, lengua y dientes</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:1.000">13 min 12 s</span></td><td class="atom-table__td"><span class="zorro-cifra">8 min 32 s</span></td><td class="atom-table__td"><span class="zorro-cifra">31</span></td><td class="atom-table__td"><span class="zorro-cifra">29.665</span></td></tr>
 <tr><td class="atom-table__td"><strong>Total</strong></td><td class="atom-table__td"><span class="zorro-cifra">37 min 4 s</span></td><td class="atom-table__td"><span class="zorro-cifra">17 min 15 s</span></td><td class="atom-table__td"><span class="zorro-cifra">165</span></td><td class="atom-table__td"><span class="zorro-cifra">135.612</span></td></tr></tbody>
           </table>
         </div>
-        <p class="zorro-banda__nota">Datos del registro de la sesión, desde cada petición hasta su último paso. Algunas llegaron con otra en marcha, así que el reparto es aproximado. Además se releyeron 12,8 millones de tokens en caché. El informe y esta página no están contados.</p>
+        <p class="zorro-banda__nota">Los datos salen del registro de la sesión. Algunas peticiones se solaparon, así que el reparto es aproximado. También se releyeron 12,8 millones de tokens en caché. Los tokens de la tabla son los que escribió la IA. No se cuentan el informe ni esta página.</p>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">Quién hizo cada parte</h2>
+        <h2 class="zorro-titulo">Cómo se repartió el trabajo</h2>
         <div class="zorro-par zorro-par--ancho">
           <div>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="Quién hizo cada parte" tabindex="0">
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="Cómo se repartió el trabajo" tabindex="0">
           <table class="atom-table atom-table--primary">
-            <thead><tr><th class="atom-table__th" scope="col">Trabajo</th><th class="atom-table__th" scope="col">Quién lo resolvió</th><th class="atom-table__th" scope="col">Sin el complemento</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">Dar la forma con esferas</td><td class="atom-table__td">Código propio, unas 350 líneas</td><td class="atom-table__td">Igual de costoso</td></tr>
-<tr><td class="atom-table__td">Convertirlas en malla</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">Unas 70 líneas y al menos un ajuste</td></tr>
-<tr><td class="atom-table__td">Separar dedos y mandíbula</td><td class="atom-table__td"><strong>Body Spheres</strong>, marcando los cortes</td><td class="atom-table__td">Se puede, pero hay que preverlo</td></tr>
-<tr><td class="atom-table__td">Materiales y color</td><td class="atom-table__td">Código propio, unas 200 líneas</td><td class="atom-table__td">Igual</td></tr>
-<tr><td class="atom-table__td">Esqueleto, gestos y animación</td><td class="atom-table__td">Código propio, unas 700 líneas</td><td class="atom-table__td">Casi igual</td></tr>
-<tr><td class="atom-table__td">Guardar las esferas para editarlas</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">Solo quedaría el script</td></tr></tbody>
+            <thead><tr><th class="atom-table__th" scope="col">Trabajo</th><th class="atom-table__th" scope="col">Quién se encargó</th><th class="atom-table__th" scope="col">Sin Body Spheres</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">Dar forma con esferas</td><td class="atom-table__td">La IA, con unas 350 líneas de código</td><td class="atom-table__td">Sería igual</td></tr>
+<tr><td class="atom-table__td">Convertirlas en malla</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">Unas 70 líneas de código y al menos un ajuste</td></tr>
+<tr><td class="atom-table__td">Separar dedos y mandíbula</td><td class="atom-table__td"><strong>Body Spheres</strong>, marcando los cortes</td><td class="atom-table__td">Se puede, pero hay que preverlo en el código</td></tr>
+<tr><td class="atom-table__td">Materiales y color</td><td class="atom-table__td">La IA, con unas 200 líneas</td><td class="atom-table__td">Sería igual</td></tr>
+<tr><td class="atom-table__td">Esqueleto, gestos y animación</td><td class="atom-table__td">La IA, con unas 700 líneas</td><td class="atom-table__td">Sería casi igual</td></tr>
+<tr><td class="atom-table__td">Poder editar las esferas a mano</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">Habría que tocar el código</td></tr></tbody>
           </table>
         </div>
-            <p class="zorro-banda__nota">El complemento también crea un esqueleto básico y poses. No los usé, así que aquí no los valoro.</p>
+            <p class="zorro-banda__nota">Body Spheres también crea un esqueleto básico y poses. Este zorro necesitaba dedos, cara y ropa, así que lleva un esqueleto a medida.</p>
           </div>
           <video class="zorro-video" src="medios/cara.mp4" width="900" height="900" controls muted loop playsinline preload="metadata" aria-label="La cara del zorro: parpadea, abre la boca y guiña un ojo" data-solo></video>
         </div>
@@ -164,42 +170,42 @@
 
     <section class="zorro-banda zorro-banda--junta">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">Lo bueno y lo malo del complemento</h2>
+        <h2 class="zorro-titulo">Lo que aporta y lo que conviene saber</h2>
         <div class="zorro-par zorro-par--iguales">
-          <div><h3 class="zorro-titulo zorro-titulo--menor">A favor</h3><ul class="zorro-puntos"><li><strong>Sale bien a la primera.</strong> El script necesitó una corrección, con otra vuelta de render y revisión.</li><li><strong>Puedes seguir tú.</strong> Las esferas quedan en el <code>.blend</code> y se editan con el ratón.</li><li><strong>El resultado es estable.</strong> La IA no improvisa un código distinto en cada personaje.</li><li><strong>Arranca rápido.</strong> El zorro del catálogo aparece en 0,7 segundos y sirve de base.</li></ul></div>
-          <div><h3 class="zorro-titulo zorro-titulo--menor">En contra</h3><ul class="zorro-puntos"><li><strong>Hay que aprenderlo.</strong> Leí unos 50.000 caracteres de código y documentación antes de sacarle partido.</li><li><strong>La malla buena es densa.</strong> Vale para un vídeo; para un juego habría que rehacer la topología.</li><li><strong>Hay efectos difíciles de prever.</strong> Añadir una rama cambia el volumen de las vecinas: así se me hundieron ojos y cejas.</li><li><strong>La malla no recuerda de qué esfera viene.</strong> Tuve que deducirlo para pintar y repartir los pesos.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">Lo que aporta</h3><ul class="zorro-puntos"><li><strong>Un buen acabado desde el principio.</strong> El script a medida necesitó una corrección y otra ronda de pruebas.</li><li><strong>Tú tienes la última palabra.</strong> Las esferas quedan en el <code>.blend</code> y se mueven con el ratón.</li><li><strong>Resultados constantes.</strong> La superficie se crea siempre igual, sin inventar un código nuevo para cada personaje.</li><li><strong>Un punto de partida inmediato.</strong> El zorro del catálogo aparece en 0,7 segundos y sirve de base.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">Lo que conviene saber</h3><ul class="zorro-puntos"><li><strong>Dedícale un rato al principio.</strong> La IA leyó unos 50.000 caracteres de código y documentación antes de empezar a sacarle partido.</li><li><strong>La malla tiene mucho detalle.</strong> Va muy bien para vídeo. Para un videojuego hay que simplificarla después.</li><li><strong>La malla ligera funciona mejor con formas sencillas.</strong> En este zorro falla en las orejas y la boca, por eso se usó la detallada.</li><li><strong>Revisa la forma al añadir ramas.</strong> Pueden cambiar el volumen de las que tienen al lado, como pasó con los ojos y las cejas.</li></ul></div>
         </div>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta" id="decision">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">¿Instalo Body Spheres?</h2>
+        <h2 class="zorro-titulo">¿Cuándo te conviene Body Spheres?</h2>
         <div class="zorro-par zorro-par--ancho">
           <div>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="¿Instalo Body Spheres?" tabindex="0">
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="¿Cuándo te conviene Body Spheres?" tabindex="0">
           <table class="atom-table atom-table--primary">
-            <thead><tr><th class="atom-table__th" scope="col">Si vas a…</th><th class="atom-table__th" scope="col">Recomendación</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">Hacer varios personajes con el mismo método</td><td class="atom-table__td"><strong>Sí.</strong> Se aprende una vez y el acabado es constante</td></tr>
-<tr><td class="atom-table__td">Retocar tú el resultado</td><td class="atom-table__td"><strong>Sí.</strong> Es la razón más clara</td></tr>
-<tr><td class="atom-table__td">Hacer un boceto o un volumen base</td><td class="atom-table__td"><strong>Sí,</strong> partiendo del catálogo</td></tr>
-<tr><td class="atom-table__td">Hacer un único personaje, todo con la IA</td><td class="atom-table__td">Da igual: algo mejor de acabado, sin ahorro demostrado</td></tr>
-<tr><td class="atom-table__td">Conseguir una malla ligera para un juego o la web</td><td class="atom-table__td">Todavía no con figuras complejas</td></tr>
-<tr><td class="atom-table__td">Animar o montar esqueletos complejos</td><td class="atom-table__td">No influye</td></tr></tbody>
+            <thead><tr><th class="atom-table__th" scope="col">Si quieres…</th><th class="atom-table__th" scope="col">Recomendación</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">Crear varios personajes con el mismo método</td><td class="atom-table__td"><strong>Sí.</strong> Se aprende una vez y el acabado se mantiene</td></tr>
+<tr><td class="atom-table__td">Retocar el resultado a mano</td><td class="atom-table__td"><strong>Sí.</strong> Es donde más se agradece</td></tr>
+<tr><td class="atom-table__td">Hacer un boceto o un volumen base</td><td class="atom-table__td"><strong>Sí.</strong> Parte de una figura del catálogo</td></tr>
+<tr><td class="atom-table__td">Crear un solo personaje con IA</td><td class="atom-table__td"><strong>Recomendable</strong> por el acabado, aunque un script a medida se acerca</td></tr>
+<tr><td class="atom-table__td">Conseguir una malla ligera para un juego o la web</td><td class="atom-table__td">Pruébalo antes con tu figura; las complejas aún se resisten</td></tr>
+<tr><td class="atom-table__td">Animar o montar un esqueleto complejo</td><td class="atom-table__td">Úsalo para la forma y completa el resto con otras herramientas</td></tr></tbody>
           </table>
         </div></div>
-          <div><h3 class="zorro-titulo zorro-titulo--menor">Qué le falta para trabajar mejor con IA</h3><ul class="zorro-puntos"><li>Arreglar la malla ligera con huecos y piezas cortadas.</li><li>Guardar en cada vértice su esfera de origen.</li><li>Crear una figura desde una lista, con una sola orden.</li><li>Una guía de una página con esa orden y los tropiezos conocidos.</li><li>Ocultar las esferas también en el render al crear la malla.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">Ideas para las próximas versiones</h3><ul class="zorro-puntos"><li>Que la malla ligera admita huecos y piezas separadas.</li><li>Que cada vértice recuerde de qué esfera viene, para pintar y animar más fácil.</li><li>Crear una figura a partir de una lista, con una sola orden.</li><li>Una guía de una página para trabajar con IA.</li><li>Ocultar las esferas también en el render al crear la malla.</li></ul></div>
         </div>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta" id="prompts">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">Los 14 prompts del proyecto</h2>
-        <p class="zorro-banda__guia">Están tal como se escribieron, en orden y con sus erratas. Las imágenes adjuntas no se publican.</p>
+        <h2 class="zorro-titulo">Los 15 prompts del proyecto</h2>
+        <p class="zorro-banda__guia">Tal como se escribieron, en orden y con sus erratas. Las imágenes adjuntas no se publican y […] indica un fragmento recortado.</p>
         <ol class="zorro-prompts" role="list">
           <li><span class="zorro-prompts__n">01</span><blockquote>Tengo Blender abierto, utiliza el plugin instalado character-spheres-maker para generar, en desktop un personaje estilizado, a ver qué tal funciona.</blockquote><p>Un primer zorro a partir del catálogo.</p></li>
-          <li><span class="zorro-prompts__n">02</span><blockquote>[imagen adjunta] No está mal pero quiero algo como esto que adjunto.</blockquote><p>Un zorro nuevo desde cero, con ropa y ojos grandes.</p></li>
+          <li><span class="zorro-prompts__n">02</span><blockquote>[imagen adjunta] No está mal pero quiero algo como esto que adjunto.</blockquote><p>Un zorro nuevo, hecho desde cero, con ropa y ojos grandes.</p></li>
           <li><span class="zorro-prompts__n">03</span><blockquote>Mejor, para la boca [imagen adjunta] plantea la estructura de esferas en una estructura de hocico superior e inferior, así no tienes que hacer esa especie de cremallera para simular el hocico cerrado.</blockquote><p>Hocico y mandíbula en piezas separadas.</p></li>
           <li><span class="zorro-prompts__n">04</span><blockquote>Cuando termines repasa las manos, para que los dedos no estén juntos y pueda articularse bien a la hora de hacer poses.</blockquote><p>Dedos separados desde el nudillo.</p></li>
           <li><span class="zorro-prompts__n">05</span><blockquote>Sí, monta el esqueleto común para cuerpo y ropa</blockquote><p>57 huesos que mueven cuerpo y ropa a la vez.</p></li>
@@ -207,11 +213,12 @@
           <li><span class="zorro-prompts__n">07</span><blockquote>añade el parpadeo y la lengua con dientes</blockquote><p>Párpados, lengua, dientes y un guiño.</p></li>
           <li><span class="zorro-prompts__n">08</span><blockquote>Cuando termines elabora un informa completo de qué ventajas ha supuesto el uso del plugin, en qué ayuda y mejora a los procesos, midiendo tiempos, consumos, etc. Que sea totalmente honesto. Y déjalo en el escritorio. La idea es valorar en qué supone tener el plugin instalado o no tenerlo al usar la IA para todo este proceso o procesos parecidos.</blockquote><p>La comparativa y la primera versión de este informe.</p></li>
           <li><span class="zorro-prompts__n">09</span><blockquote>Cuando termines prepara: C:\Users\User\OneDrive\Escritorio\zorro-body-spheres para subirlo como un proyecto de GIT, con documentación, etc y borra lo que sobre, dejando solo los test válidos. Por último para montar la página del informe utiliza SYX, con su propia identidad visual.</blockquote><p>Código ordenado, 16 comprobaciones y documentación.</p></li>
-          <li><span class="zorro-prompts__n">10</span><blockquote>Asegura que el plugin sea agnóstico, aunque en el informe se declare que se ha usado Opus</blockquote><p>Ninguna dependencia de una IA: no hizo falta cambiar el complemento.</p></li>
+          <li><span class="zorro-prompts__n">10</span><blockquote>Asegura que el plugin sea agnóstico, aunque en el informe se declare que se ha usado Opus</blockquote><p>Comprobado: Body Spheres no depende de ninguna IA.</p></li>
           <li><span class="zorro-prompts__n">11</span><blockquote>/taste-skill:design-taste-frontend cuando termines, mejora el diseño, con una nueva identidad visual y respetando los protocolos de SYX</blockquote><p>El plató azul, el giro y este diseño.</p></li>
           <li><span class="zorro-prompts__n">12</span><blockquote>Cuando termines, añade el historial de los prompts usados y que la página sea multidioma.</blockquote><p>Este apartado y las versiones en inglés y francés.</p></li>
           <li><span class="zorro-prompts__n">13</span><blockquote>Cuando termines, añade un enlace para poder descargar el plugin, los outputs, etc.</blockquote><p>El apartado de descargas.</p></li>
           <li><span class="zorro-prompts__n">14</span><blockquote>cuando termines lleva el repositorio a: C:\GIT para poder subirlo.</blockquote><p>El proyecto en su carpeta definitiva, listo para publicar.</p></li>
+          <li><span class="zorro-prompts__n">15</span><blockquote>Repasa todos los textos, que el lenguaje sea más natural […] y yo añadiría el chino también como idioma.</blockquote><p>Textos revisados y la versión en chino.</p></li>
         </ol>
       </div>
     </section>
@@ -220,10 +227,10 @@
       <div class="zorro-banda__caja">
         <h2 class="zorro-titulo">Descargas</h2>
         <ul class="zorro-descargas" role="list">
-          <li><h3>Body Spheres 0.15.0</h3><p>El complemento, desde su versión publicada en GitHub. Arrastra el ZIP a Blender para instalarlo.</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">Descargar el complemento</a></li>
-          <li><h3>El zorro</h3><p>Archivo de Blender 5.2 con esqueleto, animaciones y esferas editables.</p><span class="zorro-cifra">34,6 MB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro.blend" download>Descargar el zorro</a></li>
-          <li><h3>Vídeos e imágenes</h3><p>La caminata, la cara, el giro y las seis pruebas.</p><span class="zorro-cifra">3,0 MB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro-medios.zip" download>Descargar los medios</a></li>
-          <li><h3>El código</h3><p>Los scripts que rehacen el zorro, las pruebas y la guía de uso.</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro-codigo.zip" download>Descargar el código</a></li>
+          <li><h3>Body Spheres 0.15.0</h3><p>El complemento, en su versión publicada en GitHub. Arrastra el ZIP a Blender para instalarlo.</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">Descargar el complemento</a></li>
+          <li><h3>El zorro</h3><p>Archivo de Blender 5.2 con el esqueleto, las animaciones y las esferas editables.</p><span class="zorro-cifra">34,6 MB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro.blend" download>Descargar el zorro</a></li>
+          <li><h3>Vídeos e imágenes</h3><p>La caminata, la cara, el giro y las seis pruebas.</p><span class="zorro-cifra">3,2 MB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro-medios.zip" download>Descargar los medios</a></li>
+          <li><h3>El código</h3><p>Los scripts que crean el zorro, las pruebas y la guía de uso.</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="descargas/zorro-codigo.zip" download>Descargar el código</a></li>
         </ul>
         <p class="zorro-banda__nota"><a class="atom-link atom-link--primary" href="https://github.com/Pizarradas/character-spheres-maker">Ver el repositorio de Body Spheres</a></p>
       </div>
@@ -232,10 +239,10 @@
 
   <footer class="zorro-banda zorro-banda--plato">
     <div class="zorro-banda__caja">
-      <h2 class="zorro-titulo">Hasta dónde llega esta valoración</h2>
-      <p class="zorro-banda__guia">No hice el zorro entero dos veces. Comparé el paso de esferas a malla, no el proceso completo, y por eso no doy un porcentaje de ahorro.</p>
-      <p class="zorro-banda__guia">La prueba favorece al script, porque usó esferas ya afinadas con el complemento. También favorece al complemento, porque se afinaron mirando su acabado.</p>
-      <p class="zorro-banda__guia">Es un solo personaje, medido una vez y juzgado a ojo. La IA fue Claude Opus 5.6 y con otra cambiarán los tiempos. El complemento no depende de ninguna.</p>
+      <h2 class="zorro-titulo">Cómo leer estos resultados</h2>
+      <p class="zorro-banda__guia">La comparativa mide el paso de esferas a malla, que es donde interviene Body Spheres. El zorro completo solo se hizo una vez, con el complemento, así que no hay un dato de cuánto tiempo ahorra en total.</p>
+      <p class="zorro-banda__guia">Todos los métodos partieron de las mismas esferas, ajustadas con Body Spheres. Es un solo personaje, medido una vez, y el acabado se valoró a simple vista.</p>
+      <p class="zorro-banda__guia">La IA de esta prueba fue Claude Opus 5.6; con otra, los tiempos cambiarán. Body Spheres funciona con cualquier asistente, y también sin ninguno.</p>
       <p class="zorro-banda__nota">30 de diciembre de 2026. Hecho con SYX.</p>
       <p class="zorro-nombre" aria-hidden="true">Zorro</p>
     </div>

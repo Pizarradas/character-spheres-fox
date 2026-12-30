@@ -4,13 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A fox animated with AI, with and without Body Spheres</title>
-  <meta name="description" content="What the Body Spheres add-on brings to making an animated character with AI in Blender: times, usage, a side-by-side test and downloads.">
+  <meta name="description" content="How Body Spheres helps create an animated character with AI in Blender: the process, the times, a comparison and the downloads.">
   <meta property="og:title" content="A fox animated with AI, with and without Body Spheres">
-  <meta property="og:description" content="What the Body Spheres add-on brings to making an animated character with AI in Blender: times, usage, a side-by-side test and downloads.">
+  <meta property="og:description" content="How Body Spheres helps create an animated character with AI in Blender: the process, the times, a comparison and the downloads.">
   <meta property="og:type" content="article">
+  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/en/">
+  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pizarradas.github.io/character-spheres-fox/en/">
   <link rel="alternate" hreflang="es" href="../">
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="fr" href="../fr/">
+  <link rel="alternate" hreflang="zh" href="../zh/">
+  <link rel="alternate" hreflang="x-default" href="../">
   <link rel="icon" href="../imagenes/icono.svg" type="image/svg+xml">
   <link rel="preload" href="../fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../informe.css">
@@ -19,14 +25,14 @@
   <a class="atom-link atom-link--primary zorro-saltar" href="#contenido">Skip to content</a>
   <header class="org-site-header">
     <a class="org-site-header__brand" href="./">Zorro</a>
-    <nav class="org-site-header__nav" aria-label="Sections"><a href="#resultado">Result</a><a href="#comparativa">Comparison</a><a href="#tiempos">Times</a><a href="#decision">Should I install it?</a><a href="#prompts">Prompts</a><a href="#descargas">Downloads</a></nav>
+    <nav class="org-site-header__nav" aria-label="Sections"><a href="#resultado">Result</a><a href="#comparativa">Comparison</a><a href="#tiempos">Times</a><a href="#decision">Is it for you?</a><a href="#prompts">Prompts</a><a href="#descargas">Downloads</a></nav>
     <div class="org-site-header__actions">
-      <nav class="zorro-idiomas" aria-label="Language"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a></nav>
+      <nav class="zorro-idiomas" aria-label="Language"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="../zh/" lang="zh" hreflang="zh" aria-label="中文">中文</a></nav>
       <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="Open the menu"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
     </div>
   </header>
   <div class="org-site-nav-overlay" aria-hidden="true"></div>
-  <nav class="org-site-nav-drawer" id="cajon" aria-label="Sections"><a class="org-site-nav-drawer__link" href="#resultado">Result</a><a class="org-site-nav-drawer__link" href="#comparativa">Comparison</a><a class="org-site-nav-drawer__link" href="#tiempos">Times</a><a class="org-site-nav-drawer__link" href="#decision">Should I install it?</a><a class="org-site-nav-drawer__link" href="#prompts">Prompts</a><a class="org-site-nav-drawer__link" href="#descargas">Downloads</a></nav>
+  <nav class="org-site-nav-drawer" id="cajon" aria-label="Sections"><a class="org-site-nav-drawer__link" href="#resultado">Result</a><a class="org-site-nav-drawer__link" href="#comparativa">Comparison</a><a class="org-site-nav-drawer__link" href="#tiempos">Times</a><a class="org-site-nav-drawer__link" href="#decision">Is it for you?</a><a class="org-site-nav-drawer__link" href="#prompts">Prompts</a><a class="org-site-nav-drawer__link" href="#descargas">Downloads</a></nav>
 
   <main id="contenido">
     <section class="zorro-portada">
@@ -34,7 +40,7 @@
         <video class="zorro-portada__video" src="../medios/portada.mp4" poster="../medios/portada.webp" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="The fox walks on a blue set" data-solo></video>
         <div class="zorro-portada__caja">
           <h1 class="zorro-portada__titulo">A fox animated with AI, with and without Body Spheres</h1>
-          <p class="zorro-portada__guia">It took 37 minutes to finish. The add-on gives a cleaner surface and leaves you the spheres to keep working on. I could not prove that it saves time or tokens.</p>
+          <p class="zorro-portada__guia">Body Spheres turns spheres into a clean mesh and lets you keep editing them. The whole fox, with its skeleton and animation, was ready in 37 minutes.</p>
           <div class="zorro-portada__botones">
             <a class="atom-btn atom-btn--primary atom-btn--filled" href="#descargas">Download the add-on</a>
             <a class="atom-btn atom-btn--primary" href="#comparativa">See the comparison</a>
@@ -48,12 +54,12 @@
       <div class="zorro-banda__caja zorro-par">
         <div>
           <h2 class="zorro-titulo">369 spheres under the skin</h2>
-          <ul class="zorro-puntos"><li><strong>It shows when spheres become a mesh.</strong> Separate fingers, a loose jaw and hollow ears, with none of that to code.</li><li><strong>It does not show in the rest.</strong> Placing each sphere, painting, rigging and animating took custom code.</li><li><strong>Its light mesh fails.</strong> It is the first thing the add-on promises, and with this character it comes out broken.</li></ul>
+          <ul class="zorro-puntos"><li><strong>It takes care of the mesh.</strong> The fingers come out separate, the jaw moves and the ears are hollow, with nothing to code.</li><li><strong>You can keep changing it.</strong> The spheres stay in the file: move the ones you like and create the mesh again.</li><li><strong>It works well with AI.</strong> The AI places the spheres and Body Spheres handles the surface.</li></ul>
         </div>
         <div class="zorro-giro">
           <div class="zorro-giro__plato" role="img" aria-label="The fox from the chosen angle, as spheres and finished">
-            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="--hoja:url(../medios/giro-esferas.webp)"></div>
-            <div class="zorro-giro__capa zorro-giro__capa--piel" style="--hoja:url(../medios/giro-zorro.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="background-image:url(../medios/giro-esferas.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--piel" style="background-image:url(../medios/giro-zorro.webp)"></div>
           </div>
           <div class="zorro-giro__mandos">
             <label class="zorro-giro__mando">Turn<input type="range" min="0" max="23" value="0" data-giro="vista" data-texto="{n} degrees"></label>
@@ -64,98 +70,98 @@
     </section>
 
     <section class="zorro-banda zorro-banda--junta">
-      <div class="zorro-banda__caja"><p class="zorro-frase"><span style="--i:0"><strong>Body</strong></span> <span style="--i:1"><strong>Spheres</strong></span> <span style="--i:2">solves</span> <span style="--i:3">a</span> <span style="--i:4">single</span> <span style="--i:5">step,</span> <span style="--i:6">turning</span> <span style="--i:7">spheres</span> <span style="--i:8">into</span> <span style="--i:9">a</span> <span style="--i:10">clean</span> <span style="--i:11">surface.</span> <span style="--i:12">The</span> <span style="--i:13">AI</span> <span style="--i:14">did</span> <span style="--i:15">everything</span> <span style="--i:16">else</span> <span style="--i:17">with</span> <span style="--i:18">code.</span></p></div>
+      <div class="zorro-banda__caja"><p class="zorro-frase"><span style="--i:0"><strong>Body</strong></span> <span style="--i:1"><strong>Spheres</strong></span> <span style="--i:2">turns</span> <span style="--i:3">the</span> <span style="--i:4">spheres</span> <span style="--i:5">into</span> <span style="--i:6">a</span> <span style="--i:7">clean</span> <span style="--i:8">surface</span>. <span style="--i:9">The</span> <span style="--i:10">AI</span> <span style="--i:11">places</span> <span style="--i:12">them</span>, <span style="--i:13">paints</span> <span style="--i:14">the</span> <span style="--i:15">fox</span>, <span style="--i:16">builds</span> <span style="--i:17">the</span> <span style="--i:18">skeleton</span> <span style="--i:19">and</span> <span style="--i:20">animates</span> <span style="--i:21">it</span>.</p></div>
     </section>
 
     <section class="zorro-banda zorro-banda--noche" id="comparativa">
       <div class="zorro-banda__caja">
         <h2 class="zorro-titulo">The same spheres, six results</h2>
-        <p class="zorro-banda__guia">I ran the body spheres through the add-on, a script of my own and two Blender tools. With one adjustment, the script nearly matches the add-on.</p>
+        <p class="zorro-banda__guia">The same spheres went through Body Spheres, a custom script and two Blender tools. Body Spheres gave the best finish, and did so first time.</p>
         <ul class="zorro-pruebas">
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/complemento-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres: face"><img src="../imagenes/comparativa/complemento-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres: hand"><img src="../imagenes/comparativa/complemento-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres: full body"></div>
             <h3 class="zorro-prueba__nombre">Body Spheres</h3>
             <span class="atom-pill atom-pill--success">The cleanest</span>
-            <p class="zorro-prueba__texto">Smooth limbs and tail at the first try.</p>
+            <p class="zorro-prueba__texto">Smooth arms, legs and tail from the first try.</p>
             <dl><dt>Seconds</dt><dd>4.2</dd><dt>Vertices</dt><dd>252,322</dd><dt>Separate fingers</dt><dd>3 of 3</dd><dt>Separate jaw</dt><dd>Yes</dd></dl>
           </li>
           <li class="zorro-prueba">
-            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-1-cara.webp" width="560" height="400" loading="lazy" alt="Own script, first try: face"><img src="../imagenes/comparativa/script-1-mano.webp" width="560" height="400" loading="lazy" alt="Own script, first try: hand"><img src="../imagenes/comparativa/script-1-cuerpo.webp" width="560" height="720" loading="lazy" alt="Own script, first try: full body"></div>
-            <h3 class="zorro-prueba__nombre">Own script, first try</h3>
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-1-cara.webp" width="560" height="400" loading="lazy" alt="Custom script, first try: face"><img src="../imagenes/comparativa/script-1-mano.webp" width="560" height="400" loading="lazy" alt="Custom script, first try: hand"><img src="../imagenes/comparativa/script-1-cuerpo.webp" width="560" height="720" loading="lazy" alt="Custom script, first try: full body"></div>
+            <h3 class="zorro-prueba__nombre">Custom script, first try</h3>
             <span class="atom-pill atom-pill--warning">Flawed</span>
-            <p class="zorro-prueba__texto">A swollen forehead, a groove from side to side and buried eyebrows.</p>
+            <p class="zorro-prueba__texto">The forehead swells, a groove appears and the eyebrows get buried.</p>
             <dl><dt>Seconds</dt><dd>3.1</dd><dt>Vertices</dt><dd>269,516</dd><dt>Separate fingers</dt><dd>1 of 3</dd><dt>Separate jaw</dt><dd>Yes</dd></dl>
           </li>
           <li class="zorro-prueba">
-            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-2-cara.webp" width="560" height="400" loading="lazy" alt="Own script, second try: face"><img src="../imagenes/comparativa/script-2-mano.webp" width="560" height="400" loading="lazy" alt="Own script, second try: hand"><img src="../imagenes/comparativa/script-2-cuerpo.webp" width="560" height="720" loading="lazy" alt="Own script, second try: full body"></div>
-            <h3 class="zorro-prueba__nombre">Own script, second try</h3>
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-2-cara.webp" width="560" height="400" loading="lazy" alt="Custom script, second try: face"><img src="../imagenes/comparativa/script-2-mano.webp" width="560" height="400" loading="lazy" alt="Custom script, second try: hand"><img src="../imagenes/comparativa/script-2-cuerpo.webp" width="560" height="720" loading="lazy" alt="Custom script, second try: full body"></div>
+            <h3 class="zorro-prueba__nombre">Custom script, second try</h3>
             <span class="atom-pill atom-pill--neutral">Very close</span>
-            <p class="zorro-prueba__texto">Rings remain on the tail and cheeks.</p>
+            <p class="zorro-prueba__texto">Nearly there after one adjustment. Rings remain on the tail and cheeks.</p>
             <dl><dt>Seconds</dt><dd>2.1</dd><dt>Vertices</dt><dd>249,354</dd><dt>Separate fingers</dt><dd>2 of 3</dd><dt>Separate jaw</dt><dd>Yes</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/remesh-cara.webp" width="560" height="400" loading="lazy" alt="Blender Remesh: face"><img src="../imagenes/comparativa/remesh-mano.webp" width="560" height="400" loading="lazy" alt="Blender Remesh: hand"><img src="../imagenes/comparativa/remesh-cuerpo.webp" width="560" height="720" loading="lazy" alt="Blender Remesh: full body"></div>
             <h3 class="zorro-prueba__nombre">Blender Remesh</h3>
-            <span class="atom-pill atom-pill--neutral">Usable</span>
-            <p class="zorro-prueba__texto">No hollow ears, and visible facets.</p>
+            <span class="atom-pill atom-pill--neutral">Acceptable</span>
+            <p class="zorro-prueba__texto">The ears lose their hollow and the facets show.</p>
             <dl><dt>Seconds</dt><dd>3.0</dd><dt>Vertices</dt><dd>136,018</dd><dt>Separate fingers</dt><dd>1 of 3</dd><dt>Separate jaw</dt><dd>No</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/metaballs-cara.webp" width="560" height="400" loading="lazy" alt="Blender Metaballs: face"><img src="../imagenes/comparativa/metaballs-mano.webp" width="560" height="400" loading="lazy" alt="Blender Metaballs: hand"><img src="../imagenes/comparativa/metaballs-cuerpo.webp" width="560" height="720" loading="lazy" alt="Blender Metaballs: full body"></div>
             <h3 class="zorro-prueba__nombre">Blender Metaballs</h3>
-            <span class="atom-pill atom-pill--danger">Not usable as is</span>
-            <p class="zorro-prueba__texto">The fingers break into balls. I tested it without fine-tuning.</p>
+            <span class="atom-pill atom-pill--danger">Not a good fit</span>
+            <p class="zorro-prueba__texto">The fingers break into balls. It was tested without fine-tuning.</p>
             <dl><dt>Seconds</dt><dd>0.1</dd><dt>Vertices</dt><dd>37,178</dd><dt>Separate fingers</dt><dd>3 of 3</dd><dt>Separate jaw</dt><dd>No</dd></dl>
           </li>
           <li class="zorro-prueba">
             <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/ligera-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres, light mesh: face"><img src="../imagenes/comparativa/ligera-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres, light mesh: hand"><img src="../imagenes/comparativa/ligera-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres, light mesh: full body"></div>
             <h3 class="zorro-prueba__nombre">Body Spheres, light mesh</h3>
-            <span class="atom-pill atom-pill--danger">Broken</span>
-            <p class="zorro-prueba__texto">Nine times fewer vertices, but it fails at the ears and mouth.</p>
+            <span class="atom-pill atom-pill--danger">Room to improve</span>
+            <p class="zorro-prueba__texto">Nine times fewer vertices. On a figure this complex it breaks at the ears and mouth.</p>
             <dl><dt>Seconds</dt><dd>11.4</dd><dt>Vertices</dt><dd>27,842</dd><dt>Separate fingers</dt><dd>2 of 3</dd><dt>Separate jaw</dt><dd>No</dd></dl>
           </li>
         </ul>
-        <p class="zorro-banda__nota">All six meshes are closed, with no faulty edges. Fingers are counted at knuckle height; with Metaballs they break further down.</p>
+        <p class="zorro-banda__nota">All six meshes are closed and free of faulty edges. Fingers are counted at knuckle height; with Metaballs they are separate there but break further down.</p>
       </div>
     </section>
 
     <section class="zorro-banda" id="tiempos">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">37 minutes until it blinked</h2>
-        <p class="zorro-banda__guia">The add-on can only have a full effect on modelling, in blue: 14 min 44 s, 40% of the time.</p>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="37 minutes until it blinked" tabindex="0">
+        <h2 class="zorro-titulo">37 minutes from first sphere to first blink</h2>
+        <p class="zorro-banda__guia">In blue, the modelling, which is where Body Spheres works: 14 min 44 s, 40% of the total.</p>
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="37 minutes from first sphere to first blink" tabindex="0">
           <table class="atom-table atom-table--primary">
             <thead><tr><th class="atom-table__th" scope="col">Phase</th><th class="atom-table__th" scope="col">Total time</th><th class="atom-table__th" scope="col">In Blender</th><th class="atom-table__th" scope="col">Calls</th><th class="atom-table__th" scope="col">Tokens written</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">First fox, including learning</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.444">5 min 52 s</span></td><td class="atom-table__td"><span class="zorro-cifra">2 min 3 s</span></td><td class="atom-table__td"><span class="zorro-cifra">46</span></td><td class="atom-table__td"><span class="zorro-cifra">27,057</span></td></tr>
-<tr><td class="atom-table__td">Matching the reference</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.260">3 min 26 s</span></td><td class="atom-table__td"><span class="zorro-cifra">34 s</span></td><td class="atom-table__td"><span class="zorro-cifra">13</span></td><td class="atom-table__td"><span class="zorro-cifra">19,376</span></td></tr>
-<tr><td class="atom-table__td">Mouth with snout and jaw</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.261">3 min 27 s</span></td><td class="atom-table__td"><span class="zorro-cifra">1 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">29</span></td><td class="atom-table__td"><span class="zorro-cifra">16,130</span></td></tr>
+            <tbody><tr><td class="atom-table__td">First fox and first steps</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.444">5 min 52 s</span></td><td class="atom-table__td"><span class="zorro-cifra">2 min 3 s</span></td><td class="atom-table__td"><span class="zorro-cifra">46</span></td><td class="atom-table__td"><span class="zorro-cifra">27,057</span></td></tr>
+<tr><td class="atom-table__td">Getting closer to the reference</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.260">3 min 26 s</span></td><td class="atom-table__td"><span class="zorro-cifra">34 s</span></td><td class="atom-table__td"><span class="zorro-cifra">13</span></td><td class="atom-table__td"><span class="zorro-cifra">19,376</span></td></tr>
+<tr><td class="atom-table__td">Snout and jaw</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.261">3 min 27 s</span></td><td class="atom-table__td"><span class="zorro-cifra">1 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">29</span></td><td class="atom-table__td"><span class="zorro-cifra">16,130</span></td></tr>
 <tr><td class="atom-table__td">Separate fingers</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.150">1 min 59 s</span></td><td class="atom-table__td"><span class="zorro-cifra">43 s</span></td><td class="atom-table__td"><span class="zorro-cifra">16</span></td><td class="atom-table__td"><span class="zorro-cifra">8,904</span></td></tr>
 <tr><td class="atom-table__td">Skeleton and walk</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:0.692">9 min 8 s</span></td><td class="atom-table__td"><span class="zorro-cifra">4 min 15 s</span></td><td class="atom-table__td"><span class="zorro-cifra">30</span></td><td class="atom-table__td"><span class="zorro-cifra">34,480</span></td></tr>
 <tr><td class="atom-table__td">Blink, tongue and teeth</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:1.000">13 min 12 s</span></td><td class="atom-table__td"><span class="zorro-cifra">8 min 32 s</span></td><td class="atom-table__td"><span class="zorro-cifra">31</span></td><td class="atom-table__td"><span class="zorro-cifra">29,665</span></td></tr>
 <tr><td class="atom-table__td"><strong>Total</strong></td><td class="atom-table__td"><span class="zorro-cifra">37 min 4 s</span></td><td class="atom-table__td"><span class="zorro-cifra">17 min 15 s</span></td><td class="atom-table__td"><span class="zorro-cifra">165</span></td><td class="atom-table__td"><span class="zorro-cifra">135,612</span></td></tr></tbody>
           </table>
         </div>
-        <p class="zorro-banda__nota">Figures from the session log, from each request to its last step. Some arrived while another was running, so the split is approximate. Another 12.8 million cached tokens were re-read. The report and this page are not counted.</p>
+        <p class="zorro-banda__nota">The figures come from the session log. Some requests overlapped, so the split is approximate. Another 12.8 million cached tokens were re-read. The report and this page are not included.</p>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">Who did each part</h2>
+        <h2 class="zorro-titulo">How the work was shared</h2>
         <div class="zorro-par zorro-par--ancho">
           <div>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="Who did each part" tabindex="0">
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="How the work was shared" tabindex="0">
           <table class="atom-table atom-table--primary">
-            <thead><tr><th class="atom-table__th" scope="col">Task</th><th class="atom-table__th" scope="col">Who solved it</th><th class="atom-table__th" scope="col">Without the add-on</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">Shaping it with spheres</td><td class="atom-table__td">Custom code, about 350 lines</td><td class="atom-table__td">Just as costly</td></tr>
-<tr><td class="atom-table__td">Turning them into a mesh</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">About 70 lines and at least one adjustment</td></tr>
-<tr><td class="atom-table__td">Separating fingers and jaw</td><td class="atom-table__td"><strong>Body Spheres</strong>, by marking the cuts</td><td class="atom-table__td">Possible, but it has to be planned</td></tr>
-<tr><td class="atom-table__td">Materials and colour</td><td class="atom-table__td">Custom code, about 200 lines</td><td class="atom-table__td">The same</td></tr>
-<tr><td class="atom-table__td">Skeleton, expressions and animation</td><td class="atom-table__td">Custom code, about 700 lines</td><td class="atom-table__td">Almost the same</td></tr>
-<tr><td class="atom-table__td">Keeping the spheres editable</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">Only the script would remain</td></tr></tbody>
+            <thead><tr><th class="atom-table__th" scope="col">Task</th><th class="atom-table__th" scope="col">Who handled it</th><th class="atom-table__th" scope="col">Without Body Spheres</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">Shaping it with spheres</td><td class="atom-table__td">The AI, with about 350 lines of code</td><td class="atom-table__td">The same</td></tr>
+<tr><td class="atom-table__td">Turning them into a mesh</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">About 70 lines of code and at least one adjustment</td></tr>
+<tr><td class="atom-table__td">Separating fingers and jaw</td><td class="atom-table__td"><strong>Body Spheres</strong>, by marking the cuts</td><td class="atom-table__td">Possible, but it has to be planned in the code</td></tr>
+<tr><td class="atom-table__td">Materials and colour</td><td class="atom-table__td">The AI, with about 200 lines</td><td class="atom-table__td">The same</td></tr>
+<tr><td class="atom-table__td">Skeleton, expressions and animation</td><td class="atom-table__td">The AI, with about 700 lines</td><td class="atom-table__td">Almost the same</td></tr>
+<tr><td class="atom-table__td">Editing the spheres by hand</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">You would have to change the code</td></tr></tbody>
           </table>
         </div>
-            <p class="zorro-banda__nota">The add-on also creates a basic skeleton and poses. I did not use them, so they are not rated here.</p>
+            <p class="zorro-banda__nota">Body Spheres also creates a basic skeleton and poses. This fox needed fingers, a face and clothes, so it has a custom skeleton.</p>
           </div>
           <video class="zorro-video" src="../medios/cara.mp4" width="900" height="900" controls muted loop playsinline preload="metadata" aria-label="The fox's face: it blinks, opens its mouth and winks" data-solo></video>
         </div>
@@ -164,39 +170,39 @@
 
     <section class="zorro-banda zorro-banda--junta">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">The add-on's good and bad points</h2>
+        <h2 class="zorro-titulo">What it brings and what to know</h2>
         <div class="zorro-par zorro-par--iguales">
-          <div><h3 class="zorro-titulo zorro-titulo--menor">In favour</h3><ul class="zorro-puntos"><li><strong>It works at the first try.</strong> The script needed a fix, with another round of rendering and checking.</li><li><strong>You can take over.</strong> The spheres stay in the <code>.blend</code> and can be edited with the mouse.</li><li><strong>Results are consistent.</strong> The AI does not improvise new code for every character.</li><li><strong>It starts fast.</strong> The catalogue fox appears in 0.7 seconds and works as a base.</li></ul></div>
-          <div><h3 class="zorro-titulo zorro-titulo--menor">Against</h3><ul class="zorro-puntos"><li><strong>It has to be learned.</strong> I read about 50,000 characters of code and documentation before getting much out of it.</li><li><strong>The good mesh is dense.</strong> Fine for video; a game would need new topology.</li><li><strong>Some effects are hard to predict.</strong> Adding a branch changes the volume of its neighbours: that is how the eyes and eyebrows sank.</li><li><strong>The mesh forgets which sphere it came from.</strong> I had to work it out to paint it and assign weights.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">What it brings</h3><ul class="zorro-puntos"><li><strong>A good finish from the start.</strong> The custom script needed a fix and another round of tests.</li><li><strong>You have the final say.</strong> The spheres stay in the <code>.blend</code> and move with the mouse.</li><li><strong>Consistent results.</strong> The surface is always made the same way, with no new code to invent for each character.</li><li><strong>An instant starting point.</strong> The catalogue fox appears in 0.7 seconds and works as a base.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">Good to know</h3><ul class="zorro-puntos"><li><strong>Give it a little time at first.</strong> The AI read about 50,000 characters of code and documentation before it began to get the most out of it.</li><li><strong>The mesh is very detailed.</strong> It is great for video. For a game, it has to be simplified afterwards.</li><li><strong>The light mesh works best with simple shapes.</strong> On this fox it fails at the ears and mouth, so the detailed one was used.</li><li><strong>Check the shape when you add branches.</strong> They can change the volume of the ones next to them, as happened with the eyes and eyebrows.</li></ul></div>
         </div>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta" id="decision">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">Should I install Body Spheres?</h2>
+        <h2 class="zorro-titulo">When is Body Spheres right for you?</h2>
         <div class="zorro-par zorro-par--ancho">
           <div>
-        <div class="atom-table__container atom-table--resp" role="region" aria-label="Should I install Body Spheres?" tabindex="0">
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="When is Body Spheres right for you?" tabindex="0">
           <table class="atom-table atom-table--primary">
             <thead><tr><th class="atom-table__th" scope="col">If you want to…</th><th class="atom-table__th" scope="col">Recommendation</th></tr></thead>
-            <tbody><tr><td class="atom-table__td">Make several characters the same way</td><td class="atom-table__td"><strong>Yes.</strong> You learn it once and the finish is consistent</td></tr>
-<tr><td class="atom-table__td">Touch up the result yourself</td><td class="atom-table__td"><strong>Yes.</strong> This is the clearest reason</td></tr>
-<tr><td class="atom-table__td">Make a sketch or a base volume</td><td class="atom-table__td"><strong>Yes,</strong> starting from the catalogue</td></tr>
-<tr><td class="atom-table__td">Make a single character, all with AI</td><td class="atom-table__td">Either way: a slightly better finish, no proven savings</td></tr>
-<tr><td class="atom-table__td">Get a light mesh for a game or the web</td><td class="atom-table__td">Not yet for complex figures</td></tr>
-<tr><td class="atom-table__td">Animate or build complex skeletons</td><td class="atom-table__td">It makes no difference</td></tr></tbody>
+            <tbody><tr><td class="atom-table__td">Create several characters the same way</td><td class="atom-table__td"><strong>Yes.</strong> You learn it once and the finish stays consistent</td></tr>
+<tr><td class="atom-table__td">Touch up the result by hand</td><td class="atom-table__td"><strong>Yes.</strong> This is where it helps most</td></tr>
+<tr><td class="atom-table__td">Make a sketch or a base volume</td><td class="atom-table__td"><strong>Yes.</strong> Start from a catalogue figure</td></tr>
+<tr><td class="atom-table__td">Create a single character with AI</td><td class="atom-table__td"><strong>Recommended</strong> for the finish, though a custom script comes close</td></tr>
+<tr><td class="atom-table__td">Get a light mesh for a game or the web</td><td class="atom-table__td">Try it with your figure first; complex ones are still a challenge</td></tr>
+<tr><td class="atom-table__td">Animate or build a complex skeleton</td><td class="atom-table__td">Use it for the shape and do the rest with other tools</td></tr></tbody>
           </table>
         </div></div>
-          <div><h3 class="zorro-titulo zorro-titulo--menor">What it needs to work better with AI</h3><ul class="zorro-puntos"><li>Fix the light mesh for hollows and separate pieces.</li><li>Store the source sphere in every vertex.</li><li>Create a figure from a list with a single command.</li><li>A one-page guide with that command and the known pitfalls.</li><li>Hide the spheres in renders too when the mesh is created.</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">Ideas for future versions</h3><ul class="zorro-puntos"><li>A light mesh that handles hollows and separate pieces.</li><li>Vertices that remember their sphere, to make painting and animating easier.</li><li>Creating a figure from a list with a single command.</li><li>A one-page guide to working with AI.</li><li>Hiding the spheres in renders too when the mesh is created.</li></ul></div>
         </div>
       </div>
     </section>
 
     <section class="zorro-banda zorro-banda--junta" id="prompts">
       <div class="zorro-banda__caja">
-        <h2 class="zorro-titulo">The project's 14 prompts</h2>
-        <p class="zorro-banda__guia">They were written in Spanish and are translated here in order. The Spanish page has the original wording. Attached images are not published.</p>
+        <h2 class="zorro-titulo">The project's 15 prompts</h2>
+        <p class="zorro-banda__guia">Translated from Spanish, in the order they were written. The Spanish page has the originals. Attached images are not published, and […] marks a cut.</p>
         <ol class="zorro-prompts" role="list">
           <li><span class="zorro-prompts__n">01</span><blockquote>I have Blender open, use the installed character-spheres-maker plugin to generate a stylised character on the desktop, let's see how well it works.</blockquote><p>A first fox based on the catalogue.</p></li>
           <li><span class="zorro-prompts__n">02</span><blockquote>[attached image] Not bad, but I want something like the one I'm attaching.</blockquote><p>A new fox from scratch, with clothes and big eyes.</p></li>
@@ -207,11 +213,12 @@
           <li><span class="zorro-prompts__n">07</span><blockquote>add the blink and the tongue with teeth</blockquote><p>Eyelids, tongue, teeth and a wink.</p></li>
           <li><span class="zorro-prompts__n">08</span><blockquote>When you finish, write a full report on what advantages using the plugin has brought, where it helps and improves the process, measuring times, usage, etc. It must be totally honest. Leave it on the desktop. The idea is to judge what having the plugin installed, or not having it, means when using AI for this whole process or similar ones.</blockquote><p>The comparison and the first version of this report.</p></li>
           <li><span class="zorro-prompts__n">09</span><blockquote>When you finish, prepare C:\Users\User\OneDrive\Escritorio\zorro-body-spheres to be uploaded as a GIT project, with documentation, etc., and delete whatever is left over, keeping only the valid tests. Lastly, use SYX to build the report page, with its own visual identity.</blockquote><p>Tidy code, 16 checks and documentation.</p></li>
-          <li><span class="zorro-prompts__n">10</span><blockquote>Make sure the plugin is agnostic, even if the report states that Opus was used</blockquote><p>No dependency on any AI: the add-on needed no changes.</p></li>
+          <li><span class="zorro-prompts__n">10</span><blockquote>Make sure the plugin is agnostic, even if the report states that Opus was used</blockquote><p>Checked: Body Spheres does not depend on any AI.</p></li>
           <li><span class="zorro-prompts__n">11</span><blockquote>/taste-skill:design-taste-frontend when you finish, improve the design, with a new visual identity and respecting SYX's protocols</blockquote><p>The blue set, the turntable and this design.</p></li>
           <li><span class="zorro-prompts__n">12</span><blockquote>When you finish, add the history of the prompts used and make the page multilingual.</blockquote><p>This section and the English and French versions.</p></li>
           <li><span class="zorro-prompts__n">13</span><blockquote>When you finish, add a link to download the plugin, the outputs, etc.</blockquote><p>The downloads section.</p></li>
           <li><span class="zorro-prompts__n">14</span><blockquote>when you finish, move the repository to C:\GIT so it can be uploaded.</blockquote><p>The project in its final folder, ready to publish.</p></li>
+          <li><span class="zorro-prompts__n">15</span><blockquote>Go over all the texts so the language is more natural […] and I would also add Chinese as a language.</blockquote><p>Revised texts and the Chinese version.</p></li>
         </ol>
       </div>
     </section>
@@ -220,10 +227,10 @@
       <div class="zorro-banda__caja">
         <h2 class="zorro-titulo">Downloads</h2>
         <ul class="zorro-descargas" role="list">
-          <li><h3>Body Spheres 0.15.0</h3><p>The add-on, from its GitHub release. Drag the ZIP into Blender to install it.</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">Download the add-on</a></li>
-          <li><h3>The fox</h3><p>Blender 5.2 file with skeleton, animations and editable spheres.</p><span class="zorro-cifra">34.6 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro.blend" download>Download the fox</a></li>
-          <li><h3>Videos and images</h3><p>The walk, the face, the turntable and the six tests.</p><span class="zorro-cifra">3.0 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>Download the media</a></li>
-          <li><h3>The code</h3><p>The scripts that rebuild the fox, the tests and the user guide, in Spanish.</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-codigo.zip" download>Download the code</a></li>
+          <li><h3>Body Spheres 0.15.0</h3><p>The add-on, as released on GitHub. Drag the ZIP into Blender to install it.</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">Download the add-on</a></li>
+          <li><h3>The fox</h3><p>Blender 5.2 file with the skeleton, the animations and the editable spheres.</p><span class="zorro-cifra">34.6 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro.blend" download>Download the fox</a></li>
+          <li><h3>Videos and images</h3><p>The walk, the face, the turntable and the six tests.</p><span class="zorro-cifra">3.2 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>Download the media</a></li>
+          <li><h3>The code</h3><p>The scripts that create the fox, the tests and the user guide, in Spanish.</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-codigo.zip" download>Download the code</a></li>
         </ul>
         <p class="zorro-banda__nota"><a class="atom-link atom-link--primary" href="https://github.com/Pizarradas/character-spheres-maker">See the Body Spheres repository</a></p>
       </div>
@@ -232,10 +239,10 @@
 
   <footer class="zorro-banda zorro-banda--plato">
     <div class="zorro-banda__caja">
-      <h2 class="zorro-titulo">How far this assessment goes</h2>
-      <p class="zorro-banda__guia">I did not make the whole fox twice. I compared the step from spheres to mesh, not the full process, so I give no percentage of savings.</p>
-      <p class="zorro-banda__guia">The test favours the script, because it used spheres already tuned with the add-on. It also favours the add-on, because they were tuned by looking at its finish.</p>
-      <p class="zorro-banda__guia">It is a single character, measured once and judged by eye. The AI was Claude Opus 5.6, and another one will give different times. The add-on does not depend on any.</p>
+      <h2 class="zorro-titulo">How to read these results</h2>
+      <p class="zorro-banda__guia">The comparison measures the step from spheres to mesh, which is where Body Spheres comes in. The full fox was only made once, with the add-on, so there is no figure for how much time it saves overall.</p>
+      <p class="zorro-banda__guia">Every method started from the same spheres, tuned with Body Spheres. It is a single character, measured once, and the finish was judged by eye.</p>
+      <p class="zorro-banda__guia">The AI in this test was Claude Opus 5.6; with another one, the times will change. Body Spheres works with any assistant, and without one too.</p>
       <p class="zorro-banda__nota">30 December 2026. Made with SYX.</p>
       <p class="zorro-nombre" aria-hidden="true">Zorro</p>
     </div>

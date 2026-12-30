@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 AI 制作会动的狐狸：有无 Body Spheres 的对比</title>
+  <meta name="description" content="Body Spheres 如何帮助你在 Blender 中用 AI 制作动画角色：制作过程、用时、对比测试和下载。">
+  <meta property="og:title" content="用 AI 制作会动的狐狸：有无 Body Spheres 的对比">
+  <meta property="og:description" content="Body Spheres 如何帮助你在 Blender 中用 AI 制作动画角色：制作过程、用时、对比测试和下载。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://pizarradas.github.io/character-spheres-fox/zh/">
+  <meta property="og:image" content="https://pizarradas.github.io/character-spheres-fox/medios/compartir.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pizarradas.github.io/character-spheres-fox/zh/">
+  <link rel="alternate" hreflang="es" href="../">
+  <link rel="alternate" hreflang="en" href="../en/">
+  <link rel="alternate" hreflang="fr" href="../fr/">
+  <link rel="alternate" hreflang="zh" href="./">
+  <link rel="alternate" hreflang="x-default" href="../">
+  <link rel="icon" href="../imagenes/icono.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../informe.css">
+</head>
+<body>
+  <a class="atom-link atom-link--primary zorro-saltar" href="#contenido">跳到正文</a>
+  <header class="org-site-header">
+    <a class="org-site-header__brand" href="./">Zorro</a>
+    <nav class="org-site-header__nav" aria-label="页面导航"><a href="#resultado">成果</a><a href="#comparativa">对比</a><a href="#tiempos">用时</a><a href="#decision">适合你吗？</a><a href="#prompts">提示词</a><a href="#descargas">下载</a></nav>
+    <div class="org-site-header__actions">
+      <nav class="zorro-idiomas" aria-label="语言"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><a href="../en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="./" lang="zh" hreflang="zh" aria-label="中文" aria-current="page">中文</a></nav>
+      <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="打开菜单"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <div class="org-site-nav-overlay" aria-hidden="true"></div>
+  <nav class="org-site-nav-drawer" id="cajon" aria-label="页面导航"><a class="org-site-nav-drawer__link" href="#resultado">成果</a><a class="org-site-nav-drawer__link" href="#comparativa">对比</a><a class="org-site-nav-drawer__link" href="#tiempos">用时</a><a class="org-site-nav-drawer__link" href="#decision">适合你吗？</a><a class="org-site-nav-drawer__link" href="#prompts">提示词</a><a class="org-site-nav-drawer__link" href="#descargas">下载</a></nav>
+
+  <main id="contenido">
+    <section class="zorro-portada">
+      <div class="zorro-portada__marco">
+        <video class="zorro-portada__video" src="../medios/portada.mp4" poster="../medios/portada.webp" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="狐狸在蓝色摄影棚里行走" data-solo></video>
+        <div class="zorro-portada__caja">
+          <h1 class="zorro-portada__titulo">用 AI 制作会动的狐狸：有无 Body Spheres 的对比</h1>
+          <p class="zorro-portada__guia">Body Spheres 把球体变成干净的网格，之后还能继续编辑这些球体。整只狐狸连同骨骼和动画，37 分钟就完成了。</p>
+          <div class="zorro-portada__botones">
+            <a class="atom-btn atom-btn--primary atom-btn--filled" href="#descargas">下载插件</a>
+            <a class="atom-btn atom-btn--primary" href="#comparativa">查看对比</a>
+          </div>
+        </div>
+        <button class="zorro-pausa" type="button" aria-pressed="true" aria-label="暂停视频"></button>
+      </div>
+    </section>
+
+    <section class="zorro-banda" id="resultado">
+      <div class="zorro-banda__caja zorro-par">
+        <div>
+          <h2 class="zorro-titulo">皮毛之下的 369 个球体</h2>
+          <ul class="zorro-puntos"><li><strong>网格交给它处理。</strong> 手指分明，下颌能动，耳朵中空，都不用写代码。</li><li><strong>随时可以再改。</strong> 球体保留在文件里：移动想调整的球体，再重新生成网格即可。</li><li><strong>和 AI 配合顺畅。</strong> AI 负责摆放球体，Body Spheres 负责表面。</li></ul>
+        </div>
+        <div class="zorro-giro">
+          <div class="zorro-giro__plato" role="img" aria-label="从所选角度看到的狐狸，一部分是球体，一部分是成品">
+            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="background-image:url(../medios/giro-esferas.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--piel" style="background-image:url(../medios/giro-zorro.webp)"></div>
+          </div>
+          <div class="zorro-giro__mandos">
+            <label class="zorro-giro__mando">旋转<input type="range" min="0" max="23" value="0" data-giro="vista" data-texto="{n} 度"></label>
+            <label class="zorro-giro__mando">从球体到狐狸<input type="range" min="0" max="100" value="55" data-giro="piel" data-texto="成品占 {n}%"></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta">
+      <div class="zorro-banda__caja"><p class="zorro-frase"><span style="--i:0"><strong>Body</strong></span> <span style="--i:1"><strong>Spheres</strong></span> <span style="--i:2">把</span><span style="--i:3">球体</span><span style="--i:4">变成</span><span style="--i:5">干净</span><span style="--i:6">的</span><span style="--i:7">表面</span>。<span style="--i:8">AI</span> <span style="--i:9">负责</span><span style="--i:10">摆</span><span style="--i:11">放</span><span style="--i:12">球体</span>、<span style="--i:13">上</span><span style="--i:14">色</span>、<span style="--i:15">搭建</span><span style="--i:16">骨骼</span><span style="--i:17">和</span><span style="--i:18">制作</span><span style="--i:19">动画</span>。</p></div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--noche" id="comparativa">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">同样的球体，六种结果</h2>
+        <p class="zorro-banda__guia">我们把同一组球体分别交给 Body Spheres、一个定制脚本和两个 Blender 自带工具。Body Spheres 的效果最好，而且一次成功。</p>
+        <ul class="zorro-pruebas">
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/complemento-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres: 面部"><img src="../imagenes/comparativa/complemento-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres: 手部"><img src="../imagenes/comparativa/complemento-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres: 全身"></div>
+            <h3 class="zorro-prueba__nombre">Body Spheres</h3>
+            <span class="atom-pill atom-pill--success">最干净</span>
+            <p class="zorro-prueba__texto">手臂、腿和尾巴第一次就很流畅。</p>
+            <dl><dt>用时（秒）</dt><dd>4.2</dd><dt>顶点数</dt><dd>252,322</dd><dt>分开的手指</dt><dd>3 / 3</dd><dt>下颌独立</dt><dd>是</dd></dl>
+          </li>
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-1-cara.webp" width="560" height="400" loading="lazy" alt="定制脚本，第一次: 面部"><img src="../imagenes/comparativa/script-1-mano.webp" width="560" height="400" loading="lazy" alt="定制脚本，第一次: 手部"><img src="../imagenes/comparativa/script-1-cuerpo.webp" width="560" height="720" loading="lazy" alt="定制脚本，第一次: 全身"></div>
+            <h3 class="zorro-prueba__nombre">定制脚本，第一次</h3>
+            <span class="atom-pill atom-pill--warning">有瑕疵</span>
+            <p class="zorro-prueba__texto">额头鼓起，出现一道沟，眉毛被盖住。</p>
+            <dl><dt>用时（秒）</dt><dd>3.1</dd><dt>顶点数</dt><dd>269,516</dd><dt>分开的手指</dt><dd>1 / 3</dd><dt>下颌独立</dt><dd>是</dd></dl>
+          </li>
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/script-2-cara.webp" width="560" height="400" loading="lazy" alt="定制脚本，第二次: 面部"><img src="../imagenes/comparativa/script-2-mano.webp" width="560" height="400" loading="lazy" alt="定制脚本，第二次: 手部"><img src="../imagenes/comparativa/script-2-cuerpo.webp" width="560" height="720" loading="lazy" alt="定制脚本，第二次: 全身"></div>
+            <h3 class="zorro-prueba__nombre">定制脚本，第二次</h3>
+            <span class="atom-pill atom-pill--neutral">非常接近</span>
+            <p class="zorro-prueba__texto">调整一次后已经很接近，尾巴和脸颊上还有环纹。</p>
+            <dl><dt>用时（秒）</dt><dd>2.1</dd><dt>顶点数</dt><dd>249,354</dd><dt>分开的手指</dt><dd>2 / 3</dd><dt>下颌独立</dt><dd>是</dd></dl>
+          </li>
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/remesh-cara.webp" width="560" height="400" loading="lazy" alt="Blender Remesh: 面部"><img src="../imagenes/comparativa/remesh-mano.webp" width="560" height="400" loading="lazy" alt="Blender Remesh: 手部"><img src="../imagenes/comparativa/remesh-cuerpo.webp" width="560" height="720" loading="lazy" alt="Blender Remesh: 全身"></div>
+            <h3 class="zorro-prueba__nombre">Blender Remesh</h3>
+            <span class="atom-pill atom-pill--neutral">可以接受</span>
+            <p class="zorro-prueba__texto">耳朵不再中空，能看出棱面。</p>
+            <dl><dt>用时（秒）</dt><dd>3.0</dd><dt>顶点数</dt><dd>136,018</dd><dt>分开的手指</dt><dd>1 / 3</dd><dt>下颌独立</dt><dd>否</dd></dl>
+          </li>
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/metaballs-cara.webp" width="560" height="400" loading="lazy" alt="Blender Metaballs: 面部"><img src="../imagenes/comparativa/metaballs-mano.webp" width="560" height="400" loading="lazy" alt="Blender Metaballs: 手部"><img src="../imagenes/comparativa/metaballs-cuerpo.webp" width="560" height="720" loading="lazy" alt="Blender Metaballs: 全身"></div>
+            <h3 class="zorro-prueba__nombre">Blender Metaballs</h3>
+            <span class="atom-pill atom-pill--danger">不太合适</span>
+            <p class="zorro-prueba__texto">手指断成一颗颗小球。测试时没有细调参数。</p>
+            <dl><dt>用时（秒）</dt><dd>0.1</dd><dt>顶点数</dt><dd>37,178</dd><dt>分开的手指</dt><dd>3 / 3</dd><dt>下颌独立</dt><dd>否</dd></dl>
+          </li>
+          <li class="zorro-prueba">
+            <div class="zorro-prueba__vistas"><img src="../imagenes/comparativa/ligera-cara.webp" width="560" height="400" loading="lazy" alt="Body Spheres 轻量网格: 面部"><img src="../imagenes/comparativa/ligera-mano.webp" width="560" height="400" loading="lazy" alt="Body Spheres 轻量网格: 手部"><img src="../imagenes/comparativa/ligera-cuerpo.webp" width="560" height="720" loading="lazy" alt="Body Spheres 轻量网格: 全身"></div>
+            <h3 class="zorro-prueba__nombre">Body Spheres 轻量网格</h3>
+            <span class="atom-pill atom-pill--danger">有待改进</span>
+            <p class="zorro-prueba__texto">顶点数约为九分之一。面对这样复杂的造型，耳朵和嘴部会破损。</p>
+            <dl><dt>用时（秒）</dt><dd>11.4</dd><dt>顶点数</dt><dd>27,842</dd><dt>分开的手指</dt><dd>2 / 3</dd><dt>下颌独立</dt><dd>否</dd></dl>
+          </li>
+        </ul>
+        <p class="zorro-banda__nota">六个网格都是封闭的，没有问题边。手指数量在指关节处统计；Metaballs 的手指在这里是分开的，但再往下就断开了。</p>
+      </div>
+    </section>
+
+    <section class="zorro-banda" id="tiempos">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">从第一个球体到第一次眨眼，37 分钟</h2>
+        <p class="zorro-banda__guia">蓝色部分是建模，也就是 Body Spheres 发挥作用的阶段：14 分 44 秒，占总用时的 40%。</p>
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="从第一个球体到第一次眨眼，37 分钟" tabindex="0">
+          <table class="atom-table atom-table--primary">
+            <thead><tr><th class="atom-table__th" scope="col">阶段</th><th class="atom-table__th" scope="col">总用时</th><th class="atom-table__th" scope="col">Blender 用时</th><th class="atom-table__th" scope="col">工具调用</th><th class="atom-table__th" scope="col">输出 token</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">第一只狐狸与上手</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.444">5 分 52 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">2 分 3 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">46</span></td><td class="atom-table__td"><span class="zorro-cifra">27,057</span></td></tr>
+<tr><td class="atom-table__td">向参考图靠近</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.260">3 分 26 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">34 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">13</span></td><td class="atom-table__td"><span class="zorro-cifra">19,376</span></td></tr>
+<tr><td class="atom-table__td">口鼻与下颌</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.261">3 分 27 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">1 分 8 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">29</span></td><td class="atom-table__td"><span class="zorro-cifra">16,130</span></td></tr>
+<tr><td class="atom-table__td">分开手指</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra zorro-barra--modelado" style="--parte:0.150">1 分 59 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">43 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">16</span></td><td class="atom-table__td"><span class="zorro-cifra">8,904</span></td></tr>
+<tr><td class="atom-table__td">骨骼与行走</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:0.692">9 分 8 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">4 分 15 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">30</span></td><td class="atom-table__td"><span class="zorro-cifra">34,480</span></td></tr>
+<tr><td class="atom-table__td">眨眼、舌头和牙齿</td><td class="atom-table__td"><span class="zorro-barra zorro-cifra" style="--parte:1.000">13 分 12 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">8 分 32 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">31</span></td><td class="atom-table__td"><span class="zorro-cifra">29,665</span></td></tr>
+<tr><td class="atom-table__td"><strong>合计</strong></td><td class="atom-table__td"><span class="zorro-cifra">37 分 4 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">17 分 15 秒</span></td><td class="atom-table__td"><span class="zorro-cifra">165</span></td><td class="atom-table__td"><span class="zorro-cifra">135,612</span></td></tr></tbody>
+          </table>
+        </div>
+        <p class="zorro-banda__nota">数据来自会话记录。有些请求在时间上有重叠，所以各阶段的划分是近似值。此外还重复读取了 1280 万个缓存 token。报告和本页面的制作不计算在内。</p>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">工作是怎么分配的</h2>
+        <div class="zorro-par zorro-par--ancho">
+          <div>
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="工作是怎么分配的" tabindex="0">
+          <table class="atom-table atom-table--primary">
+            <thead><tr><th class="atom-table__th" scope="col">工作</th><th class="atom-table__th" scope="col">由谁完成</th><th class="atom-table__th" scope="col">不用 Body Spheres</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">用球体塑形</td><td class="atom-table__td">AI，约 350 行代码</td><td class="atom-table__td">一样</td></tr>
+<tr><td class="atom-table__td">把球体变成网格</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">约 70 行代码，至少还要调整一次</td></tr>
+<tr><td class="atom-table__td">分开手指和下颌</td><td class="atom-table__td"><strong>Body Spheres</strong>，标出切分位置即可</td><td class="atom-table__td">可以做到，但要在代码里提前考虑</td></tr>
+<tr><td class="atom-table__td">材质与颜色</td><td class="atom-table__td">AI，约 200 行代码</td><td class="atom-table__td">一样</td></tr>
+<tr><td class="atom-table__td">骨骼、表情和动画</td><td class="atom-table__td">AI，约 700 行代码</td><td class="atom-table__td">几乎一样</td></tr>
+<tr><td class="atom-table__td">手动编辑球体</td><td class="atom-table__td"><strong>Body Spheres</strong></td><td class="atom-table__td">需要改代码</td></tr></tbody>
+          </table>
+        </div>
+            <p class="zorro-banda__nota">Body Spheres 也能创建基础骨骼和姿势。这只狐狸需要手指、面部和衣服，所以用了定制骨骼。</p>
+          </div>
+          <video class="zorro-video" src="../medios/cara.mp4" width="900" height="900" controls muted loop playsinline preload="metadata" aria-label="狐狸的面部：眨眼、张嘴、单眼眨一下" data-solo></video>
+        </div>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">它的优势和使用须知</h2>
+        <div class="zorro-par zorro-par--iguales">
+          <div><h3 class="zorro-titulo zorro-titulo--menor">它的优势</h3><ul class="zorro-puntos"><li><strong>一开始就有好效果。</strong> 定制脚本则需要修正，再测试一轮。</li><li><strong>最后由你决定。</strong> 球体保留在 <code>.blend</code> 文件里，用鼠标就能移动。</li><li><strong>结果稳定。</strong> 每次都用同样的方式生成表面，不必为每个角色重写代码。</li><li><strong>马上就能开始。</strong> 目录里的狐狸 0.7 秒就能生成，可以直接当作基础。</li></ul></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">使用须知</h3><ul class="zorro-puntos"><li><strong>刚开始需要花点时间熟悉。</strong> AI 先读了约 5 万个字符的代码和文档，才用得得心应手。</li><li><strong>网格非常精细。</strong> 很适合做视频；用于游戏的话，之后需要简化。</li><li><strong>轻量网格更适合简单造型。</strong> 这只狐狸的耳朵和嘴部会破损，所以用了精细网格。</li><li><strong>添加分支后检查一下形状。</strong> 新分支可能改变旁边部位的体积，这次的眼睛和眉毛就是这样。</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta" id="decision">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">什么时候适合用 Body Spheres？</h2>
+        <div class="zorro-par zorro-par--ancho">
+          <div>
+        <div class="atom-table__container atom-table--resp" role="region" aria-label="什么时候适合用 Body Spheres？" tabindex="0">
+          <table class="atom-table atom-table--primary">
+            <thead><tr><th class="atom-table__th" scope="col">如果你想……</th><th class="atom-table__th" scope="col">建议</th></tr></thead>
+            <tbody><tr><td class="atom-table__td">用同一种方法制作多个角色</td><td class="atom-table__td"><strong>适合。</strong>学一次就够，效果始终一致</td></tr>
+<tr><td class="atom-table__td">手动修改成品</td><td class="atom-table__td"><strong>适合。</strong>这是它最有用的地方</td></tr>
+<tr><td class="atom-table__td">做草模或基础体积</td><td class="atom-table__td"><strong>适合。</strong>从目录里的造型开始</td></tr>
+<tr><td class="atom-table__td">用 AI 只做一个角色</td><td class="atom-table__td"><strong>推荐，</strong>效果更好，不过定制脚本也能接近</td></tr>
+<tr><td class="atom-table__td">为游戏或网页制作轻量网格</td><td class="atom-table__td">先用你的造型试一试，复杂造型目前还有难度</td></tr>
+<tr><td class="atom-table__td">制作动画或搭建复杂骨骼</td><td class="atom-table__td">用它塑形，其余工作交给其他工具</td></tr></tbody>
+          </table>
+        </div></div>
+          <div><h3 class="zorro-titulo zorro-titulo--menor">对后续版本的建议</h3><ul class="zorro-puntos"><li>让轻量网格支持中空和独立部件。</li><li>让每个顶点记住自己来自哪个球体，方便上色和做动画。</li><li>用一条命令根据列表创建造型。</li><li>提供一页纸的 AI 使用指南。</li><li>生成网格后，渲染时也隐藏球体。</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta" id="prompts">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">项目中的 15 条提示词</h2>
+        <p class="zorro-banda__guia">译自西班牙语，按写下的顺序排列，原文见西班牙语页面。附带的图片不公开，[…] 表示有删节。</p>
+        <ol class="zorro-prompts" role="list">
+          <li><span class="zorro-prompts__n">01</span><blockquote>我已经打开了 Blender，用装好的 character-spheres-maker 插件在桌面上生成一个风格化角色，看看效果怎么样。</blockquote><p>以目录造型为基础的第一只狐狸。</p></li>
+          <li><span class="zorro-prompts__n">02</span><blockquote>[附图] 还不错，但我想要像附图这样的。</blockquote><p>从零开始的新狐狸，有衣服和大眼睛。</p></li>
+          <li><span class="zorro-prompts__n">03</span><blockquote>好多了。嘴巴这里 [附图]，把球体分成上下两部分口鼻来做，这样就不用弄那种像拉链一样的东西来假装嘴是闭着的。</blockquote><p>口鼻和下颌分成独立部件。</p></li>
+          <li><span class="zorro-prompts__n">04</span><blockquote>做完后再检查一下手，手指不要粘在一起，摆姿势时要能正常弯曲。</blockquote><p>手指从指关节处分开。</p></li>
+          <li><span class="zorro-prompts__n">05</span><blockquote>好，搭一套身体和衣服共用的骨骼</blockquote><p>57 根骨骼，同时带动身体和衣服。</p></li>
+          <li><span class="zorro-prompts__n">06</span><blockquote>做完后做一段角色走路的动画</blockquote><p>每个循环 24 帧的行走动画。</p></li>
+          <li><span class="zorro-prompts__n">07</span><blockquote>加上眨眼，还有带牙齿的舌头</blockquote><p>眼皮、舌头、牙齿和单眼眨眼。</p></li>
+          <li><span class="zorro-prompts__n">08</span><blockquote>做完后写一份完整的报告，说明用这个插件带来了哪些好处，在哪些方面有帮助、改进了流程，并测量时间、消耗等。要完全诚实。放在桌面上。目的是评估在用 AI 完成这整个流程或类似流程时，装不装这个插件有什么区别。</blockquote><p>对比测试和报告的第一版。</p></li>
+          <li><span class="zorro-prompts__n">09</span><blockquote>做完后把 C:\Users\User\OneDrive\Escritorio\zorro-body-spheres 整理好，以便作为 GIT 项目上传，要有文档等，删掉多余的东西，只留下有效的测试。最后，用 SYX 制作报告页面，并有自己的视觉形象。</blockquote><p>整理好的代码、16 项检查和文档。</p></li>
+          <li><span class="zorro-prompts__n">10</span><blockquote>确保插件不依赖特定的 AI，即使报告里写明用的是 Opus</blockquote><p>已确认：Body Spheres 不依赖任何 AI。</p></li>
+          <li><span class="zorro-prompts__n">11</span><blockquote>/taste-skill:design-taste-frontend 做完后改进设计，采用新的视觉形象，并遵守 SYX 的规范</blockquote><p>蓝色摄影棚、旋转展示和现在的设计。</p></li>
+          <li><span class="zorro-prompts__n">12</span><blockquote>做完后加上用过的提示词记录，并让页面支持多语言。</blockquote><p>这个部分，以及英语和法语版本。</p></li>
+          <li><span class="zorro-prompts__n">13</span><blockquote>做完后加一个链接，可以下载插件、生成的文件等。</blockquote><p>下载部分。</p></li>
+          <li><span class="zorro-prompts__n">14</span><blockquote>做完后把仓库移到 C:\GIT，方便上传。</blockquote><p>项目放到最终位置，可以发布了。</p></li>
+          <li><span class="zorro-prompts__n">15</span><blockquote>检查所有文字，让语言更自然 […]，另外我还想加上中文。</blockquote><p>修改后的文字和中文版本。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="zorro-banda zorro-banda--junta" id="descargas">
+      <div class="zorro-banda__caja">
+        <h2 class="zorro-titulo">下载</h2>
+        <ul class="zorro-descargas" role="list">
+          <li><h3>Body Spheres 0.15.0</h3><p>GitHub 上发布的插件版本。把 ZIP 文件拖进 Blender 即可安装。</p><span class="zorro-cifra">113 KB</span><a class="atom-btn atom-btn--primary atom-btn--filled" href="https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip">下载插件</a></li>
+          <li><h3>狐狸</h3><p>Blender 5.2 文件，包含骨骼、动画和可编辑的球体。</p><span class="zorro-cifra">34.6 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro.blend" download>下载狐狸</a></li>
+          <li><h3>视频和图片</h3><p>行走、面部、旋转展示和六项测试。</p><span class="zorro-cifra">3.2 MB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-medios.zip" download>下载媒体文件</a></li>
+          <li><h3>代码</h3><p>生成狐狸的脚本、测试和使用指南（西班牙语）。</p><span class="zorro-cifra">35 KB</span><a class="atom-btn atom-btn--primary" href="../descargas/zorro-codigo.zip" download>下载代码</a></li>
+        </ul>
+        <p class="zorro-banda__nota"><a class="atom-link atom-link--primary" href="https://github.com/Pizarradas/character-spheres-maker">查看 Body Spheres 仓库</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="zorro-banda zorro-banda--plato">
+    <div class="zorro-banda__caja">
+      <h2 class="zorro-titulo">如何看待这些结果</h2>
+      <p class="zorro-banda__guia">对比测试的是从球体到网格这一步，也就是 Body Spheres 发挥作用的地方。完整的狐狸只用插件做过一次，所以没有总共能节省多少时间的数据。</p>
+      <p class="zorro-banda__guia">所有方法都使用同一组球体，这些球体是用 Body Spheres 调好的。测试只有一个角色，只测了一次，效果靠肉眼判断。</p>
+      <p class="zorro-banda__guia">这次测试使用的 AI 是 Claude Opus 5.6，换成别的 AI，用时会有变化。Body Spheres 可以配合任何 AI 助手使用，不用 AI 也可以。</p>
+      <p class="zorro-banda__nota">2026 年 12 月 30 日。使用 SYX 制作。</p>
+      <p class="zorro-nombre" aria-hidden="true">Zorro</p>
+    </div>
+  </footer>
+
+  <script defer src="../js/syx-site-nav.js"></script>
+  <script defer src="../js/pagina.js" data-pausa="暂停视频" data-play="播放视频"></script>
+</body>
+</html>

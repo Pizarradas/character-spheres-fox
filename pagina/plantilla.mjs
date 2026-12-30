@@ -8,6 +8,7 @@ const FASES = [
   [548, 255, 30, 34480, false],
   [792, 512, 31, 29665, false],
 ];
+const SITIO = 'https://pizarradas.github.io/character-spheres-fox/';
 const VERSION = 'https://github.com/Pizarradas/character-spheres-maker/releases/download/v0.15.0/body_spheres-0.15.0.zip';
 const REPO = 'https://github.com/Pizarradas/character-spheres-maker';
 const TONO = { complemento: 'success', 'script-1': 'warning', 'script-2': 'neutral', remesh: 'neutral', metaballs: 'danger', ligera: 'danger' };
@@ -19,7 +20,8 @@ export function plantilla({ t, idioma, idiomas, medidas, pesos }) {
   const raiz = idioma === 'es' ? '' : '../';
   const enlace = (i) => (i === idioma ? './' : i === 'es' ? '../' : `${raiz}${i}/`);
   const num = (n, d = 0) => new Intl.NumberFormat(idioma, { useGrouping: 'always', minimumFractionDigits: d, maximumFractionDigits: d }).format(n);
-  const tiempo = (s) => (s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${s % 60} s`).replace(/ /g, '\u00a0');
+  const [min, seg] = idioma === 'zh' ? ['分', '秒'] : ['min', 's'];
+  const tiempo = (s) => (s < 60 ? `${s} ${seg}` : `${Math.floor(s / 60)} ${min} ${s % 60} ${seg}`).replace(/ /g, '\u00a0');
   const peso = (b) => (b < 1e6 ? `${num(b / 1e3)}\u00a0KB` : `${num(b / 1e6, 1)}\u00a0MB`);
   const puntos = (l) => `<ul class="zorro-puntos">${l.map((p) => `<li>${p}</li>`).join('')}</ul>`;
   const tabla = (nombre, cab, filas) => `
@@ -31,7 +33,10 @@ export function plantilla({ t, idioma, idiomas, medidas, pesos }) {
         </div>`;
   const cifra = (s) => `<span class="zorro-cifra">${s}</span>`;
   const secciones = Object.entries(t.nav).map(([id, n]) => [id, n]);
-  const palabras = t.frase.split(' ').map((p, i) => `<span style="--i:${i}">${i < 2 ? `<strong>${p}</strong>` : p}</span>`).join(' ');
+  // El chino no separa con espacios: Intl.Segmenter encuentra las palabras en cualquier idioma.
+  const trozos = [...new Intl.Segmenter(idioma, { granularity: 'word' }).segment(t.frase)].map((s) => s.segment);
+  let n = 0;
+  const palabras = trozos.map((p) => (/[\p{L}\p{N}]/u.test(p) ? `<span style="--i:${n++}">${/^(Body|Spheres)$/.test(p) ? `<strong>${p}</strong>` : p}</span>` : p)).join('');
   const mayor = Math.max(...FASES.map((f) => f[0]));
   const descargas = [
     [VERSION, pesos.complemento],
@@ -50,7 +55,12 @@ export function plantilla({ t, idioma, idiomas, medidas, pesos }) {
   <meta property="og:title" content="${atributo(t.titulo)}">
   <meta property="og:description" content="${atributo(t.descripcion)}">
   <meta property="og:type" content="article">
+  <meta property="og:url" content="${SITIO}${idioma === 'es' ? '' : `${idioma}/`}">
+  <meta property="og:image" content="${SITIO}medios/compartir.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="${SITIO}${idioma === 'es' ? '' : `${idioma}/`}">
 ${idiomas.map((i) => `  <link rel="alternate" hreflang="${i.id}" href="${enlace(i.id)}">`).join('\n')}
+  <link rel="alternate" hreflang="x-default" href="${enlace('es')}">
   <link rel="icon" href="${raiz}imagenes/icono.svg" type="image/svg+xml">
   <link rel="preload" href="${raiz}fonts/epilogue/Epilogue-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${raiz}informe.css">
@@ -61,7 +71,7 @@ ${idiomas.map((i) => `  <link rel="alternate" hreflang="${i.id}" href="${enlace(
     <a class="org-site-header__brand" href="${enlace(idioma)}">Zorro</a>
     <nav class="org-site-header__nav" aria-label="${t.menu}">${secciones.map(([id, n]) => `<a href="#${id}">${n}</a>`).join('')}</nav>
     <div class="org-site-header__actions">
-      <nav class="zorro-idiomas" aria-label="${t.idiomas}">${idiomas.map((i) => `<a href="${enlace(i.id)}" lang="${i.id}" hreflang="${i.id}" aria-label="${i.nombre}"${i.id === idioma ? ' aria-current="page"' : ''}>${i.id.toUpperCase()}</a>`).join('')}</nav>
+      <nav class="zorro-idiomas" aria-label="${t.idiomas}">${idiomas.map((i) => `<a href="${enlace(i.id)}" lang="${i.id}" hreflang="${i.id}" aria-label="${i.nombre}"${i.id === idioma ? ' aria-current="page"' : ''}>${i.corto}</a>`).join('')}</nav>
       <button class="org-site-header__burger" type="button" aria-controls="cajon" aria-expanded="false" aria-label="${t.abrir}"><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span><span class="org-site-header__burger-line" aria-hidden="true"></span></button>
     </div>
   </header>
@@ -92,8 +102,8 @@ ${idiomas.map((i) => `  <link rel="alternate" hreflang="${i.id}" href="${enlace(
         </div>
         <div class="zorro-giro">
           <div class="zorro-giro__plato" role="img" aria-label="${atributo(t.giro.alt)}">
-            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="--hoja:url(${raiz}medios/giro-esferas.webp)"></div>
-            <div class="zorro-giro__capa zorro-giro__capa--piel" style="--hoja:url(${raiz}medios/giro-zorro.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--esferas" style="background-image:url(${raiz}medios/giro-esferas.webp)"></div>
+            <div class="zorro-giro__capa zorro-giro__capa--piel" style="background-image:url(${raiz}medios/giro-zorro.webp)"></div>
           </div>
           <div class="zorro-giro__mandos">
             <label class="zorro-giro__mando">${t.giro.girar}<input type="range" min="0" max="23" value="0" data-giro="vista" data-texto="${atributo(t.giro.grados)}"></label>

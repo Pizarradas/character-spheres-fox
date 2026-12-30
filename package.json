@@ -1,8 +1,13 @@
 {
-  "name": "zorro-body-spheres",
+  "name": "character-spheres-fox",
   "version": "1.0.0",
   "private": true,
   "description": "Un zorro animado hecho con esferas en Blender, y un informe sobre qué aporta Body Spheres al trabajar con IA",
+  "homepage": "https://pizarradas.github.io/character-spheres-fox/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pizarradas/character-spheres-fox.git"
+  },
   "license": "MIT",
   "scripts": {
     "estilos": "node estilos/compilar.mjs",

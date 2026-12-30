@@ -1,4 +1,4 @@
-// Escribe la página en cada idioma: docs/index.html (es), docs/en/ y docs/fr/.
+// Escribe la página en cada idioma: docs/index.html (es), docs/en/, docs/fr/ y docs/zh/.
 // Para añadir otro, crea textos/<idioma>.json con las mismas claves.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -16,7 +16,7 @@ for (const [id, t] of Object.entries(textos)) if (forma(t) !== forma(textos.es))
 
 const idiomas = Object.keys(textos)
   .sort((a, b) => (b === 'es') - (a === 'es') || a.localeCompare(b))
-  .map((id) => ({ id, nombre: textos[id].idioma }));
+  .map((id) => ({ id, nombre: textos[id].idioma, corto: textos[id].corto }));
 const medidas = lee(path.join(aqui, '../pruebas/comparativa/resultados.json')).metodos;
 const peso = (f) => statSync(path.join(docs, 'descargas', f)).size;
 if (!existsSync(path.join(docs, 'descargas/zorro.blend'))) throw new Error('Faltan las descargas: ejecuta antes python pagina/empaquetar.py');

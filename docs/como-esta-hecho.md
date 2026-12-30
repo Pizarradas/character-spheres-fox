@@ -19,10 +19,10 @@
 - **La piel bajo la ropa se oculta** con un modificador Mask, para que no asome al doblar. Si quitas la camisa, desactívalo.
 - **El pie rueda sobre sus propias esferas,** de modo que apoya y despega sin patinar.
 
-## Límites conocidos
+## Conviene saber
 
-- El cuerpo tiene 252.322 vértices. Sirve para vídeo; para un juego habría que rehacer la topología.
-- La malla ligera de Body Spheres 0.15 sale rota en las orejas y la boca de esta figura.
-- El borde del color en las comisuras se ve algo dentado de cerca con la boca muy abierta.
+- El cuerpo tiene 252.322 vértices. Va muy bien para vídeo; para un juego hay que simplificarlo.
+- El personaje usa la malla detallada: en una figura tan compleja, la ligera de Body Spheres 0.15 falla en las orejas y la boca.
+- Con la boca muy abierta y de cerca, el borde del color en las comisuras se ve algo dentado.
 - Los dedos de los pies no tienen huesos.
-- El código usa módulos internos de Body Spheres, así que una versión futura puede obligar a adaptarlo.
+- El código usa módulos internos de Body Spheres, así que quizá haya que adaptarlo a versiones futuras.

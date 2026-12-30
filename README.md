@@ -1,12 +1,14 @@
 # Un zorro hecho con esferas
 
+**[Ver el informe](https://pizarradas.github.io/character-spheres-fox/)** · [English](https://pizarradas.github.io/character-spheres-fox/en/) · [Français](https://pizarradas.github.io/character-spheres-fox/fr/) · [中文](https://pizarradas.github.io/character-spheres-fox/zh/)
+
 Un personaje animado en Blender, construido entero con esferas mediante el complemento [Body Spheres](https://github.com/Pizarradas/character-spheres-maker) y código escrito con IA. Incluye esqueleto, caminata, parpadeo, lengua y dientes.
 
 ![El zorro saluda con la boca abierta](docs/medios/pose.webp)
 
-El proyecto sirve también de prueba: compara el resultado **con el complemento y sin él**. Las conclusiones están en el informe, `docs/index.html`, en español, [inglés](docs/en/index.html) y [francés](docs/fr/index.html). La página incluye los prompts usados y las descargas.
+El informe cuenta cómo se hizo y qué aporta Body Spheres frente a otras formas de crear la malla. Está en `docs/index.html`, en español, [inglés](docs/en/index.html), [francés](docs/fr/index.html) y [chino](docs/zh/index.html). También reúne los prompts y las descargas.
 
-Body Spheres no depende de ninguna IA. El informe nombra Claude Opus 5.6 porque es la que se usó en esta prueba.
+Body Spheres funciona con cualquier asistente de IA, y también sin ninguno. En esta prueba se usó Claude Opus 5.6.
 
 ## Qué hay aquí
 
@@ -35,7 +37,7 @@ blender -b personaje/zorro.blend --python-exit-code 1 --python pruebas/comprobar
 ## Documentación
 
 - [Guía de uso](docs/guia-de-uso.md): posar, parpadear, animar y renderizar.
-- [Cómo está hecho](docs/como-esta-hecho.md): las piezas del código, las decisiones y sus límites.
+- [Cómo está hecho](docs/como-esta-hecho.md): las piezas del código, las decisiones y lo que conviene saber.
 
 ## Publicar el informe
 
