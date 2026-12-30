@@ -1,0 +1,54 @@
+{
+  "esferas": 369,
+  "blender": "5.2.3 LTS",
+  "metodos": {
+    "complemento": {
+      "dedos_en_los_nudillos": 3,
+      "segundos": 4.2,
+      "vertices": 252322,
+      "cuadrilateros": 1.0,
+      "aristas_malas": 0,
+      "mandibula_aparte": true
+    },
+    "script-1": {
+      "dedos_en_los_nudillos": 1,
+      "segundos": 3.1,
+      "vertices": 269516,
+      "cuadrilateros": 0.436,
+      "aristas_malas": 0,
+      "mandibula_aparte": true
+    },
+    "script-2": {
+      "dedos_en_los_nudillos": 2,
+      "segundos": 2.1,
+      "vertices": 249354,
+      "cuadrilateros": 0.404,
+      "aristas_malas": 0,
+      "mandibula_aparte": true
+    },
+    "remesh": {
+      "dedos_en_los_nudillos": 1,
+      "segundos": 3.0,
+      "vertices": 136018,
+      "cuadrilateros": 1.0,
+      "aristas_malas": 0,
+      "mandibula_aparte": false
+    },
+    "metaballs": {
+      "dedos_en_los_nudillos": 3,
+      "segundos": 0.1,
+      "vertices": 37178,
+      "cuadrilateros": 0.61,
+      "aristas_malas": 0,
+      "mandibula_aparte": false
+    },
+    "ligera": {
+      "dedos_en_los_nudillos": 2,
+      "segundos": 11.4,
+      "vertices": 27842,
+      "cuadrilateros": 1.0,
+      "aristas_malas": 0,
+      "mandibula_aparte": false
+    }
+  }
+}

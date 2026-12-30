@@ -1,0 +1,14 @@
+// Hoja del informe: SYX (paquete «core»), el tema del zorro y las piezas propias de la pagina.
+@use 'abstracts/index' as *;
+@use 'themes/_base/universal' as *;
+@use 'themes/_shared/core' as *;
+@use 'themes/_shared/bundle-core' as *;
+@use 'zorro/theme' as *;
+@use 'pagina';
+
+@include universal-values();
+@include theme-zorro();
+@include theme-zorro-fonts();
+@include syx-core(zorro);
+@include syx-bundle-core(zorro);
+@include pagina.pagina();

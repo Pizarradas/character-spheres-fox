@@ -1,0 +1,15 @@
+# Dependencias de la hoja de estilos
+node_modules/
+
+# Python y Blender
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

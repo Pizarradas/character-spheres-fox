@@ -1,0 +1,231 @@
+// Piezas propias del informe. Prefijo zorro-, siempre en la capa syx.app.
+@mixin pagina {
+  :root {
+    --zorro-portada-fondo: var(--semantic-color-bg-emphasis);
+    --zorro-portada-tinta: var(--semantic-color-on-emphasis);
+    --zorro-acento: var(--semantic-color-primary);
+    --zorro-apagado: var(--semantic-color-border-strong);
+    --zorro-linea: var(--semantic-color-border-subtle);
+    --zorro-fondo: var(--semantic-color-bg-primary);
+    --zorro-fondo-suave: var(--semantic-color-bg-secondary);
+    --zorro-texto: var(--semantic-color-text-primary);
+    --zorro-texto-suave: var(--semantic-color-text-secondary);
+    --zorro-titulares: var(--semantic-font-family-heading);
+    --zorro-radio: var(--semantic-border-radius-lg);
+    --zorro-ancho: var(--layout-max-width);
+    --zorro-margen: max(1.25rem, var(--semantic-space-layout-sm));
+    --zorro-seccion: var(--semantic-space-layout-xl);
+    --zorro-hueco: var(--semantic-space-layout-md);
+    --zorro-hueco-corto: var(--semantic-space-stack-md);
+    --zorro-medida: 66ch;
+    --zorro-titulo: clamp(2.5rem, 1.5rem + 4.4vw, 5rem);
+    --zorro-titulo-2: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
+    --zorro-tirador: 3.25rem;
+    --zorro-barra: 1.5rem;
+    --zorro-escala: 64%;
+  }
+
+  @layer syx.app {
+    /* syx-reuse: checked layout-grid, org-site-header, needs a full-bleed field with the character */
+    .zorro-portada {
+      background: var(--zorro-portada-fondo);
+      color: var(--zorro-portada-tinta);
+
+      &__caja {
+        display: grid;
+        gap: var(--zorro-hueco);
+        align-items: center;
+        max-inline-size: var(--zorro-ancho);
+        margin-inline: auto;
+        padding: var(--zorro-hueco) var(--zorro-margen) 0;
+      }
+      &__titulo {
+        margin: 0;
+        font-family: var(--zorro-titulares);
+        font-size: var(--zorro-titulo);
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        color: inherit;
+        text-wrap: balance;
+      }
+      &__texto {
+        max-inline-size: 46ch;
+        margin-block: var(--zorro-hueco) 0;
+        font-size: var(--semantic-font-size-body-large);
+        color: inherit;
+      }
+      &__datos {
+        margin-block: var(--zorro-hueco-corto) var(--zorro-hueco);
+        color: inherit;
+        opacity: 0.85;
+      }
+      @media (min-width: 60rem) {
+        &__caja { grid-template-columns: 1.15fr 1fr; }
+      }
+    }
+
+    /* syx-reuse: checked atom-form (range), mol-tabs, needs two pictures wiped by one control */
+    .zorro-antes {
+      --corte: 40%;
+      position: relative;
+      justify-self: center;
+      inline-size: min(100%, 27rem);
+      margin: 0;
+
+      &__vista { display: block; inline-size: 100%; block-size: auto; }
+      &__vista--esferas { clip-path: inset(0 calc(100% - var(--corte)) 0 0); }
+      &__vista--piel { position: absolute; inset: 0 0 auto; clip-path: inset(0 0 0 var(--corte)); }
+      &__control {
+        position: absolute;
+        inset: 0;
+        inline-size: 100%;
+        block-size: 100%;
+        margin: 0;
+        opacity: 0;
+        cursor: ew-resize;
+        touch-action: pan-y;
+      }
+      &__tirador {
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: var(--corte);
+        inline-size: 2px;
+        background: currentcolor;
+        pointer-events: none;
+
+        &::after {
+          content: "";
+          position: absolute;
+          inset-block-start: 72%;
+          inset-inline-start: 50%;
+          inline-size: var(--zorro-tirador);
+          aspect-ratio: 1;
+          translate: -50% -50%;
+          border-radius: 50%;
+          background: var(--zorro-acento);
+          border: 2px solid currentcolor;
+        }
+      }
+      &__control:focus-visible ~ &__tirador::after { outline: 3px solid currentcolor; outline-offset: 4px; }
+      &__rotulo {
+        position: absolute;
+        inset-block-start: 0;
+        font-weight: 600;
+        pointer-events: none;
+
+        &--fin { inset-inline-end: 0; }
+      }
+    }
+
+    /* syx-reuse-file: the remaining blocks are page rhythm; layout-* covers columns only */
+    .zorro-seccion {
+      max-inline-size: var(--zorro-ancho);
+      margin-inline: auto;
+      padding: var(--zorro-seccion) var(--zorro-margen) 0;
+
+      &:last-child { padding-block-end: var(--zorro-seccion); }
+      > p, > ul:not(.zorro-barras), > ol { max-inline-size: var(--zorro-medida); }
+      > p { margin-block: 0 var(--zorro-hueco-corto); }
+      > ul:not(.zorro-barras), > ol { margin-block: 0 var(--zorro-hueco-corto); padding-inline-start: 1.25em; }
+      li { margin-block-end: 0.6em; }
+      ul:not(.zorro-barras) { list-style: disc; padding-inline-start: 1.25em; }
+      ol { list-style: decimal; }
+      li::marker { color: var(--zorro-acento); font-weight: 700; }
+    }
+
+    /* syx-reuse: checked atom-title, needs the display size of this page */
+    .zorro-titulo {
+      margin: 0 0 var(--zorro-hueco-corto);
+      font-family: var(--zorro-titulares);
+      font-size: var(--zorro-titulo-2);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--zorro-texto);
+      text-wrap: balance;
+    }
+
+    .zorro-pareja {
+      display: grid;
+      gap: var(--zorro-hueco);
+      margin-block: var(--zorro-hueco);
+      @media (min-width: 48rem) { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* syx-reuse: checked mol-card__media, needs a bare figure without a surface */
+    .zorro-video {
+      margin: 0;
+      video { display: block; inline-size: 100%; block-size: auto; border-radius: var(--zorro-radio); }
+      figcaption { margin-block-start: 0.6em; color: var(--zorro-texto-suave); }
+    }
+
+    /* syx-reuse: checked atom-progress (one value, no comparison), needs labelled bars on one scale */
+    .zorro-barras {
+      display: grid;
+      gap: var(--zorro-hueco-corto);
+      margin: var(--zorro-hueco) 0;
+      padding: 0;
+      list-style: none;
+
+      &__fila { display: grid; gap: 0.25em var(--zorro-hueco-corto); margin: 0; }
+      &__pista { display: flex; align-items: center; gap: 0.75em; }
+      &__relleno {
+        flex: none;
+        inline-size: calc(var(--parte) * var(--zorro-escala));
+        block-size: var(--zorro-barra);
+        border-radius: 0 var(--zorro-barra) var(--zorro-barra) 0;
+        background: var(--zorro-apagado);
+      }
+      &__fila--modelado &__relleno { background: var(--zorro-acento); }
+      &__valor { font-variant-numeric: tabular-nums; white-space: nowrap; }
+      @media (min-width: 48rem) {
+        & { --zorro-escala: 80%; }
+        &__fila { grid-template-columns: 18rem 1fr; align-items: center; }
+      }
+    }
+
+    .zorro-leyenda {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4em 1.5em;
+      span::before {
+        content: "";
+        display: inline-block;
+        inline-size: 0.8em;
+        block-size: 0.8em;
+        margin-inline-end: 0.5em;
+        border-radius: 50%;
+        background: var(--zorro-apagado);
+      }
+      .es-modelado::before { background: var(--zorro-acento); }
+    }
+
+    .zorro-metodos {
+      display: grid;
+      gap: var(--zorro-hueco);
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+      margin-block: var(--zorro-hueco);
+    }
+
+    /* syx-reuse: checked mol-card__media (one picture), needs three views of the same model */
+    .zorro-vistas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      img { display: block; inline-size: 100%; block-size: auto; border-radius: var(--semantic-border-radius-default); background: var(--zorro-fondo-suave); }
+      img:first-child { grid-column: 1 / -1; }
+      img:not(:first-child) { aspect-ratio: 1; object-fit: cover; }
+    }
+
+    .zorro-tabla { margin-block: var(--zorro-hueco); }
+
+    /* syx-reuse: checked mol-alert (a status), needs the closing remark on the brand field */
+    .zorro-cierre {
+      margin-block-start: var(--zorro-seccion);
+      background: var(--zorro-portada-fondo);
+      color: var(--zorro-portada-tinta);
+
+      .zorro-titulo { color: inherit; }
+      a { color: inherit; }
+    }
+  }
+}
