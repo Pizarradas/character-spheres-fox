@@ -1,0 +1,279 @@
+{
+  "idioma": "English",
+  "titulo": "A fox animated with AI, with and without Body Spheres",
+  "descripcion": "What the Body Spheres add-on brings to making an animated character with AI in Blender: times, usage, a side-by-side test and downloads.",
+  "saltar": "Skip to content",
+  "menu": "Sections",
+  "abrir": "Open the menu",
+  "idiomas": "Language",
+  "nav": {
+    "resultado": "Result",
+    "comparativa": "Comparison",
+    "tiempos": "Times",
+    "decision": "Should I install it?",
+    "prompts": "Prompts",
+    "descargas": "Downloads"
+  },
+  "portada": {
+    "h1": "A fox animated with AI, with and without Body Spheres",
+    "lead": "It took 37 minutes to finish. The add-on gives a cleaner surface and leaves you the spheres to keep working on. I could not prove that it saves time or tokens.",
+    "boton": "Download the add-on",
+    "segundo": "See the comparison",
+    "pausa": "Pause the video",
+    "play": "Play the video",
+    "video": "The fox walks on a blue set"
+  },
+  "giro": {
+    "h2": "369 spheres under the skin",
+    "puntos": [
+      "<strong>It shows when spheres become a mesh.</strong> Separate fingers, a loose jaw and hollow ears, with none of that to code.",
+      "<strong>It does not show in the rest.</strong> Placing each sphere, painting, rigging and animating took custom code.",
+      "<strong>Its light mesh fails.</strong> It is the first thing the add-on promises, and with this character it comes out broken."
+    ],
+    "girar": "Turn",
+    "piel": "From spheres to fox",
+    "alt": "The fox from the chosen angle, as spheres and finished",
+    "grados": "{n} degrees",
+    "cien": "{n}% finished"
+  },
+  "frase": "Body Spheres solves a single step, turning spheres into a clean surface. The AI did everything else with code.",
+  "comp": {
+    "h2": "The same spheres, six results",
+    "p": "I ran the body spheres through the add-on, a script of my own and two Blender tools. With one adjustment, the script nearly matches the add-on.",
+    "cara": "face",
+    "mano": "hand",
+    "cuerpo": "full body",
+    "seg": "Seconds",
+    "ver": "Vertices",
+    "dedos": "Separate fingers",
+    "mand": "Separate jaw",
+    "de": "{n} of 3",
+    "si": "Yes",
+    "no": "No",
+    "nota": "All six meshes are closed, with no faulty edges. Fingers are counted at knuckle height; with Metaballs they break further down.",
+    "m": {
+      "complemento": [
+        "Body Spheres",
+        "The cleanest",
+        "Smooth limbs and tail at the first try."
+      ],
+      "script-1": [
+        "Own script, first try",
+        "Flawed",
+        "A swollen forehead, a groove from side to side and buried eyebrows."
+      ],
+      "script-2": [
+        "Own script, second try",
+        "Very close",
+        "Rings remain on the tail and cheeks."
+      ],
+      "remesh": [
+        "Blender Remesh",
+        "Usable",
+        "No hollow ears, and visible facets."
+      ],
+      "metaballs": [
+        "Blender Metaballs",
+        "Not usable as is",
+        "The fingers break into balls. I tested it without fine-tuning."
+      ],
+      "ligera": [
+        "Body Spheres, light mesh",
+        "Broken",
+        "Nine times fewer vertices, but it fails at the ears and mouth."
+      ]
+    }
+  },
+  "tiempo": {
+    "h2": "37 minutes until it blinked",
+    "p": "The add-on can only have a full effect on modelling, in blue: 14 min 44 s, 40% of the time.",
+    "cab": [
+      "Phase",
+      "Total time",
+      "In Blender",
+      "Calls",
+      "Tokens written"
+    ],
+    "fases": [
+      "First fox, including learning",
+      "Matching the reference",
+      "Mouth with snout and jaw",
+      "Separate fingers",
+      "Skeleton and walk",
+      "Blink, tongue and teeth"
+    ],
+    "total": "Total",
+    "nota": "Figures from the session log, from each request to its last step. Some arrived while another was running, so the split is approximate. Another 12.8 million cached tokens were re-read. The report and this page are not counted."
+  },
+  "quien": {
+    "h2": "Who did each part",
+    "video": "The fox's face: it blinks, opens its mouth and winks",
+    "cab": [
+      "Task",
+      "Who solved it",
+      "Without the add-on"
+    ],
+    "filas": [
+      [
+        "Shaping it with spheres",
+        "Custom code, about 350 lines",
+        "Just as costly"
+      ],
+      [
+        "Turning them into a mesh",
+        "<strong>Body Spheres</strong>",
+        "About 70 lines and at least one adjustment"
+      ],
+      [
+        "Separating fingers and jaw",
+        "<strong>Body Spheres</strong>, by marking the cuts",
+        "Possible, but it has to be planned"
+      ],
+      [
+        "Materials and colour",
+        "Custom code, about 200 lines",
+        "The same"
+      ],
+      [
+        "Skeleton, expressions and animation",
+        "Custom code, about 700 lines",
+        "Almost the same"
+      ],
+      [
+        "Keeping the spheres editable",
+        "<strong>Body Spheres</strong>",
+        "Only the script would remain"
+      ]
+    ],
+    "nota": "The add-on also creates a basic skeleton and poses. I did not use them, so they are not rated here."
+  },
+  "pros": {
+    "h2": "The add-on's good and bad points",
+    "favor": "In favour",
+    "contra": "Against",
+    "a": [
+      "<strong>It works at the first try.</strong> The script needed a fix, with another round of rendering and checking.",
+      "<strong>You can take over.</strong> The spheres stay in the <code>.blend</code> and can be edited with the mouse.",
+      "<strong>Results are consistent.</strong> The AI does not improvise new code for every character.",
+      "<strong>It starts fast.</strong> The catalogue fox appears in 0.7 seconds and works as a base."
+    ],
+    "b": [
+      "<strong>It has to be learned.</strong> I read about 50,000 characters of code and documentation before getting much out of it.",
+      "<strong>The good mesh is dense.</strong> Fine for video; a game would need new topology.",
+      "<strong>Some effects are hard to predict.</strong> Adding a branch changes the volume of its neighbours: that is how the eyes and eyebrows sank.",
+      "<strong>The mesh forgets which sphere it came from.</strong> I had to work it out to paint it and assign weights."
+    ]
+  },
+  "dec": {
+    "h2": "Should I install Body Spheres?",
+    "cab": [
+      "If you want to…",
+      "Recommendation"
+    ],
+    "filas": [
+      [
+        "Make several characters the same way",
+        "<strong>Yes.</strong> You learn it once and the finish is consistent"
+      ],
+      [
+        "Touch up the result yourself",
+        "<strong>Yes.</strong> This is the clearest reason"
+      ],
+      [
+        "Make a sketch or a base volume",
+        "<strong>Yes,</strong> starting from the catalogue"
+      ],
+      [
+        "Make a single character, all with AI",
+        "Either way: a slightly better finish, no proven savings"
+      ],
+      [
+        "Get a light mesh for a game or the web",
+        "Not yet for complex figures"
+      ],
+      [
+        "Animate or build complex skeletons",
+        "It makes no difference"
+      ]
+    ],
+    "mejoras": "What it needs to work better with AI",
+    "m": [
+      "Fix the light mesh for hollows and separate pieces.",
+      "Store the source sphere in every vertex.",
+      "Create a figure from a list with a single command.",
+      "A one-page guide with that command and the known pitfalls.",
+      "Hide the spheres in renders too when the mesh is created."
+    ]
+  },
+  "prompts": {
+    "h2": "The project's {n} prompts",
+    "p": "They were written in Spanish and are translated here in order. The Spanish page has the original wording. Attached images are not published.",
+    "prompt": [
+      "I have Blender open, use the installed character-spheres-maker plugin to generate a stylised character on the desktop, let's see how well it works.",
+      "[attached image] Not bad, but I want something like the one I'm attaching.",
+      "Better. For the mouth [attached image], set up the spheres as an upper and a lower snout, so you don't need that sort of zip to fake a closed snout.",
+      "When you finish, go over the hands so the fingers aren't stuck together and can bend properly when posing.",
+      "Yes, build the shared skeleton for body and clothes",
+      "when you finish, make an animation of the character walking",
+      "add the blink and the tongue with teeth",
+      "When you finish, write a full report on what advantages using the plugin has brought, where it helps and improves the process, measuring times, usage, etc. It must be totally honest. Leave it on the desktop. The idea is to judge what having the plugin installed, or not having it, means when using AI for this whole process or similar ones.",
+      "When you finish, prepare C:\\Users\\User\\OneDrive\\Escritorio\\zorro-body-spheres to be uploaded as a GIT project, with documentation, etc., and delete whatever is left over, keeping only the valid tests. Lastly, use SYX to build the report page, with its own visual identity.",
+      "Make sure the plugin is agnostic, even if the report states that Opus was used",
+      "/taste-skill:design-taste-frontend when you finish, improve the design, with a new visual identity and respecting SYX's protocols",
+      "When you finish, add the history of the prompts used and make the page multilingual.",
+      "When you finish, add a link to download the plugin, the outputs, etc.",
+      "when you finish, move the repository to C:\\GIT so it can be uploaded."
+    ],
+    "r": [
+      "A first fox based on the catalogue.",
+      "A new fox from scratch, with clothes and big eyes.",
+      "Snout and jaw as separate pieces.",
+      "Fingers separate from the knuckle.",
+      "57 bones that move body and clothes together.",
+      "A walk with 24 frames per cycle.",
+      "Eyelids, tongue, teeth and a wink.",
+      "The comparison and the first version of this report.",
+      "Tidy code, 16 checks and documentation.",
+      "No dependency on any AI: the add-on needed no changes.",
+      "The blue set, the turntable and this design.",
+      "This section and the English and French versions.",
+      "The downloads section.",
+      "The project in its final folder, ready to publish."
+    ]
+  },
+  "desc": {
+    "h2": "Downloads",
+    "f": [
+      [
+        "Body Spheres 0.15.0",
+        "The add-on, from its GitHub release. Drag the ZIP into Blender to install it.",
+        "Download the add-on"
+      ],
+      [
+        "The fox",
+        "Blender 5.2 file with skeleton, animations and editable spheres.",
+        "Download the fox"
+      ],
+      [
+        "Videos and images",
+        "The walk, the face, the turntable and the six tests.",
+        "Download the media"
+      ],
+      [
+        "The code",
+        "The scripts that rebuild the fox, the tests and the user guide, in Spanish.",
+        "Download the code"
+      ]
+    ],
+    "repo": "See the Body Spheres repository"
+  },
+  "cierre": {
+    "h2": "How far this assessment goes",
+    "p": [
+      "I did not make the whole fox twice. I compared the step from spheres to mesh, not the full process, so I give no percentage of savings.",
+      "The test favours the script, because it used spheres already tuned with the add-on. It also favours the add-on, because they were tuned by looking at its finish.",
+      "It is a single character, measured once and judged by eye. The AI was Claude Opus 5.6, and another one will give different times. The add-on does not depend on any."
+    ],
+    "pie": "30 December 2026. Made with SYX."
+  }
+}

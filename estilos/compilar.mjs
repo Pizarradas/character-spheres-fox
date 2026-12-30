@@ -27,11 +27,10 @@ writeFileSync(salida, compila('expanded'));
 execFileSync(process.execPath, [path.join(syx, 'scripts/build-tintas-respaldo.js'), salida, tintas], { stdio: 'inherit' });
 writeFileSync(salida, compila('compressed') + '\n');
 
-for (const familia of ['google-syne', 'google-instrument-sans']) {
-  mkdirSync(path.join(raiz, 'docs/fonts', familia), { recursive: true });
-  cpSync(path.join(syx, 'fonts', familia), path.join(raiz, 'docs/fonts', familia), {
-    recursive: true,
-    filter: (f) => !/Syne-(Medium|Regular)/.test(f),
-  });
-}
+mkdirSync(path.join(raiz, 'docs/js'), { recursive: true });
+cpSync(path.join(aqui, 'fuentes/epilogue'), path.join(raiz, 'docs/fonts/epilogue'), { recursive: true });
+cpSync(path.join(syx, 'fonts/google-jetbrains-mono'), path.join(raiz, 'docs/fonts/google-jetbrains-mono'), { recursive: true });
+// Como script clásico, para que el menú funcione también al abrir la página sin servidor.
+const menu = readFileSync(path.join(syx, 'js/syx-site-nav.js'), 'utf8').replace(/^export /gm, '');
+writeFileSync(path.join(raiz, 'docs/js/syx-site-nav.js'), `(() => {\n${menu}\n})();\n`);
 console.log(`docs/informe.css: ${(readFileSync(salida).length / 1024).toFixed(0)} KB`);

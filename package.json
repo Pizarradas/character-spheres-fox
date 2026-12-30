@@ -5,7 +5,9 @@
   "description": "Un zorro animado hecho con esferas en Blender, y un informe sobre qué aporta Body Spheres al trabajar con IA",
   "license": "MIT",
   "scripts": {
-    "estilos": "node estilos/compilar.mjs"
+    "estilos": "node estilos/compilar.mjs",
+    "descargas": "python pagina/empaquetar.py",
+    "pagina": "node pagina/compilar.mjs"
   },
   "devDependencies": {
     "sass": "^1.77.0",

@@ -47,7 +47,7 @@ blender -b personaje/zorro.blend --python renderizar.py
 blender -b personaje/zorro.blend --python renderizar.py -- cara pose
 ```
 
-La primera orden rehace todo; la segunda, solo lo que se pide: `caminata`, `lado`, `cara`, `pose` o `recortes`.
+La primera orden rehace todo; la segunda, solo lo que se pide: `portada`, `caminata`, `cara`, `pose` o `giro`.
 
 ## Pruebas
 
@@ -57,15 +57,19 @@ blender -b personaje/zorro.blend --python pruebas/comparativa/comparar.py
 ```
 
 - `comprobar.py` revisa que las mallas estén cerradas, que todos los vértices sigan al esqueleto, que los pies no patinen y que los ojos cierren.
-- `comparar.py` pasa las mismas esferas por seis métodos. Actualiza `resultados.json` y las imágenes del informe, pero no las cifras escritas en la página.
+- `comparar.py` pasa las mismas esferas por seis métodos. Actualiza las imágenes y `resultados.json`, de donde la página toma las medidas.
 
-## Hoja de estilos del informe
+## La página del informe
 
-Solo hace falta si cambias algo en `estilos/`:
+`docs/` contiene la página ya generada, así que no la edites a mano. Cambia lo que necesites y vuelve a generarla:
 
 ```bash
 npm install
-npm run estilos
+npm run estilos      # si cambias algo en estilos/
+npm run descargas    # si cambian el zorro, los medios o el código
+npm run pagina       # si cambian los textos, la plantilla o las medidas
 ```
+
+Los textos están en `pagina/textos/`, con un archivo por idioma. Para añadir otro, copia `es.json`, tradúcelo y ejecuta `npm run pagina`: el idioma aparece solo en el menú. El comando avisa si falta alguna clave.
 
 Si ya tienes SYX en local, indica su carpeta en la variable `SYX_RUTA` y no necesitas instalar nada.

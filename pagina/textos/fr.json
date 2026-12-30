@@ -1,0 +1,279 @@
+{
+  "idioma": "Français",
+  "titulo": "Un renard animé avec l’IA, avec et sans Body Spheres",
+  "descripcion": "Ce que l’extension Body Spheres apporte pour créer un personnage animé avec l’IA dans Blender : temps, consommation, test comparé et téléchargements.",
+  "saltar": "Aller au contenu",
+  "menu": "Rubriques",
+  "abrir": "Ouvrir le menu",
+  "idiomas": "Langue",
+  "nav": {
+    "resultado": "Résultat",
+    "comparativa": "Comparatif",
+    "tiempos": "Temps",
+    "decision": "L’installer ?",
+    "prompts": "Prompts",
+    "descargas": "Téléchargements"
+  },
+  "portada": {
+    "h1": "Un renard animé avec l’IA, avec et sans Body Spheres",
+    "lead": "Il a fallu 37 minutes pour le terminer. L’extension donne une surface plus propre et vous laisse les sphères pour continuer. Je n’ai pas pu prouver qu’elle fait gagner du temps ou des tokens.",
+    "boton": "Télécharger l’extension",
+    "segundo": "Voir le comparatif",
+    "pausa": "Mettre la vidéo en pause",
+    "play": "Lire la vidéo",
+    "video": "Le renard marche sur un plateau bleu"
+  },
+  "giro": {
+    "h2": "369 sphères sous la peau",
+    "puntos": [
+      "<strong>La différence se voit au passage des sphères au maillage.</strong> Doigts séparés, mâchoire libre et oreilles creuses, sans rien programmer.",
+      "<strong>Elle ne se voit pas dans le reste.</strong> Placer chaque sphère, peindre, monter le squelette et animer a demandé du code sur mesure.",
+      "<strong>Son maillage léger échoue.</strong> C’est la première promesse de l’extension et, avec ce personnage, il sort cassé."
+    ],
+    "girar": "Tourner",
+    "piel": "Des sphères au renard",
+    "alt": "Le renard sous l’angle choisi, en sphères et terminé",
+    "grados": "{n} degrés",
+    "cien": "{n} % terminé"
+  },
+  "frase": "Body Spheres résout une seule étape, transformer des sphères en une surface propre. L’IA a fait tout le reste avec du code.",
+  "comp": {
+    "h2": "Les mêmes sphères, six résultats",
+    "p": "J’ai passé les sphères du corps dans l’extension, dans mon propre script et dans deux outils de Blender. Avec un seul réglage, le script égale presque l’extension.",
+    "cara": "visage",
+    "mano": "main",
+    "cuerpo": "corps entier",
+    "seg": "Secondes",
+    "ver": "Sommets",
+    "dedos": "Doigts séparés",
+    "mand": "Mâchoire à part",
+    "de": "{n} sur 3",
+    "si": "Oui",
+    "no": "Non",
+    "nota": "Les six maillages sont fermés, sans arête défectueuse. Les doigts sont comptés à hauteur des articulations ; avec les Metaballs, ils se cassent plus bas.",
+    "m": {
+      "complemento": [
+        "Body Spheres",
+        "Le plus propre",
+        "Membres et queue continus, du premier coup."
+      ],
+      "script-1": [
+        "Script maison, premier essai",
+        "Avec des défauts",
+        "Front gonflé, sillon d’un côté à l’autre et sourcils recouverts."
+      ],
+      "script-2": [
+        "Script maison, second essai",
+        "Très proche",
+        "Il reste des anneaux sur la queue et les joues."
+      ],
+      "remesh": [
+        "Remesh de Blender",
+        "Utilisable",
+        "Pas d’oreilles creuses et des facettes visibles."
+      ],
+      "metaballs": [
+        "Metaballs de Blender",
+        "Inutilisable tel quel",
+        "Les doigts se cassent en boules. Testé sans réglage fin."
+      ],
+      "ligera": [
+        "Body Spheres, maillage léger",
+        "Cassé",
+        "Neuf fois moins de sommets, mais il échoue aux oreilles et à la bouche."
+      ]
+    }
+  },
+  "tiempo": {
+    "h2": "37 minutes avant qu’il cligne des yeux",
+    "p": "L’extension ne peut vraiment influer que sur la modélisation, en bleu : 14 min 44 s, soit 40 % du temps.",
+    "cab": [
+      "Phase",
+      "Temps total",
+      "Dans Blender",
+      "Appels",
+      "Tokens écrits"
+    ],
+    "fases": [
+      "Premier renard, avec l’apprentissage",
+      "Ressembler à la référence",
+      "Bouche avec museau et mâchoire",
+      "Doigts séparés",
+      "Squelette et marche",
+      "Clignement, langue et dents"
+    ],
+    "total": "Total",
+    "nota": "Données du journal de la session, de chaque demande à sa dernière étape. Certaines sont arrivées pendant une autre, la répartition est donc approximative. 12,8 millions de tokens en cache ont aussi été relus. Le rapport et cette page ne sont pas comptés."
+  },
+  "quien": {
+    "h2": "Qui a fait quoi",
+    "video": "Le visage du renard : il cligne des yeux, ouvre la bouche et fait un clin d’œil",
+    "cab": [
+      "Travail",
+      "Qui l’a résolu",
+      "Sans l’extension"
+    ],
+    "filas": [
+      [
+        "Donner la forme avec des sphères",
+        "Code sur mesure, environ 350 lignes",
+        "Aussi coûteux"
+      ],
+      [
+        "Les transformer en maillage",
+        "<strong>Body Spheres</strong>",
+        "Environ 70 lignes et au moins un réglage"
+      ],
+      [
+        "Séparer les doigts et la mâchoire",
+        "<strong>Body Spheres</strong>, en marquant les coupes",
+        "Possible, mais il faut le prévoir"
+      ],
+      [
+        "Matériaux et couleur",
+        "Code sur mesure, environ 200 lignes",
+        "Pareil"
+      ],
+      [
+        "Squelette, expressions et animation",
+        "Code sur mesure, environ 700 lignes",
+        "Presque pareil"
+      ],
+      [
+        "Garder les sphères modifiables",
+        "<strong>Body Spheres</strong>",
+        "Il ne resterait que le script"
+      ]
+    ],
+    "nota": "L’extension crée aussi un squelette de base et des poses. Je ne les ai pas utilisés, ils ne sont donc pas évalués ici."
+  },
+  "pros": {
+    "h2": "Le bon et le moins bon de l’extension",
+    "favor": "Pour",
+    "contra": "Contre",
+    "a": [
+      "<strong>Ça marche du premier coup.</strong> Le script a demandé une correction, avec un nouveau rendu et une nouvelle vérification.",
+      "<strong>Vous pouvez prendre la suite.</strong> Les sphères restent dans le <code>.blend</code> et se modifient à la souris.",
+      "<strong>Le résultat est stable.</strong> L’IA n’improvise pas un code différent pour chaque personnage.",
+      "<strong>Le démarrage est rapide.</strong> Le renard du catalogue apparaît en 0,7 seconde et sert de base."
+    ],
+    "b": [
+      "<strong>Il faut l’apprendre.</strong> J’ai lu environ 50 000 caractères de code et de documentation avant d’en tirer parti.",
+      "<strong>Le bon maillage est dense.</strong> Il convient à une vidéo ; pour un jeu, il faudrait refaire la topologie.",
+      "<strong>Certains effets sont difficiles à prévoir.</strong> Ajouter une branche change le volume de ses voisines : les yeux et les sourcils se sont enfoncés ainsi.",
+      "<strong>Le maillage oublie de quelle sphère il vient.</strong> J’ai dû le déduire pour peindre et répartir les poids."
+    ]
+  },
+  "dec": {
+    "h2": "Faut-il installer Body Spheres ?",
+    "cab": [
+      "Si vous voulez…",
+      "Recommandation"
+    ],
+    "filas": [
+      [
+        "Créer plusieurs personnages de la même façon",
+        "<strong>Oui.</strong> On l’apprend une fois et la finition est constante"
+      ],
+      [
+        "Retoucher vous-même le résultat",
+        "<strong>Oui.</strong> C’est la raison la plus claire"
+      ],
+      [
+        "Faire une ébauche ou un volume de base",
+        "<strong>Oui,</strong> en partant du catalogue"
+      ],
+      [
+        "Créer un seul personnage, tout avec l’IA",
+        "Au choix : finition un peu meilleure, sans gain prouvé"
+      ],
+      [
+        "Obtenir un maillage léger pour un jeu ou le web",
+        "Pas encore avec des figures complexes"
+      ],
+      [
+        "Animer ou monter des squelettes complexes",
+        "Aucune influence"
+      ]
+    ],
+    "mejoras": "Ce qui lui manque pour mieux travailler avec l’IA",
+    "m": [
+      "Corriger le maillage léger avec les creux et les pièces séparées.",
+      "Garder dans chaque sommet sa sphère d’origine.",
+      "Créer une figure à partir d’une liste, en une seule commande.",
+      "Un guide d’une page avec cette commande et les pièges connus.",
+      "Masquer aussi les sphères au rendu quand le maillage est créé."
+    ]
+  },
+  "prompts": {
+    "h2": "Les {n} prompts du projet",
+    "p": "Ils ont été écrits en espagnol et sont traduits ici dans l’ordre. La page espagnole garde le texte d’origine. Les images jointes ne sont pas publiées.",
+    "prompt": [
+      "J’ai Blender ouvert, utilise le plugin installé character-spheres-maker pour générer un personnage stylisé sur le bureau, voyons ce que ça donne.",
+      "[image jointe] Pas mal, mais je veux quelque chose comme ce que je joins.",
+      "Mieux. Pour la bouche [image jointe], organise les sphères en un museau supérieur et un museau inférieur, comme ça tu n’as pas besoin de cette espèce de fermeture éclair pour simuler le museau fermé.",
+      "Quand tu as fini, revois les mains, pour que les doigts ne soient pas collés et s’articulent bien au moment de faire des poses.",
+      "Oui, monte le squelette commun au corps et aux vêtements",
+      "quand tu as fini, fais une animation du personnage qui marche",
+      "ajoute le clignement des yeux et la langue avec les dents",
+      "Quand tu as fini, rédige un rapport complet sur les avantages apportés par le plugin, en quoi il aide et améliore les processus, en mesurant les temps, la consommation, etc. Qu’il soit totalement honnête. Et laisse-le sur le bureau. L’idée est d’évaluer ce que change le fait d’avoir ou non le plugin installé quand on utilise l’IA pour tout ce processus ou des processus similaires.",
+      "Quand tu as fini, prépare C:\\Users\\User\\OneDrive\\Escritorio\\zorro-body-spheres pour le publier comme projet GIT, avec de la documentation, etc., et supprime ce qui est en trop, en ne gardant que les tests valides. Enfin, pour la page du rapport, utilise SYX, avec sa propre identité visuelle.",
+      "Assure-toi que le plugin est agnostique, même si le rapport déclare qu’Opus a été utilisé",
+      "/taste-skill:design-taste-frontend quand tu as fini, améliore le design, avec une nouvelle identité visuelle et en respectant les protocoles de SYX",
+      "Quand tu as fini, ajoute l’historique des prompts utilisés et rends la page multilingue.",
+      "Quand tu as fini, ajoute un lien pour télécharger le plugin, les fichiers produits, etc.",
+      "quand tu as fini, déplace le dépôt vers C:\\GIT pour pouvoir le publier."
+    ],
+    "r": [
+      "Un premier renard à partir du catalogue.",
+      "Un nouveau renard de zéro, avec des vêtements et de grands yeux.",
+      "Museau et mâchoire en pièces séparées.",
+      "Doigts séparés dès l’articulation.",
+      "57 os qui bougent le corps et les vêtements ensemble.",
+      "Une marche de 24 images par cycle.",
+      "Paupières, langue, dents et un clin d’œil.",
+      "Le comparatif et la première version de ce rapport.",
+      "Code rangé, 16 vérifications et documentation.",
+      "Aucune dépendance à une IA : l’extension n’a pas eu besoin de changements.",
+      "Le plateau bleu, la vue tournante et ce design.",
+      "Cette rubrique et les versions anglaise et française.",
+      "La rubrique des téléchargements.",
+      "Le projet dans son dossier définitif, prêt à publier."
+    ]
+  },
+  "desc": {
+    "h2": "Téléchargements",
+    "f": [
+      [
+        "Body Spheres 0.15.0",
+        "L’extension, depuis sa version publiée sur GitHub. Glissez le ZIP dans Blender pour l’installer.",
+        "Télécharger l’extension"
+      ],
+      [
+        "Le renard",
+        "Fichier Blender 5.2 avec squelette, animations et sphères modifiables.",
+        "Télécharger le renard"
+      ],
+      [
+        "Vidéos et images",
+        "La marche, le visage, la vue tournante et les six tests.",
+        "Télécharger les médias"
+      ],
+      [
+        "Le code",
+        "Les scripts qui refont le renard, les tests et le guide, en espagnol.",
+        "Télécharger le code"
+      ]
+    ],
+    "repo": "Voir le dépôt de Body Spheres"
+  },
+  "cierre": {
+    "h2": "Les limites de cette évaluation",
+    "p": [
+      "Je n’ai pas fait le renard entier deux fois. J’ai comparé le passage des sphères au maillage, pas le processus complet, et je ne donne donc aucun pourcentage de gain.",
+      "Le test favorise le script, qui a utilisé des sphères déjà ajustées avec l’extension. Il favorise aussi l’extension, car elles ont été ajustées en regardant sa finition.",
+      "C’est un seul personnage, mesuré une fois et jugé à l’œil. L’IA était Claude Opus 5.6 ; une autre donnera d’autres temps. L’extension ne dépend d’aucune."
+    ],
+    "pie": "30 décembre 2026. Fait avec SYX."
+  }
+}

@@ -1,231 +1,304 @@
-// Piezas propias del informe. Prefijo zorro-, siempre en la capa syx.app.
+// Piezas propias de la página. Prefijo zorro-, siempre en la capa syx.app.
+@use 'abstracts/mixins/mixins' as *;
+
 @mixin pagina {
   :root {
-    --zorro-portada-fondo: var(--semantic-color-bg-emphasis);
-    --zorro-portada-tinta: var(--semantic-color-on-emphasis);
-    --zorro-acento: var(--semantic-color-primary);
-    --zorro-apagado: var(--semantic-color-border-strong);
-    --zorro-linea: var(--semantic-color-border-subtle);
+    --zorro-plato: var(--semantic-color-bg-emphasis);
+    --zorro-plato-tinta: var(--semantic-color-on-emphasis);
+    --zorro-noche: var(--semantic-color-ink-dark);
+    --zorro-noche-tinta: var(--semantic-color-ink-light);
     --zorro-fondo: var(--semantic-color-bg-primary);
-    --zorro-fondo-suave: var(--semantic-color-bg-secondary);
-    --zorro-texto: var(--semantic-color-text-primary);
-    --zorro-texto-suave: var(--semantic-color-text-secondary);
-    --zorro-titulares: var(--semantic-font-family-heading);
+    --zorro-suave: var(--semantic-color-bg-secondary);
+    --zorro-tinta: var(--semantic-color-text-primary);
+    --zorro-tinta-2: var(--semantic-color-text-secondary);
+    --zorro-linea: var(--semantic-color-border-default);
+    --zorro-acento: var(--semantic-color-primary);
+    --zorro-acento-texto: var(--semantic-color-primary-text);
+    --zorro-pelaje: var(--semantic-color-secondary);
+    --zorro-apagado: var(--semantic-color-border-control);
+    --zorro-letra: var(--semantic-font-family-heading);
+    --zorro-mono: var(--semantic-font-family-mono);
     --zorro-radio: var(--semantic-border-radius-lg);
+    --zorro-radio-sm: var(--semantic-border-radius-default);
     --zorro-ancho: var(--layout-max-width);
-    --zorro-margen: max(1.25rem, var(--semantic-space-layout-sm));
-    --zorro-seccion: var(--semantic-space-layout-xl);
-    --zorro-hueco: var(--semantic-space-layout-md);
-    --zorro-hueco-corto: var(--semantic-space-stack-md);
-    --zorro-medida: 66ch;
-    --zorro-titulo: clamp(2.5rem, 1.5rem + 4.4vw, 5rem);
-    --zorro-titulo-2: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
-    --zorro-tirador: 3.25rem;
-    --zorro-barra: 1.5rem;
-    --zorro-escala: 64%;
+    --zorro-margen: clamp(1.25rem, 5vw, 5rem);
+    --zorro-aire: clamp(5rem, 11vw, 9rem);
+    --zorro-hueco: clamp(1.5rem, 2.5vw, 2.5rem);
+    --zorro-h1: clamp(2.125rem, 1.35rem + 3.1vw, 4rem);
+    --zorro-h2: clamp(1.875rem, 1.3rem + 2.3vw, 3.25rem);
+    --zorro-frase: clamp(1.875rem, 1.1rem + 3.6vw, 4rem);
+    --zorro-nombre: clamp(5rem, 27vw, 24rem);
+    --zorro-cabecera: 3.75rem;
+    --zorro-medida: 62ch;
+    --zorro-texto-guia: var(--semantic-font-size-body-large);
+    --zorro-texto-menor: 0.875rem;
+    // Cabecera y tablas de SYX, con sus propios tokens.
+    --component-section-padding-inline: max(var(--zorro-margen), calc((100% - var(--zorro-ancho)) / 2));
+    --component-site-header-border-width: 0px;
+    --component-table-bg-th: transparent;
+    --component-table-color-th: var(--semantic-color-text-secondary);
   }
 
   @layer syx.app {
-    /* syx-reuse: checked layout-grid, org-site-header, needs a full-bleed field with the character */
-    .zorro-portada {
-      background: var(--zorro-portada-fondo);
-      color: var(--zorro-portada-tinta);
+    html { scroll-padding-block-start: var(--zorro-cabecera); }
 
-      &__caja {
+    /* syx-reuse: checked atom-link (always visible), needs a link that shows only on keyboard focus */
+    .zorro-saltar:not(:focus) { @include sr-only; }
+
+    /* syx-reuse: checked org-site-header__nav (nine links, hidden under xl), needs the languages always at hand */
+    .zorro-idiomas {
+      display: flex;
+      @media (min-width: 80rem) { margin-inline-end: -0.8rem; }
+
+      a {
         display: grid;
-        gap: var(--zorro-hueco);
-        align-items: center;
+        place-items: center;
+        min-inline-size: 2.75rem;
+        min-block-size: 2.75rem;
+        font-family: var(--zorro-mono);
+        font-size: var(--zorro-texto-menor);
+        color: var(--zorro-tinta-2);
+        text-decoration: none;
+
+        &:hover, &[aria-current] { color: var(--zorro-acento-texto); text-decoration: underline; text-underline-offset: 0.4em; }
+        &:focus-visible { @include focus-ring(); }
+      }
+    }
+
+    /* syx-reuse: checked org-site-header and layout-grid, needs a film frame that holds the headline */
+    .zorro-portada {
+      padding: 0 var(--zorro-margen) var(--zorro-margen);
+
+      &__marco {
+        position: relative;
+        display: flex;
+        align-items: flex-end;
         max-inline-size: var(--zorro-ancho);
+        min-block-size: calc(100svh - var(--zorro-cabecera) - var(--zorro-margen));
         margin-inline: auto;
-        padding: var(--zorro-hueco) var(--zorro-margen) 0;
+        overflow: hidden;
+        border-radius: var(--zorro-radio);
+        background: var(--zorro-plato);
       }
-      &__titulo {
-        margin: 0;
-        font-family: var(--zorro-titulares);
-        font-size: var(--zorro-titulo);
-        line-height: 1.02;
-        letter-spacing: -0.02em;
-        color: inherit;
-        text-wrap: balance;
+      &__video { @include absolute($top: 0, $left: 0); inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 73% 50%; }
+      &__caja {
+        position: relative;
+        max-inline-size: 41rem;
+        margin: var(--zorro-hueco);
+        padding: var(--zorro-hueco);
+        border-radius: var(--zorro-radio-sm);
+        background: var(--zorro-fondo);
+        color: var(--zorro-tinta);
       }
-      &__texto {
-        max-inline-size: 46ch;
-        margin-block: var(--zorro-hueco) 0;
-        font-size: var(--semantic-font-size-body-large);
-        color: inherit;
-      }
-      &__datos {
-        margin-block: var(--zorro-hueco-corto) var(--zorro-hueco);
-        color: inherit;
-        opacity: 0.85;
-      }
-      @media (min-width: 60rem) {
-        &__caja { grid-template-columns: 1.15fr 1fr; }
+      &__titulo { margin: 0; font-family: var(--zorro-letra); font-size: var(--zorro-h1); font-weight: 500; line-height: 1.02; letter-spacing: -0.045em; text-wrap: balance; }
+      &__guia { max-inline-size: 48ch; margin: 1.25rem 0 0; font-size: var(--zorro-texto-guia); line-height: 1.5; color: var(--zorro-tinta-2); }
+      &__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block-start: 1.75rem; }
+
+      @media (max-width: 47.99rem) {
+        &__marco { display: grid; grid-template-rows: minmax(15rem, 1fr) auto; }
+        &__video { position: static; min-block-size: 0; }
+        &__caja { margin: 0.75rem; padding: 1.25rem; }
+        &__botones > * { flex: 1 1 100%; }
       }
     }
 
-    /* syx-reuse: checked atom-form (range), mol-tabs, needs two pictures wiped by one control */
-    .zorro-antes {
-      --corte: 40%;
-      position: relative;
-      justify-self: center;
-      inline-size: min(100%, 27rem);
-      margin: 0;
+    /* syx-reuse: checked atom-btn--circle (it paints the brand fill), needs a quiet control over film */
+    .zorro-pausa {
+      @include absolute($top: 1rem, $right: 1rem);
+      display: grid;
+      place-items: center;
+      inline-size: 2.75rem;
+      block-size: 2.75rem;
+      border: 0;
+      border-radius: 50%;
+      background: var(--zorro-fondo);
+      color: var(--zorro-tinta);
+      cursor: pointer;
 
-      &__vista { display: block; inline-size: 100%; block-size: auto; }
-      &__vista--esferas { clip-path: inset(0 calc(100% - var(--corte)) 0 0); }
-      &__vista--piel { position: absolute; inset: 0 0 auto; clip-path: inset(0 0 0 var(--corte)); }
-      &__control {
-        position: absolute;
-        inset: 0;
-        inline-size: 100%;
-        block-size: 100%;
-        margin: 0;
-        opacity: 0;
-        cursor: ew-resize;
-        touch-action: pan-y;
+      &::before {
+        content: "";
+        inline-size: 0.75rem;
+        block-size: 0.875rem;
+        border-inline: 0.25rem solid currentcolor;
       }
-      &__tirador {
-        position: absolute;
-        inset-block: 0;
-        inset-inline-start: var(--corte);
-        inline-size: 2px;
-        background: currentcolor;
-        pointer-events: none;
-
-        &::after {
-          content: "";
-          position: absolute;
-          inset-block-start: 72%;
-          inset-inline-start: 50%;
-          inline-size: var(--zorro-tirador);
-          aspect-ratio: 1;
-          translate: -50% -50%;
-          border-radius: 50%;
-          background: var(--zorro-acento);
-          border: 2px solid currentcolor;
-        }
-      }
-      &__control:focus-visible ~ &__tirador::after { outline: 3px solid currentcolor; outline-offset: 4px; }
-      &__rotulo {
-        position: absolute;
-        inset-block-start: 0;
-        font-weight: 600;
-        pointer-events: none;
-
-        &--fin { inset-inline-end: 0; }
-      }
+      &[aria-pressed="true"]::before { inline-size: 0; border-inline: 0; border-block: 0.4375rem solid transparent; border-inline-start: 0.75rem solid currentcolor; }
+      &:focus-visible { @include focus-ring(); }
     }
 
-    /* syx-reuse-file: the remaining blocks are page rhythm; layout-* covers columns only */
-    .zorro-seccion {
-      max-inline-size: var(--zorro-ancho);
-      margin-inline: auto;
-      padding: var(--zorro-seccion) var(--zorro-margen) 0;
+    /* syx-reuse: checked layout-stack and layout-grid, needs the page's own bands and edge lines */
+    .zorro-banda {
+      padding: var(--zorro-aire) var(--zorro-margen);
 
-      &:last-child { padding-block-end: var(--zorro-seccion); }
-      > p, > ul:not(.zorro-barras), > ol { max-inline-size: var(--zorro-medida); }
-      > p { margin-block: 0 var(--zorro-hueco-corto); }
-      > ul:not(.zorro-barras), > ol { margin-block: 0 var(--zorro-hueco-corto); padding-inline-start: 1.25em; }
-      li { margin-block-end: 0.6em; }
-      ul:not(.zorro-barras) { list-style: disc; padding-inline-start: 1.25em; }
-      ol { list-style: decimal; }
-      li::marker { color: var(--zorro-acento); font-weight: 700; }
+      &--noche { background: var(--zorro-noche); color: var(--zorro-noche-tinta); }
+      &--plato { background: var(--zorro-plato); color: var(--zorro-plato-tinta); }
+      &--junta { padding-block-start: 0; }
+      &__caja { max-inline-size: var(--zorro-ancho); margin-inline: auto; }
+      &__guia { max-inline-size: var(--zorro-medida); margin: 0 0 var(--zorro-hueco); font-size: var(--zorro-texto-guia); line-height: 1.5; color: inherit; }
+      &__nota { color: inherit; max-inline-size: var(--zorro-medida); margin: var(--zorro-hueco) 0 0; font-size: var(--semantic-font-size-body); line-height: 1.6; }
     }
 
-    /* syx-reuse: checked atom-title, needs the display size of this page */
+    /* syx-reuse: checked atom-title, needs one display voice that inherits the colour of its band */
     .zorro-titulo {
-      margin: 0 0 var(--zorro-hueco-corto);
-      font-family: var(--zorro-titulares);
-      font-size: var(--zorro-titulo-2);
-      line-height: 1.1;
-      letter-spacing: -0.01em;
-      color: var(--zorro-texto);
+      max-inline-size: 20ch;
+      margin: 0 0 var(--zorro-hueco);
+      font-family: var(--zorro-letra);
+      font-size: var(--zorro-h2);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      color: inherit;
       text-wrap: balance;
+
+      &--menor { max-inline-size: none; margin-block-end: 1rem; font-size: var(--zorro-texto-guia); letter-spacing: -0.02em; line-height: 1.3; }
     }
 
-    .zorro-pareja {
+    /* syx-reuse: checked layout-grid__col, needs text and picture with the picture first in weight */
+    .zorro-par {
       display: grid;
-      gap: var(--zorro-hueco);
-      margin-block: var(--zorro-hueco);
-      @media (min-width: 48rem) { grid-template-columns: 1fr 1fr; }
+      gap: var(--zorro-hueco) calc(2 * var(--zorro-hueco));
+      align-items: start;
+
+      > * { min-inline-size: 0; }
+      @media (min-width: 60rem) {
+        grid-template-columns: 5fr 7fr;
+        &--iguales { grid-template-columns: 1fr 1fr; }
+        &--ancho { grid-template-columns: 7fr 4fr; }
+      }
     }
 
-    /* syx-reuse: checked mol-card__media, needs a bare figure without a surface */
-    .zorro-video {
+    /* syx-reuse: checked atom-list--primary (an icon per item), needs plain paragraphs under a rule */
+    .zorro-puntos {
       margin: 0;
-      video { display: block; inline-size: 100%; block-size: auto; border-radius: var(--zorro-radio); }
-      figcaption { margin-block-start: 0.6em; color: var(--zorro-texto-suave); }
-    }
-
-    /* syx-reuse: checked atom-progress (one value, no comparison), needs labelled bars on one scale */
-    .zorro-barras {
-      display: grid;
-      gap: var(--zorro-hueco-corto);
-      margin: var(--zorro-hueco) 0;
       padding: 0;
       list-style: none;
 
-      &__fila { display: grid; gap: 0.25em var(--zorro-hueco-corto); margin: 0; }
-      &__pista { display: flex; align-items: center; gap: 0.75em; }
-      &__relleno {
-        flex: none;
-        inline-size: calc(var(--parte) * var(--zorro-escala));
-        block-size: var(--zorro-barra);
-        border-radius: 0 var(--zorro-barra) var(--zorro-barra) 0;
-        background: var(--zorro-apagado);
+      > li { padding-block: 1.125rem; border-block-start: 1px solid var(--zorro-linea); line-height: 1.55; }
+      strong { font-weight: 600; }
+    }
+
+    /* syx-reuse: checked atom-form (no range input), needs a turntable of 24 views in two layers */
+    .zorro-giro {
+      --vista: 0;
+      --piel: 55%;
+      padding: var(--zorro-hueco);
+      border-radius: var(--zorro-radio);
+      background: var(--zorro-plato);
+      color: var(--zorro-plato-tinta);
+
+      &__plato { position: relative; aspect-ratio: 3 / 4; inline-size: min(100%, 51svh, 30rem); margin-inline: auto; touch-action: pan-y; cursor: ew-resize; user-select: none; }
+      &__capa {
+        @include absolute($top: 0, $right: 0, $bottom: 0, $left: 0);
+        background-image: var(--hoja);
+        background-size: 600% 400%;
+        background-position: calc(mod(var(--vista), 6) * 20%) calc(round(down, var(--vista) / 6, 1) * 100% / 3);
+
+        &--esferas { clip-path: inset(0 0 0 var(--piel)); }
+        &--piel { clip-path: inset(0 calc(100% - var(--piel)) 0 0); }
       }
-      &__fila--modelado &__relleno { background: var(--zorro-acento); }
-      &__valor { font-variant-numeric: tabular-nums; white-space: nowrap; }
-      @media (min-width: 48rem) {
-        & { --zorro-escala: 80%; }
-        &__fila { grid-template-columns: 18rem 1fr; align-items: center; }
+      &__mandos { display: grid; gap: 0.5rem var(--zorro-hueco); margin-block-start: 1rem; }
+      &__mando { display: grid; gap: 0.25rem; color: inherit; font-size: var(--zorro-texto-menor); font-weight: 500; }
+      input { inline-size: 100%; min-block-size: 2.75rem; margin: 0; padding: 0; border: 0; background: transparent; appearance: auto; accent-color: var(--zorro-pelaje); cursor: pointer; }
+      input:focus-visible { outline: 2px solid currentcolor; outline-offset: 2px; }
+      @media (min-width: 40rem) { &__mandos { grid-template-columns: 1fr 1fr; } }
+    }
+
+    /* syx-reuse: checked atom-title and quote styles, needs a statement whose words light up on scroll */
+    .zorro-frase {
+      max-inline-size: 24ch;
+      margin: 0;
+      font-family: var(--zorro-letra);
+      font-size: var(--zorro-frase);
+      font-weight: 500;
+      line-height: 1.12;
+      color: inherit;
+      letter-spacing: -0.04em;
+
+      strong { font-weight: inherit; color: var(--zorro-acento-texto); }
+
+      @media (prefers-reduced-motion: no-preference) {
+        @supports (animation-timeline: view()) {
+          view-timeline: --frase block;
+          span { animation: zorro-palabra linear both; animation-timeline: --frase; animation-range: cover calc(18% + var(--i) * 1.6%) cover calc(26% + var(--i) * 1.6%); }
+        }
       }
     }
 
-    .zorro-leyenda {
+    /* syx-reuse: checked mol-card (one media, a surface), needs three bare views of one model */
+    .zorro-pruebas {
+      display: grid;
+      gap: calc(1.5 * var(--zorro-hueco)) var(--zorro-hueco);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      @media (min-width: 40rem) { grid-template-columns: 1fr 1fr; }
+      @media (min-width: 64rem) { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* syx-reuse: checked mol-card, atom-table, needs its figures under its pictures on the dark band */
+    .zorro-prueba {
+      &__vistas { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border-radius: var(--zorro-radio); background: var(--zorro-panel, color-mix(in oklch, var(--zorro-noche-tinta) 9%, transparent)); }
+      &__vistas img { display: block; inline-size: 100%; block-size: auto; }
+      &__vistas img:first-child { grid-column: 1 / -1; }
+      &__vistas img:not(:first-child) { aspect-ratio: 1; object-fit: cover; }
+      &__nombre { margin: 1.25rem 0 0.625rem; font-size: var(--zorro-texto-guia); font-weight: 500; letter-spacing: -0.02em; color: inherit; }
+      &__texto { margin: 0.75rem 0 1rem; color: inherit; line-height: 1.5; opacity: 0.8; }
+      dl { display: grid; grid-template-columns: 1fr auto; margin: 0; font-size: var(--zorro-texto-menor); }
+      dt, dd { margin: 0; padding-block: 0.4rem; border-block-start: 1px solid color-mix(in oklch, var(--zorro-noche-tinta) 20%, transparent); }
+      dd { font-family: var(--zorro-mono); text-align: end; }
+    }
+
+    /* syx-reuse: checked atom-progress (a single live value), needs bars on one shared scale */
+    .zorro-barra {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.4em 1.5em;
-      span::before {
-        content: "";
-        display: inline-block;
-        inline-size: 0.8em;
-        block-size: 0.8em;
-        margin-inline-end: 0.5em;
-        border-radius: 50%;
-        background: var(--zorro-apagado);
-      }
-      .es-modelado::before { background: var(--zorro-acento); }
+      align-items: center;
+      gap: 0.75rem;
+      min-inline-size: 15rem;
+      white-space: nowrap;
+
+      &::before { content: ""; flex: none; inline-size: calc(var(--parte) * 60%); block-size: 1rem; border-radius: 0.25rem; background: var(--zorro-apagado); }
+      &--modelado::before { background: var(--zorro-acento); }
+    }
+    .zorro-cifra { font-family: var(--zorro-mono); font-size: var(--zorro-texto-menor); font-variant-numeric: tabular-nums; }
+
+    /* syx-reuse: checked mol-card__media, needs film with its own controls and no surface */
+    .zorro-video { display: block; inline-size: 100%; block-size: auto; border-radius: var(--zorro-radio); }
+
+    /* syx-reuse: checked atom-list, mol-disclosure (would hide the words), needs prompt and outcome side by side */
+    .zorro-prompts {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      li { display: grid; gap: 0.5rem var(--zorro-hueco); padding-block: 1.5rem; border-block-start: 1px solid var(--zorro-linea); }
+      blockquote { margin: 0; padding: 0; border: 0; background: none; color: var(--zorro-tinta); font-style: normal; font-family: var(--zorro-mono); font-size: var(--semantic-font-size-body); line-height: 1.65; overflow-wrap: anywhere; }
+      p { margin: 0; color: var(--zorro-tinta-2); line-height: 1.55; }
+      &__n { font-family: var(--zorro-mono); color: var(--zorro-acento-texto); }
+      @media (min-width: 60rem) { li { grid-template-columns: 3rem 7fr 4fr; } }
     }
 
-    .zorro-metodos {
-      display: grid;
-      gap: var(--zorro-hueco);
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-      margin-block: var(--zorro-hueco);
+    /* syx-reuse: checked mol-card__link, needs file, description and button on one line */
+    .zorro-descargas {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      li { display: grid; gap: 0.75rem var(--zorro-hueco); align-items: center; padding-block: 1.5rem; border-block-start: 1px solid var(--zorro-linea); }
+      h3 { margin: 0; font-size: var(--zorro-texto-guia); font-weight: 500; letter-spacing: -0.02em; }
+      p { margin: 0; line-height: 1.5; color: var(--zorro-tinta-2); }
+      @media (min-width: 60rem) { li { grid-template-columns: 4fr 5fr 5rem 19rem; } }
     }
 
-    /* syx-reuse: checked mol-card__media (one picture), needs three views of the same model */
-    .zorro-vistas {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.5rem;
-      img { display: block; inline-size: 100%; block-size: auto; border-radius: var(--semantic-border-radius-default); background: var(--zorro-fondo-suave); }
-      img:first-child { grid-column: 1 / -1; }
-      img:not(:first-child) { aspect-ratio: 1; object-fit: cover; }
-    }
-
-    .zorro-tabla { margin-block: var(--zorro-hueco); }
-
-    /* syx-reuse: checked mol-alert (a status), needs the closing remark on the brand field */
-    .zorro-cierre {
-      margin-block-start: var(--zorro-seccion);
-      background: var(--zorro-portada-fondo);
-      color: var(--zorro-portada-tinta);
-
-      .zorro-titulo { color: inherit; }
-      a { color: inherit; }
+    /* syx-reuse: checked atom-title, needs the name set across the page */
+    .zorro-nombre {
+      margin: var(--zorro-aire) 0 0;
+      font-family: var(--zorro-letra);
+      font-size: var(--zorro-nombre);
+      font-weight: 500;
+      line-height: 0.8;
+      color: inherit;
+      letter-spacing: -0.07em;
     }
   }
+
+  @keyframes zorro-palabra { from { opacity: 0.6; } to { opacity: 1; } }
 }

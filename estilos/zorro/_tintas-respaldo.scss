@@ -9,18 +9,18 @@
   @supports not (color: oklch(from red l c h)) {
     // sin elegir, SO claro
     :root {
-      --semantic-color-primary-text: oklch(0.45 0.19 40);
-      --semantic-color-secondary-text: oklch(0.45 0.1 134);
-      --semantic-color-tertiary-text: oklch(0.45 0.075 18);
+      --semantic-color-primary-text: oklch(0.45 0.2 264);
+      --semantic-color-secondary-text: oklch(0.45 0.18 42);
+      --semantic-color-tertiary-text: oklch(0.45 0.01 95);
       --semantic-color-quaternary-text: oklch(0.45 0.14 149.363);
       --semantic-color-quinary-text: oklch(0.45 0.163 86.856);
       --semantic-color-state-success-text: oklch(0.45 0.181 143.399);
       --semantic-color-state-error-text: oklch(0.45 0.143 25.074);
       --semantic-color-state-warning-text: oklch(0.45 0.171 106.05);
       --semantic-color-state-info-text: oklch(0.45 0.275 270.486);
-      --semantic-color-code-tag: oklch(0.82 0.19 40);
-      --semantic-color-code-attr: oklch(0.82 0.1 134);
-      --semantic-color-code-val: oklch(0.82 0.075 18);
+      --semantic-color-code-tag: oklch(0.82 0.2 264);
+      --semantic-color-code-attr: oklch(0.82 0.18 42);
+      --semantic-color-code-val: oklch(0.82 0.01 95);
       --semantic-color-code-fn: oklch(0.82 0.14 149.363);
       --semantic-color-code-inline-fg: oklch(0.45 0.205 22.32);
     }
@@ -28,18 +28,18 @@
     // sin elegir, SO oscuro
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --semantic-color-primary-text: oklch(0.8 0.14 45);
-        --semantic-color-secondary-text: oklch(0.8 0.1 134);
-        --semantic-color-tertiary-text: oklch(0.8 0.075 18);
+        --semantic-color-primary-text: oklch(0.8 0.12 264);
+        --semantic-color-secondary-text: oklch(0.8 0.18 42);
+        --semantic-color-tertiary-text: oklch(0.8 0.01 95);
         --semantic-color-quaternary-text: oklch(0.8 0.14 149.363);
         --semantic-color-quinary-text: oklch(0.8 0.163 86.856);
         --semantic-color-state-success-text: oklch(0.8 0.181 143.399);
         --semantic-color-state-error-text: oklch(0.8 0.143 25.074);
         --semantic-color-state-warning-text: oklch(0.8 0.171 106.05);
         --semantic-color-state-info-text: oklch(0.8 0.275 270.486);
-        --semantic-color-code-tag: oklch(0.82 0.14 45);
-        --semantic-color-code-attr: oklch(0.82 0.1 134);
-        --semantic-color-code-val: oklch(0.82 0.075 18);
+        --semantic-color-code-tag: oklch(0.82 0.12 264);
+        --semantic-color-code-attr: oklch(0.82 0.18 42);
+        --semantic-color-code-val: oklch(0.82 0.01 95);
         --semantic-color-code-fn: oklch(0.82 0.14 149.363);
         --semantic-color-code-inline-fg: oklch(0.8 0.205 22.32);
       }
@@ -47,36 +47,36 @@
 
     // claro elegido
     :root[data-theme="light"] {
-      --semantic-color-primary-text: oklch(0.45 0.19 40);
-      --semantic-color-secondary-text: oklch(0.45 0.1 134);
-      --semantic-color-tertiary-text: oklch(0.45 0.075 18);
+      --semantic-color-primary-text: oklch(0.45 0.2 264);
+      --semantic-color-secondary-text: oklch(0.45 0.18 42);
+      --semantic-color-tertiary-text: oklch(0.45 0.01 95);
       --semantic-color-quaternary-text: oklch(0.45 0.14 149.363);
       --semantic-color-quinary-text: oklch(0.45 0.163 86.856);
       --semantic-color-state-success-text: oklch(0.45 0.181 143.399);
       --semantic-color-state-error-text: oklch(0.45 0.143 25.074);
       --semantic-color-state-warning-text: oklch(0.45 0.171 106.05);
       --semantic-color-state-info-text: oklch(0.45 0.275 270.486);
-      --semantic-color-code-tag: oklch(0.82 0.19 40);
-      --semantic-color-code-attr: oklch(0.82 0.1 134);
-      --semantic-color-code-val: oklch(0.82 0.075 18);
+      --semantic-color-code-tag: oklch(0.82 0.2 264);
+      --semantic-color-code-attr: oklch(0.82 0.18 42);
+      --semantic-color-code-val: oklch(0.82 0.01 95);
       --semantic-color-code-fn: oklch(0.82 0.14 149.363);
       --semantic-color-code-inline-fg: oklch(0.45 0.205 22.32);
     }
 
     // oscuro elegido
     :root[data-theme="dark"] {
-      --semantic-color-primary-text: oklch(0.8 0.14 45);
-      --semantic-color-secondary-text: oklch(0.8 0.1 134);
-      --semantic-color-tertiary-text: oklch(0.8 0.075 18);
+      --semantic-color-primary-text: oklch(0.8 0.12 264);
+      --semantic-color-secondary-text: oklch(0.8 0.18 42);
+      --semantic-color-tertiary-text: oklch(0.8 0.01 95);
       --semantic-color-quaternary-text: oklch(0.8 0.14 149.363);
       --semantic-color-quinary-text: oklch(0.8 0.163 86.856);
       --semantic-color-state-success-text: oklch(0.8 0.181 143.399);
       --semantic-color-state-error-text: oklch(0.8 0.143 25.074);
       --semantic-color-state-warning-text: oklch(0.8 0.171 106.05);
       --semantic-color-state-info-text: oklch(0.8 0.275 270.486);
-      --semantic-color-code-tag: oklch(0.82 0.14 45);
-      --semantic-color-code-attr: oklch(0.82 0.1 134);
-      --semantic-color-code-val: oklch(0.82 0.075 18);
+      --semantic-color-code-tag: oklch(0.82 0.12 264);
+      --semantic-color-code-attr: oklch(0.82 0.18 42);
+      --semantic-color-code-val: oklch(0.82 0.01 95);
       --semantic-color-code-fn: oklch(0.82 0.14 149.363);
       --semantic-color-code-inline-fg: oklch(0.8 0.205 22.32);
     }
@@ -85,32 +85,32 @@
   @supports not (color: oklch(from red clamp(0, l, 1) c h)) {
     // sin elegir, SO claro
     :root {
-      --semantic-color-primary-strong: oklch(0.57 0.19 40);
+      --semantic-color-primary-strong: oklch(0.49 0.2 264);
       --semantic-color-state-success-strong: oklch(0.57 0.181 143.399);
-      --semantic-color-secondary-strong: oklch(0.45 0.1 134);
+      --semantic-color-secondary-strong: oklch(0.57 0.18 42);
     }
 
     // sin elegir, SO oscuro
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --semantic-color-primary-strong: oklch(0.76 0.14 45);
+        --semantic-color-primary-strong: oklch(0.74 0.12 264);
         --semantic-color-state-success-strong: oklch(0.68 0.181 143.399);
-        --semantic-color-secondary-strong: oklch(0.68 0.1 134);
+        --semantic-color-secondary-strong: oklch(0.7 0.18 42);
       }
     }
 
     // claro elegido
     :root[data-theme="light"] {
-      --semantic-color-primary-strong: oklch(0.57 0.19 40);
+      --semantic-color-primary-strong: oklch(0.49 0.2 264);
       --semantic-color-state-success-strong: oklch(0.57 0.181 143.399);
-      --semantic-color-secondary-strong: oklch(0.45 0.1 134);
+      --semantic-color-secondary-strong: oklch(0.57 0.18 42);
     }
 
     // oscuro elegido
     :root[data-theme="dark"] {
-      --semantic-color-primary-strong: oklch(0.76 0.14 45);
+      --semantic-color-primary-strong: oklch(0.74 0.12 264);
       --semantic-color-state-success-strong: oklch(0.68 0.181 143.399);
-      --semantic-color-secondary-strong: oklch(0.68 0.1 134);
+      --semantic-color-secondary-strong: oklch(0.7 0.18 42);
     }
   }
 }

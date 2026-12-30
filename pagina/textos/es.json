@@ -1,0 +1,279 @@
+{
+  "idioma": "Español",
+  "titulo": "Un zorro animado con IA, con y sin Body Spheres",
+  "descripcion": "Qué aporta el complemento Body Spheres al crear un personaje animado con IA en Blender: tiempos, consumo, una prueba comparada y descargas.",
+  "saltar": "Saltar al contenido",
+  "menu": "Secciones",
+  "abrir": "Abrir el menú",
+  "idiomas": "Idioma",
+  "nav": {
+    "resultado": "Resultado",
+    "comparativa": "Comparativa",
+    "tiempos": "Tiempos",
+    "decision": "¿Lo instalo?",
+    "prompts": "Prompts",
+    "descargas": "Descargas"
+  },
+  "portada": {
+    "h1": "Un zorro animado con IA, con y sin Body Spheres",
+    "lead": "Tardó 37 minutos en estar listo. El complemento da una superficie más limpia y deja las esferas para que sigas tú. Que ahorre tiempo o tokens no lo he podido demostrar.",
+    "boton": "Descargar el complemento",
+    "segundo": "Ver la comparativa",
+    "pausa": "Pausar el vídeo",
+    "play": "Reproducir el vídeo",
+    "video": "El zorro camina en un plató azul"
+  },
+  "giro": {
+    "h2": "369 esferas bajo la piel",
+    "puntos": [
+      "<strong>Se nota al pasar de esferas a malla.</strong> Dedos separados, mandíbula suelta y orejas huecas, sin programar nada de eso.",
+      "<strong>No se nota en el resto.</strong> Colocar cada esfera, pintar, montar el esqueleto y animar fue código propio.",
+      "<strong>Su malla ligera falla.</strong> Es lo primero que promete el complemento, y con este personaje sale rota."
+    ],
+    "girar": "Girar",
+    "piel": "De esferas a zorro",
+    "alt": "El zorro visto desde el ángulo elegido, en esferas y acabado",
+    "grados": "{n} grados",
+    "cien": "{n} % acabado"
+  },
+  "frase": "Body Spheres resuelve un solo paso, convertir esferas en una superficie limpia. Todo lo demás lo hizo la IA con código.",
+  "comp": {
+    "h2": "Las mismas esferas, seis resultados",
+    "p": "Pasé las esferas del cuerpo por el complemento, por un script propio y por dos herramientas de Blender. El script casi alcanza al complemento con un solo ajuste.",
+    "cara": "cara",
+    "mano": "mano",
+    "cuerpo": "cuerpo entero",
+    "seg": "Segundos",
+    "ver": "Vértices",
+    "dedos": "Dedos separados",
+    "mand": "Mandíbula aparte",
+    "de": "{n} de 3",
+    "si": "Sí",
+    "no": "No",
+    "nota": "Las seis mallas quedan cerradas, sin aristas defectuosas. Los dedos se cuentan a la altura de los nudillos, y en Metaballs se rompen más abajo.",
+    "m": {
+      "complemento": [
+        "Body Spheres",
+        "El más limpio",
+        "Extremidades y cola continuas, a la primera."
+      ],
+      "script-1": [
+        "Script propio, primer intento",
+        "Con defectos",
+        "Frente hinchada, un surco de lado a lado y las cejas tapadas."
+      ],
+      "script-2": [
+        "Script propio, segundo intento",
+        "Muy parecido",
+        "Quedan anillos en la cola y las mejillas."
+      ],
+      "remesh": [
+        "Remesh de Blender",
+        "Usable",
+        "Sin orejas huecas y con facetas."
+      ],
+      "metaballs": [
+        "Metaballs de Blender",
+        "No sirve así",
+        "Los dedos se rompen en bolas. Lo probé sin afinar."
+      ],
+      "ligera": [
+        "Body Spheres, malla ligera",
+        "Rota",
+        "Nueve veces menos vértices, pero falla en las orejas y la boca."
+      ]
+    }
+  },
+  "tiempo": {
+    "h2": "37 minutos hasta verlo parpadear",
+    "p": "El complemento solo puede influir de lleno en el modelado, en azul: 14 min 44 s, un 40 % del tiempo.",
+    "cab": [
+      "Fase",
+      "Tiempo total",
+      "En Blender",
+      "Llamadas",
+      "Tokens escritos"
+    ],
+    "fases": [
+      "Primer zorro, con el aprendizaje",
+      "Parecerse a la referencia",
+      "Boca con hocico y mandíbula",
+      "Dedos separados",
+      "Esqueleto y caminata",
+      "Parpadeo, lengua y dientes"
+    ],
+    "total": "Total",
+    "nota": "Datos del registro de la sesión, desde cada petición hasta su último paso. Algunas llegaron con otra en marcha, así que el reparto es aproximado. Además se releyeron 12,8 millones de tokens en caché. El informe y esta página no están contados."
+  },
+  "quien": {
+    "h2": "Quién hizo cada parte",
+    "video": "La cara del zorro: parpadea, abre la boca y guiña un ojo",
+    "cab": [
+      "Trabajo",
+      "Quién lo resolvió",
+      "Sin el complemento"
+    ],
+    "filas": [
+      [
+        "Dar la forma con esferas",
+        "Código propio, unas 350 líneas",
+        "Igual de costoso"
+      ],
+      [
+        "Convertirlas en malla",
+        "<strong>Body Spheres</strong>",
+        "Unas 70 líneas y al menos un ajuste"
+      ],
+      [
+        "Separar dedos y mandíbula",
+        "<strong>Body Spheres</strong>, marcando los cortes",
+        "Se puede, pero hay que preverlo"
+      ],
+      [
+        "Materiales y color",
+        "Código propio, unas 200 líneas",
+        "Igual"
+      ],
+      [
+        "Esqueleto, gestos y animación",
+        "Código propio, unas 700 líneas",
+        "Casi igual"
+      ],
+      [
+        "Guardar las esferas para editarlas",
+        "<strong>Body Spheres</strong>",
+        "Solo quedaría el script"
+      ]
+    ],
+    "nota": "El complemento también crea un esqueleto básico y poses. No los usé, así que aquí no los valoro."
+  },
+  "pros": {
+    "h2": "Lo bueno y lo malo del complemento",
+    "favor": "A favor",
+    "contra": "En contra",
+    "a": [
+      "<strong>Sale bien a la primera.</strong> El script necesitó una corrección, con otra vuelta de render y revisión.",
+      "<strong>Puedes seguir tú.</strong> Las esferas quedan en el <code>.blend</code> y se editan con el ratón.",
+      "<strong>El resultado es estable.</strong> La IA no improvisa un código distinto en cada personaje.",
+      "<strong>Arranca rápido.</strong> El zorro del catálogo aparece en 0,7 segundos y sirve de base."
+    ],
+    "b": [
+      "<strong>Hay que aprenderlo.</strong> Leí unos 50.000 caracteres de código y documentación antes de sacarle partido.",
+      "<strong>La malla buena es densa.</strong> Vale para un vídeo; para un juego habría que rehacer la topología.",
+      "<strong>Hay efectos difíciles de prever.</strong> Añadir una rama cambia el volumen de las vecinas: así se me hundieron ojos y cejas.",
+      "<strong>La malla no recuerda de qué esfera viene.</strong> Tuve que deducirlo para pintar y repartir los pesos."
+    ]
+  },
+  "dec": {
+    "h2": "¿Instalo Body Spheres?",
+    "cab": [
+      "Si vas a…",
+      "Recomendación"
+    ],
+    "filas": [
+      [
+        "Hacer varios personajes con el mismo método",
+        "<strong>Sí.</strong> Se aprende una vez y el acabado es constante"
+      ],
+      [
+        "Retocar tú el resultado",
+        "<strong>Sí.</strong> Es la razón más clara"
+      ],
+      [
+        "Hacer un boceto o un volumen base",
+        "<strong>Sí,</strong> partiendo del catálogo"
+      ],
+      [
+        "Hacer un único personaje, todo con la IA",
+        "Da igual: algo mejor de acabado, sin ahorro demostrado"
+      ],
+      [
+        "Conseguir una malla ligera para un juego o la web",
+        "Todavía no con figuras complejas"
+      ],
+      [
+        "Animar o montar esqueletos complejos",
+        "No influye"
+      ]
+    ],
+    "mejoras": "Qué le falta para trabajar mejor con IA",
+    "m": [
+      "Arreglar la malla ligera con huecos y piezas cortadas.",
+      "Guardar en cada vértice su esfera de origen.",
+      "Crear una figura desde una lista, con una sola orden.",
+      "Una guía de una página con esa orden y los tropiezos conocidos.",
+      "Ocultar las esferas también en el render al crear la malla."
+    ]
+  },
+  "prompts": {
+    "h2": "Los {n} prompts del proyecto",
+    "p": "Están tal como se escribieron, en orden y con sus erratas. Las imágenes adjuntas no se publican.",
+    "prompt": [
+      "Tengo Blender abierto, utiliza el plugin instalado character-spheres-maker para generar, en desktop un personaje estilizado, a ver qué tal funciona.",
+      "[imagen adjunta] No está mal pero quiero algo como esto que adjunto.",
+      "Mejor, para la boca [imagen adjunta] plantea la estructura de esferas en una estructura de hocico superior e inferior, así no tienes que hacer esa especie de cremallera para simular el hocico cerrado.",
+      "Cuando termines repasa las manos, para que los dedos no estén juntos y pueda articularse bien a la hora de hacer poses.",
+      "Sí, monta el esqueleto común para cuerpo y ropa",
+      "cuando termines monta una animación del personaje caminando",
+      "añade el parpadeo y la lengua con dientes",
+      "Cuando termines elabora un informa completo de qué ventajas ha supuesto el uso del plugin, en qué ayuda y mejora a los procesos, midiendo tiempos, consumos, etc. Que sea totalmente honesto. Y déjalo en el escritorio. La idea es valorar en qué supone tener el plugin instalado o no tenerlo al usar la IA para todo este proceso o procesos parecidos.",
+      "Cuando termines prepara: C:\\Users\\User\\OneDrive\\Escritorio\\zorro-body-spheres para subirlo como un proyecto de GIT, con documentación, etc y borra lo que sobre, dejando solo los test válidos. Por último para montar la página del informe utiliza SYX, con su propia identidad visual.",
+      "Asegura que el plugin sea agnóstico, aunque en el informe se declare que se ha usado Opus",
+      "/taste-skill:design-taste-frontend cuando termines, mejora el diseño, con una nueva identidad visual y respetando los protocolos de SYX",
+      "Cuando termines, añade el historial de los prompts usados y que la página sea multidioma.",
+      "Cuando termines, añade un enlace para poder descargar el plugin, los outputs, etc.",
+      "cuando termines lleva el repositorio a: C:\\GIT para poder subirlo."
+    ],
+    "r": [
+      "Un primer zorro a partir del catálogo.",
+      "Un zorro nuevo desde cero, con ropa y ojos grandes.",
+      "Hocico y mandíbula en piezas separadas.",
+      "Dedos separados desde el nudillo.",
+      "57 huesos que mueven cuerpo y ropa a la vez.",
+      "Una caminata de 24 fotogramas por ciclo.",
+      "Párpados, lengua, dientes y un guiño.",
+      "La comparativa y la primera versión de este informe.",
+      "Código ordenado, 16 comprobaciones y documentación.",
+      "Ninguna dependencia de una IA: no hizo falta cambiar el complemento.",
+      "El plató azul, el giro y este diseño.",
+      "Este apartado y las versiones en inglés y francés.",
+      "El apartado de descargas.",
+      "El proyecto en su carpeta definitiva, listo para publicar."
+    ]
+  },
+  "desc": {
+    "h2": "Descargas",
+    "f": [
+      [
+        "Body Spheres 0.15.0",
+        "El complemento, desde su versión publicada en GitHub. Arrastra el ZIP a Blender para instalarlo.",
+        "Descargar el complemento"
+      ],
+      [
+        "El zorro",
+        "Archivo de Blender 5.2 con esqueleto, animaciones y esferas editables.",
+        "Descargar el zorro"
+      ],
+      [
+        "Vídeos e imágenes",
+        "La caminata, la cara, el giro y las seis pruebas.",
+        "Descargar los medios"
+      ],
+      [
+        "El código",
+        "Los scripts que rehacen el zorro, las pruebas y la guía de uso.",
+        "Descargar el código"
+      ]
+    ],
+    "repo": "Ver el repositorio de Body Spheres"
+  },
+  "cierre": {
+    "h2": "Hasta dónde llega esta valoración",
+    "p": [
+      "No hice el zorro entero dos veces. Comparé el paso de esferas a malla, no el proceso completo, y por eso no doy un porcentaje de ahorro.",
+      "La prueba favorece al script, porque usó esferas ya afinadas con el complemento. También favorece al complemento, porque se afinaron mirando su acabado.",
+      "Es un solo personaje, medido una vez y juzgado a ojo. La IA fue Claude Opus 5.6 y con otra cambiarán los tiempos. El complemento no depende de ninguna."
+    ],
+    "pie": "30 de diciembre de 2026. Hecho con SYX."
+  }
+}
