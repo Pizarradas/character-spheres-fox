@@ -15,7 +15,7 @@
     "descargas": "Descargas"
   },
   "portada": {
-    "h1": "Un zorro animado con IA, con y sin Body Spheres",
+    "h1": "Un zorro animado con IA y Body Spheres",
     "lead": "Body Spheres es un complemento de Blender que convierte esferas en una malla limpia y te deja seguir editándolas. El zorro completo, con esqueleto y animación, estuvo listo en 37 minutos.",
     "boton": "Descargar el complemento",
     "segundo": "Ver la comparativa",
@@ -26,9 +26,9 @@
   "giro": {
     "h2": "369 esferas bajo la piel",
     "puntos": [
-      "<strong>Resuelve la malla por ti.</strong> Los dedos salen separados, la mandíbula se mueve y las orejas son huecas, sin programar nada.",
+      "<strong>La malla sale hecha.</strong> Dedos separados, mandíbula que se abre y orejas huecas, sin escribir código para la superficie.",
       "<strong>Puedes seguir cambiándolo.</strong> Las esferas se quedan en el archivo: mueves las que quieras y vuelves a crear la malla.",
-      "<strong>Trabaja bien con la IA.</strong> La IA coloca las esferas y Body Spheres se ocupa de la superficie."
+      "<strong>Se lleva bien con la IA.</strong> Cada esfera es una posición y un radio, algo que una IA puede escribir con código."
     ],
     "girar": "Girar",
     "piel": "De esferas a zorro",
@@ -39,7 +39,7 @@
   "frase": "Body Spheres convierte las esferas en una superficie limpia. La IA las coloca, pinta el zorro, monta el esqueleto y lo anima.",
   "comp": {
     "h2": "Las mismas esferas, seis resultados",
-    "p": "Las mismas esferas pasaron por Body Spheres, por un script hecho a medida y por dos herramientas de Blender. Body Spheres dio el mejor acabado, y a la primera.",
+    "p": "Pasaron por Body Spheres, con malla detallada y con malla ligera, por dos intentos de un script a medida y por dos herramientas de Blender. El mejor acabado fue el de la malla detallada de Body Spheres, y a la primera.",
     "cara": "cara",
     "mano": "mano",
     "cuerpo": "cuerpo entero",
@@ -80,7 +80,7 @@
       "ligera": [
         "Body Spheres, malla ligera",
         "Por mejorar",
-        "Nueve veces menos vértices. En una figura tan compleja se rompe en las orejas y la boca."
+        "Tiene la novena parte de vértices. En una figura tan compleja se rompe en las orejas y la boca."
       ]
     }
   },
@@ -92,7 +92,7 @@
       "Tiempo total",
       "En Blender",
       "Llamadas",
-      "Tokens"
+      "Tokens escritos"
     ],
     "fases": [
       "Primer zorro y primeros pasos",
@@ -103,7 +103,7 @@
       "Parpadeo, lengua y dientes"
     ],
     "total": "Total",
-    "nota": "Los datos salen del registro de la sesión. Algunas peticiones se solaparon, así que el reparto es aproximado. También se releyeron 12,8 millones de tokens en caché. Los tokens de la tabla son los que escribió la IA. No se cuentan el informe ni esta página."
+    "nota": "Los datos salen del registro de la sesión. Algunas peticiones se solaparon, así que el reparto es aproximado. Además, se releyeron 12,8 millones de tokens en caché. El informe y esta página no están contados."
   },
   "quien": {
     "h2": "Cómo se repartió el trabajo",
@@ -148,20 +148,20 @@
     "nota": "Body Spheres también crea un esqueleto básico y poses. Este zorro necesitaba dedos, cara y ropa, así que lleva un esqueleto a medida."
   },
   "pros": {
-    "h2": "Lo que aporta y lo que conviene saber",
+    "h2": "Qué tal ha funcionado",
     "favor": "Lo que aporta",
     "contra": "Lo que conviene saber",
     "a": [
-      "<strong>Un buen acabado desde el principio.</strong> El script a medida necesitó una corrección y otra ronda de pruebas.",
-      "<strong>Tú tienes la última palabra.</strong> Las esferas quedan en el <code>.blend</code> y se mueven con el ratón.",
-      "<strong>Resultados constantes.</strong> La superficie se crea siempre igual, sin inventar un código nuevo para cada personaje.",
-      "<strong>Un punto de partida inmediato.</strong> El zorro del catálogo aparece en 0,7 segundos y sirve de base."
+      "La malla salió bien desde el principio. El script a medida necesitó una corrección y otra ronda de pruebas.",
+      "Las esferas quedan en el <code>.blend</code>, así que puedes retocar la figura con el ratón.",
+      "La superficie se crea siempre igual y no hay que inventar código nuevo para cada personaje.",
+      "El catálogo ya trae un zorro: aparece en 0,7 segundos y sirve de base."
     ],
     "b": [
-      "<strong>Dedícale un rato al principio.</strong> La IA leyó unos 50.000 caracteres de código y documentación antes de empezar a sacarle partido.",
-      "<strong>La malla tiene mucho detalle.</strong> Va muy bien para vídeo. Para un videojuego hay que simplificarla después.",
-      "<strong>La malla ligera funciona mejor con formas sencillas.</strong> En este zorro falla en las orejas y la boca, por eso se usó la detallada.",
-      "<strong>Revisa la forma al añadir ramas.</strong> Pueden cambiar el volumen de las que tienen al lado, como pasó con los ojos y las cejas."
+      "Al principio hay que dedicarle un rato. La IA leyó unos 50.000 caracteres de código y documentación antes de empezar a sacarle partido.",
+      "La malla tiene mucho detalle. Va muy bien para vídeo, pero para un videojuego hay que simplificarla después.",
+      "La malla ligera funciona mejor con formas sencillas. En este zorro falla en las orejas y la boca, por eso se usó la detallada.",
+      "Al añadir ramas, revisa la forma: pueden cambiar el volumen de las que tienen al lado, como pasó con los ojos y las cejas."
     ]
   },
   "dec": {
@@ -199,7 +199,7 @@
     "mejoras": "Ideas para las próximas versiones",
     "m": [
       "Que la malla ligera admita huecos y piezas separadas.",
-      "Que cada vértice recuerde de qué esfera viene, para pintar y animar más fácil.",
+      "Que cada vértice recuerde de qué esfera viene, para que pintar y animar sea más fácil.",
       "Crear una figura a partir de una lista, con una sola orden.",
       "Una guía de una página para trabajar con IA.",
       "Ocultar las esferas también en el render al crear la malla."
@@ -248,7 +248,7 @@
     "f": [
       [
         "Body Spheres 0.15.0",
-        "El complemento, en su versión publicada en GitHub. Arrastra el ZIP a Blender para instalarlo.",
+        "El complemento, tal como está publicado en GitHub. Arrastra el ZIP a Blender para instalarlo.",
         "Descargar el complemento"
       ],
       [
@@ -272,7 +272,7 @@
   "cierre": {
     "h2": "Cómo leer estos resultados",
     "p": [
-      "La comparativa mide el paso de esferas a malla, que es donde interviene Body Spheres. El zorro completo solo se hizo una vez, con el complemento, así que no hay un dato de cuánto tiempo ahorra en total.",
+      "La comparativa mide el paso de esferas a malla, que es donde interviene Body Spheres. El zorro completo solo se hizo una vez, con el complemento, así que no se puede decir cuánto tiempo ahorra en total.",
       "Todos los métodos partieron de las mismas esferas, ajustadas con Body Spheres. Es un solo personaje, medido una vez, y el acabado se valoró a simple vista.",
       "La IA de esta prueba fue Claude Opus 5.6; con otra, los tiempos cambiarán. Body Spheres funciona con cualquier asistente, y también sin ninguno."
     ],

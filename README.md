@@ -2,7 +2,7 @@
 
 **[Ver el informe](https://pizarradas.github.io/character-spheres-fox/)** · [English](https://pizarradas.github.io/character-spheres-fox/en/) · [Français](https://pizarradas.github.io/character-spheres-fox/fr/) · [中文](https://pizarradas.github.io/character-spheres-fox/zh/)
 
-Un personaje animado en Blender, construido entero con esferas mediante el complemento [Body Spheres](https://github.com/Pizarradas/character-spheres-maker) y código escrito con IA. Incluye esqueleto, caminata, parpadeo, lengua y dientes.
+Un personaje animado en Blender, hecho entero con esferas. La malla la crea el complemento [Body Spheres](https://github.com/Pizarradas/character-spheres-maker) y el código lo escribió una IA. Tiene esqueleto, camina, parpadea y enseña la lengua y los dientes.
 
 ![El zorro saluda con la boca abierta](docs/medios/pose.webp)
 

@@ -15,7 +15,7 @@
     "descargas": "Téléchargements"
   },
   "portada": {
-    "h1": "Un renard animé avec l’IA, avec et sans Body Spheres",
+    "h1": "Un renard animé avec l’IA et Body Spheres",
     "lead": "Body Spheres est une extension Blender qui transforme des sphères en un maillage propre et vous laisse continuer à les modifier. Le renard complet, avec squelette et animation, était prêt en 37 minutes.",
     "boton": "Télécharger l’extension",
     "segundo": "Voir le comparatif",
@@ -26,9 +26,9 @@
   "giro": {
     "h2": "369 sphères sous la peau",
     "puntos": [
-      "<strong>Il s’occupe du maillage.</strong> Les doigts sont séparés, la mâchoire bouge et les oreilles sont creuses, sans rien programmer.",
+      "<strong>Le maillage est prêt à l’emploi.</strong> Des doigts séparés, une mâchoire qui s’ouvre et des oreilles creuses, sans écrire de code pour la surface.",
       "<strong>Vous pouvez encore tout changer.</strong> Les sphères restent dans le fichier : déplacez celles que vous voulez et recréez le maillage.",
-      "<strong>Il fait équipe avec l’IA.</strong> L’IA place les sphères et Body Spheres se charge de la surface."
+      "<strong>Il s’entend bien avec l’IA.</strong> Chaque sphère est une position et un rayon, ce qu’une IA peut écrire sous forme de code."
     ],
     "girar": "Tourner",
     "piel": "Des sphères au renard",
@@ -39,7 +39,7 @@
   "frase": "Body Spheres transforme les sphères en une surface propre. L’IA les place, peint le renard, monte le squelette et l’anime.",
   "comp": {
     "h2": "Les mêmes sphères, six résultats",
-    "p": "Les mêmes sphères sont passées par Body Spheres, par un script sur mesure et par deux outils de Blender. Body Spheres a donné la meilleure finition, dès le premier essai.",
+    "p": "Elles sont passées par Body Spheres, en maillage détaillé et en maillage léger, par deux essais d’un script sur mesure et par deux outils de Blender. La meilleure finition est celle du maillage détaillé de Body Spheres, dès le premier essai.",
     "cara": "visage",
     "mano": "main",
     "cuerpo": "corps entier",
@@ -148,20 +148,20 @@
     "nota": "Body Spheres crée aussi un squelette de base et des poses. Ce renard avait besoin de doigts, d’un visage et de vêtements : son squelette est donc sur mesure."
   },
   "pros": {
-    "h2": "Ses atouts et ce qu’il faut savoir",
+    "h2": "Ce que ça a donné",
     "favor": "Ses atouts",
     "contra": "Bon à savoir",
     "a": [
-      "<strong>Une belle finition dès le départ.</strong> Le script sur mesure a demandé une correction et une nouvelle série de tests.",
-      "<strong>Vous avez le dernier mot.</strong> Les sphères restent dans le <code>.blend</code> et se déplacent à la souris.",
-      "<strong>Des résultats constants.</strong> La surface est toujours créée de la même façon, sans inventer un nouveau code pour chaque personnage.",
-      "<strong>Un point de départ immédiat.</strong> Le renard du catalogue apparaît en 0,7 seconde et sert de base."
+      "Le maillage était bon dès le départ. Le script sur mesure a demandé une correction et une nouvelle série de tests.",
+      "Les sphères restent dans le <code>.blend</code> : vous pouvez donc retoucher la figure à la souris.",
+      "La surface est toujours créée de la même façon, sans nouveau code à inventer pour chaque personnage.",
+      "Le catalogue contient déjà un renard : il apparaît en 0,7 seconde et sert de base."
     ],
     "b": [
-      "<strong>Prévoyez un peu de prise en main.</strong> L’IA a lu environ 50 000 caractères de code et de documentation avant de bien en tirer parti.",
-      "<strong>Le maillage est très détaillé.</strong> Il est parfait pour la vidéo. Pour un jeu, il faut le simplifier ensuite.",
-      "<strong>Le maillage léger préfère les formes simples.</strong> Sur ce renard, il casse aux oreilles et à la bouche : c’est donc la version détaillée qui a servi.",
-      "<strong>Vérifiez la forme quand vous ajoutez des branches.</strong> Elles peuvent changer le volume de leurs voisines, comme ici pour les yeux et les sourcils."
+      "Il faut un peu de temps au début. L’IA a lu environ 50 000 caractères de code et de documentation avant de bien en tirer parti.",
+      "Le maillage est très détaillé. Il convient très bien à la vidéo, mais pour un jeu il faut le simplifier ensuite.",
+      "Le maillage léger préfère les formes simples. Sur ce renard, il casse aux oreilles et à la bouche : c’est donc la version détaillée qui a servi.",
+      "Vérifiez la forme quand vous ajoutez des branches : elles peuvent changer le volume de leurs voisines, comme ici pour les yeux et les sourcils."
     ]
   },
   "dec": {
@@ -272,7 +272,7 @@
   "cierre": {
     "h2": "Comment lire ces résultats",
     "p": [
-      "Le comparatif mesure le passage des sphères au maillage, là où intervient Body Spheres. Le renard complet n’a été fait qu’une fois, avec l’extension : il n’y a donc pas de chiffre sur le temps gagné au total.",
+      "Le comparatif mesure le passage des sphères au maillage, là où intervient Body Spheres. Le renard complet n’a été fait qu’une fois, avec l’extension : on ne peut donc pas dire combien de temps elle fait gagner au total.",
       "Toutes les méthodes sont parties des mêmes sphères, réglées avec Body Spheres. C’est un seul personnage, mesuré une fois, et la finition a été jugée à l’œil.",
       "L’IA de ce test était Claude Opus 5.6 ; avec une autre, les temps changeront. Body Spheres fonctionne avec n’importe quel assistant, et aussi sans aucun."
     ],
