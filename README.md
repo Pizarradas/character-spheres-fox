@@ -1,48 +1,52 @@
-# Un zorro hecho con esferas
+# A fox made of spheres
 
-**[Ver el informe](https://pizarradas.github.io/character-spheres-fox/)** · [English](https://pizarradas.github.io/character-spheres-fox/en/) · [Français](https://pizarradas.github.io/character-spheres-fox/fr/) · [中文](https://pizarradas.github.io/character-spheres-fox/zh/)
+**[Read the report](https://pizarradas.github.io/character-spheres-fox/en/)** · [Español](https://pizarradas.github.io/character-spheres-fox/) · [Français](https://pizarradas.github.io/character-spheres-fox/fr/) · [中文](https://pizarradas.github.io/character-spheres-fox/zh/)
 
-Un personaje animado en Blender, hecho entero con esferas. La malla la crea el complemento [Body Spheres](https://github.com/Pizarradas/character-spheres-maker) y el código lo escribió una IA. Tiene esqueleto, camina, parpadea y enseña la lengua y los dientes.
+An animated Blender character made entirely of spheres. The [Body Spheres](https://github.com/Pizarradas/character-spheres-maker) add-on creates the mesh, and an AI wrote the code. The fox has a skeleton. It walks, blinks, and opens its mouth to show its tongue and teeth.
 
-![El zorro saluda con la boca abierta](docs/medios/pose.webp)
+![The fox waving with its mouth open](docs/medios/pose.webp)
 
-El informe cuenta cómo se hizo y qué aporta Body Spheres frente a otras formas de crear la malla. Está en `docs/index.html`, en español, [inglés](docs/en/index.html), [francés](docs/fr/index.html) y [chino](docs/zh/index.html). También reúne los prompts y las descargas.
+The report explains how it was made and how Body Spheres compares with other ways of creating the mesh. It also has the prompts and the downloads. You can read it online or open it from this repository in [English](docs/en/index.html), [Spanish](docs/index.html), [French](docs/fr/index.html) or [Chinese](docs/zh/index.html).
 
-Body Spheres funciona con cualquier asistente de IA, y también sin ninguno. En esta prueba se usó Claude Opus 5.6.
+I used Claude Opus 5.6 for this test, but Body Spheres works with any AI assistant, or with none.
 
-## Qué hay aquí
+*File names, code comments and the linked docs are in Spanish.*
 
-| Ruta | Contenido |
+## What's in here
+
+| Path | Contents |
 | --- | --- |
-| `personaje/zorro.blend` | El personaje listo para abrir, posar y animar |
-| `zorro/` | El código que lo construye: esferas, color, esqueleto y animación |
-| `construir.py` | Rehace el personaje desde cero, en menos de un minuto |
-| `renderizar.py` | Rehace las imágenes y los vídeos |
-| `pruebas/` | Comprobación del personaje y comparativa entre métodos |
-| `pagina/` | La plantilla del informe y sus textos en cada idioma |
-| `docs/` | El informe ya generado, los vídeos, las descargas y la documentación |
-| `estilos/` | El tema «zorro» de [SYX](https://github.com/Pizarradas/syx) con el que está hecha la página |
+| `personaje/zorro.blend` | The character, ready to open, pose and animate |
+| `zorro/` | The code that builds it: spheres, color, skeleton and animation |
+| `construir.py` | Rebuilds the character from scratch in under a minute |
+| `renderizar.py` | Renders the images and videos again |
+| `pruebas/` | A check of the character and the comparison between methods |
+| `pagina/` | The report template and its text in each language |
+| `docs/` | The generated report, videos, downloads and documentation |
+| `estilos/` | The "zorro" theme for [SYX](https://github.com/Pizarradas/syx), used to style the page |
 
-## Empezar
+## Getting started
 
-Para ver el personaje basta con Blender 5.2: abre `personaje/zorro.blend` y pulsa la barra espaciadora.
+To see the character you only need Blender 5.2. Open `personaje/zorro.blend` and press the spacebar.
 
-Para reconstruirlo o pasar las pruebas necesitas además [Body Spheres 0.15](https://github.com/Pizarradas/character-spheres-maker/releases/tag/v0.15.0) instalado y activado:
+To rebuild it or run the tests, you also need [Body Spheres 0.15](https://github.com/Pizarradas/character-spheres-maker/releases/tag/v0.15.0) installed and enabled:
 
 ```bash
 blender -b --python construir.py
 blender -b personaje/zorro.blend --python-exit-code 1 --python pruebas/comprobar.py
 ```
 
-## Documentación
+`construir.py` overwrites `personaje/zorro.blend`, so save your own animation under another name first.
 
-- [Guía de uso](docs/guia-de-uso.md): posar, parpadear, animar y renderizar.
-- [Cómo está hecho](docs/como-esta-hecho.md): las piezas del código, las decisiones y lo que conviene saber.
+## Documentation
 
-## Publicar el informe
+- [User guide](docs/guia-de-uso.md): posing, blinking, animating and rendering.
+- [How it's made](docs/como-esta-hecho.md): how the code is split up, why it works that way, and its known limits.
 
-La página no necesita servidor ni compilación. En GitHub, activa **Settings > Pages** con la rama `main` y la carpeta `/docs`.
+## Publishing the report
 
-## Licencia
+The page is already built and doesn't need a server of its own. On GitHub, go to **Settings > Pages** and choose the `main` branch and the `/docs` folder.
 
-[MIT](LICENSE). La página usa SYX (MIT) y las tipografías Epilogue y JetBrains Mono, con licencia OFL incluida en `docs/fonts/`.
+## License
+
+[MIT](LICENSE). The page uses SYX (MIT) and the Epilogue and JetBrains Mono typefaces, whose OFL licenses are included in `docs/fonts/`.
